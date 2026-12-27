@@ -55,6 +55,7 @@ docs/guidance.md
 docs/headings.md
 docs/measurement.md
 docs/priority.md
+docs/review_cues.md
 docs/revision.md
 history/README.md
 history/index.json
@@ -95,6 +96,8 @@ tests/test_history.py
 tests/test_legacy.py
 tests/test_modern.py
 tests/test_priority.py
+tests/test_review_cues.py
 tests/test_revision.py
 tools/build_catalog.py
 tools/checkpoint.py
+tools/review_cues.py

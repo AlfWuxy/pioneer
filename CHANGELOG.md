@@ -2,6 +2,11 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## review-cues-v1 · 2026-12-28
+
+- Add an optional [offline review of reader cues](docs/review_cues.md) beyond the direct evidence recorded by E.2 and E.3.8. Return counts by default. Show private positions only on request.
+- Keep the existing dictionary, matchers and default intact.
+
 ## r11-e.3.8 · 2026-12-28
 
 - Link contact verbs, methods, recipients and eligibility information. Recheck when an apparent verb describes a provider's channel.

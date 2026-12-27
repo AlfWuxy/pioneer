@@ -21,6 +21,8 @@ python3 -B -m unittest discover -s tests
 
 Use `--details` only in an authorized local workspace. It returns positions and rule IDs. Keep those outputs private. `Check` is unresolved. `No` means the program found no qualifying evidence. A blank or unreadable input fails instead of producing a negative label.
 
+After independent coding is locked, the optional [reader-cue review](docs/review_cues.md) can flag possible shared omissions in E.2 and E.3.8. It produces a separate list of locations and leaves the matchers unchanged.
+
 ## Find a version
 
 | Name | Contents |
@@ -47,6 +49,8 @@ The [searchable rule table](dictionary/rules.csv) is generated from 91 core conc
 ## 中文使用说明
 
 从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。从 R11-E.3 起，各版的 `decisions.resident` 统计居民指引，`decisions.any` 另纳入公众参与等读者指引。比较结果将篇级变动、证据位置和机器归并的步骤分列。`null` 表示步骤无法完整归并。完整步骤、首次出现和主题仍需真人核对。
+
+[语气反查](docs/review_cues.md)用于封存后复读。在仓库根目录运行 `python3 -B tools/review_cues.py`，从标准输入传入同一篇正文。它检查 E.2 和 E.3.8 都可能漏掉的位置，不改篇级结果。
 
 [R11-E.3.8](docs/contact.md) 分开居民求助、机构对外发布信息和记者联络。逐项记录可用的方式和共用受众，不能仅凭受理机构名称推定投诉、申请或办结。
 
