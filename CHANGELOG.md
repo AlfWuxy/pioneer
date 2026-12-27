@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.2 · 2026-12-28
+
+- Locate coordinated invitations, donation interest forms and conditions on in-kind donations. Flag isolated headings and uncertain activity references for review.
+- Keep informational pages distinct from instructions to register. Preserve conflicts and shared evidence when multiple patterns identify one action.
+- Document [the supporting sources, decisions and limits](docs/evidence.md). Existing versions and the default remain available.
+
 ## r11-e.3.1 · 2026-12-28
 
 - Reconcile prior corrections and conflicting reader roles against the same evidence positions.

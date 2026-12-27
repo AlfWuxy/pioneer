@@ -268,9 +268,10 @@ def _audit_sentence(text, span, original, current, event, engine, lexicon, mixed
         if veto == "exclude":
             continue
         if isinstance(i, tuple):
+            proposed = revision.tie_roles(k, p) if hasattr(revision, "tie_roles") else {k}
             for idx in i:
                 roles = revision.links.retained_roles(original[idx]) if revision else measures.possible(original[idx])
-                _hold(current[idx], "anchor", {k} | roles)
+                _hold(current[idx], "anchor", proposed | roles)
                 current[idx]["candidate_span"] = [start, end]
                 used.add(idx)
             continue
@@ -340,6 +341,8 @@ def refine(text, baseline, *, revision=None):
     if revision and revision.options.CITY_IMPACT.search(text):
         event = True
     mixed = bool(_BROAD_APPEAL.search(text))
+    if hasattr(revision, "mixed_public"):
+        mixed = mixed or revision.mixed_public(text)
     original = baseline["trail"]
     rows, extra = deepcopy(original), []
     cursor = 0

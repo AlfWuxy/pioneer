@@ -71,6 +71,14 @@ def bind(old, used, role, p, offset):
                 and (link == "same" or [row["start"], row["end"]] == main)):
             competing.append(i)
     idx = g._matching(old, ignore, *main, role, p)
+    if idx is None and p.get("registration_role"):
+        # 明确的捐助登记与旧泛指位置完全一致，才将未分受众的待查行接回该动作。
+        generic = [i for i, row in enumerate(old) if i not in used and row["kind"] == "U"
+                   and row["rule"] == "R.locate" and row["core"] == "OTHER"
+                   and not any(row.get(k) for k in ("verb", "obj", "support", "patterns", "frame", "risks"))
+                   and [row["start"], row["end"]] == main]
+        if generic:
+            idx = generic[0] if len(generic) == 1 else tuple(generic)
     if idx is None and len(leading) == 1:
         idx = leading[0]
     if idx is None and len(windows) == 1:

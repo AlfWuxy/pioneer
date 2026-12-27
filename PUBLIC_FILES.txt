@@ -8,7 +8,9 @@ actiondict/__main__.py
 actiondict/boundaries.py
 actiondict/comparison.py
 actiondict/context.py
+actiondict/evidence.py
 actiondict/guidance.py
+actiondict/invitation.py
 actiondict/legacy/__init__.py
 actiondict/legacy/_matcher.py
 actiondict/legacy/archive/README.md
@@ -35,6 +37,7 @@ dictionary/rule_sources.csv
 dictionary/rules.csv
 docs/boundaries.md
 docs/checkpoints.md
+docs/evidence.md
 docs/guidance.md
 docs/measurement.md
 docs/priority.md
@@ -66,6 +69,7 @@ tests/test_catalog.py
 tests/test_checkpoint.py
 tests/test_comparison.py
 tests/test_context.py
+tests/test_evidence.py
 tests/test_guidance.py
 tests/test_history.py
 tests/test_legacy.py

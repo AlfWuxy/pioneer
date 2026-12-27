@@ -2,7 +2,7 @@
 
 ## What the program estimates
 
-An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md) and [R11-E.3.1](revision.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
+An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md), [R11-E.3.1](revision.md) and [R11-E.3.2](evidence.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
 
 | Modern code | Interpretation | Counts in R11-E.1 resident presence |
 | --- | --- | --- |
