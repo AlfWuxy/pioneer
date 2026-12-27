@@ -80,12 +80,16 @@ def check_paths(names):
              "包含受限文件名。")
 
 
-def audit(files):
-    need(LIST in files, "缺少公开文件清单。")
-    manifest = scan(LIST, files[LIST]).splitlines()
+def check_manifest(raw, names):
+    manifest = scan(LIST, raw).splitlines()
     check_paths(manifest)
     need(len({s.casefold() for s in manifest}) == len(manifest), "清单存在重复路径。")
-    need(set(manifest) == files.keys(), "Git 文件集合与公开清单不同，请单独审核增删。")
+    need(set(manifest) == set(names), "文件集合与公开清单不同，请逐项核对增删和 --include。")
+
+
+def audit(files):
+    need(LIST in files, "缺少公开文件清单。")
+    check_manifest(files[LIST], files)
     for name, raw in files.items():
         scan(name, raw)
 
@@ -106,24 +110,35 @@ def snapshot(ref=None):
     return files
 
 
-def working():
+def read_file(name):
+    path = ROOT
+    for part in name.split("/"):
+        path = path / part
+        need(not path.is_symlink(), "拒绝符号链接。")
+    need(path.is_file() and not path.stat().st_mode & 0o111, "缺少普通非可执行文件。")
+    return path.read_bytes()
+
+
+def working(include=(), *, report=True):
     need(line("symbolic-ref", "HEAD") == MAIN, "请在 main 分支操作。")
     head = line("rev-parse", "--verify", "HEAD")
     old = snapshot(head)
     need(snapshot() == old, "暂存区已有改动，请先单独处理。")
-    new = {}
-    for name in old:
-        path = ROOT
-        for part in name.split("/"):
-            path = path / part
-            need(not path.is_symlink(), "拒绝符号链接。")
-        need(path.is_file() and not path.stat().st_mode & 0o111, "缺少普通非可执行文件。")
-        new[name] = path.read_bytes()
+    # 新增项须在命令和公开清单两处逐个确认。先核对路径，再读取文件内容。
+    check_paths(include)
+    for name in include:
+        need(re.fullmatch(r"(?:(?:actiondict|tools)/\w+\.py|tests/test_\w+\.py|docs/[\w.-]+\.md)", name),
+             "只可点名新增公开模块、工具、测试或说明。")
+    names = [*old, *include]
+    need(len({s.casefold() for s in names}) == len(names), "新增项重复或已受跟踪。")
+    check_manifest(read_file(LIST), names)
+    new = {name: read_file(name) for name in names}
     audit(new)
-    changes = [k for k in old if old[k] != new[k]]
-    print(f"已核对 {len(new)} 个公开文件。变更 {len(changes)} 个。仅包含已跟踪文件。")
-    for name in changes:
-        print(" ", name)
+    changes = [k for k in names if old.get(k) != new[k]]
+    if report:
+        print(f"已核对 {len(new)} 个公开文件。变更 {len(changes)} 个，其中点名新增 {len(include)} 个。")
+        for name in changes:
+            print("  修改" if name in old else "  新增", name)
     return head, new, changes
 
 
@@ -160,20 +175,20 @@ def tag_ref(tag):
     return ref
 
 
-def save(tag, message):
+def save(tag, message, include=()):
     ref = tag_ref(tag)
     need(not git("tag", "--list", tag), "同名标签已存在。")
     need(message.strip() and len(message) <= 180 and len(message.splitlines()) == 1, "请用一行短说明。")
     scan("说明", message.encode())
-    head, files, changes = working()
+    head, files, changes = working(include)
     need(changes, "当前没有需要保存的改动。")
     need(head == line("rev-parse", "--verify", "refs/remotes/origin/main"),
          "请先处理已有本地提交，需从已同步的 main 创建下一个 checkpoint。")
     for who in ("GIT_AUTHOR_IDENT", "GIT_COMMITTER_IDENT"):
         identity(line("var", who))
     tests(files)
-    need(head == line("rev-parse", "HEAD") and snapshot() == snapshot(head), "测试期间 Git 状态已改变。")
-    git("add", "-u", "--", *changes)
+    need(working(include, report=False) == (head, files, changes), "测试期间文件或 Git 状态已改变，未暂存。")
+    git("add", "--", *changes)
     tree = line("write-tree")
     need(snapshot(tree) == files, "测试后文件内容有变化，未提交。请核对暂存区。")
     commit = git("commit-tree", tree, "-p", head, "-F", "-", data=(message + "\n").encode()).decode().strip()
@@ -219,13 +234,19 @@ def main():
     audit_opts = sub.add_parser("check").add_mutually_exclusive_group(required=True)
     audit_opts.add_argument("--ref")
     audit_opts.add_argument("--staged", action="store_true")
+    preview = sub.add_parser("preview")
     local = sub.add_parser("save")
+    for command in (preview, local):
+        command.add_argument("--include", action="append", default=[], metavar="PATH",
+                             help="点名新增清单中的一个公开文件，可重复使用")
     local.add_argument("tag")
     local.add_argument("-m", "--message", required=True)
     sub.add_parser("publish").add_argument("tag")
     args = parser.parse_args()
     if args.action == "save":
-        save(args.tag, args.message)
+        save(args.tag, args.message, args.include)
+    elif args.action == "preview":
+        working(args.include)
     elif args.action == "publish":
         publish(args.tag)
     elif args.action == "check":

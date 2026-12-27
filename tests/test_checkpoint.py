@@ -109,6 +109,67 @@ class LocalGitTests(unittest.TestCase):
             cp.save("v2", "暂存区有内容")
         self.assertEqual(self.first, cp.line("rev-parse", "HEAD"))
 
+    def add_to_list(self, *names):
+        with (self.repo / cp.LIST).open("a", encoding="utf-8") as stream:
+            stream.writelines(name + "\n" for name in names)
+
+    def test_explicit_additions(self):
+        new = ["tools/example.py", "tests/test_example.py"]
+        self.add_to_list(*new)
+        for name in new:
+            (self.repo / name).write_text("# 新增文件\n", encoding="utf-8")
+        decoy = "tests/test_unlisted.py"
+        (self.repo / decoy).write_text("raise RuntimeError\n", encoding="utf-8")
+        flags = ["--include", new[0], "--include", new[1]]
+        with patch("sys.argv", ["checkpoint", "preview", *flags]):
+            cp.main()
+        self.assertEqual(cp.snapshot(), cp.snapshot(self.first))
+        with patch("sys.argv", ["checkpoint", "save", "v2", "-m", "新增两个文件", *flags]):
+            cp.main()
+        with patch.object(cp, "PUBLIC", {str(self.remote)}):
+            cp.publish("v2")
+        saved = cp.snapshot("origin/main")
+        self.assertEqual(set(saved) - set(cp.snapshot(self.first)), set(new))
+        self.assertNotIn(decoy, saved)
+
+    def test_requires_both_approvals(self):
+        name = "tools/example.py"
+        (self.repo / name).write_text("# 新增文件\n", encoding="utf-8")
+        self.assertNotIn(name, cp.working()[1])
+        with self.assertRaises(ValueError):
+            cp.working([name])
+        self.add_to_list(name)
+        for args in [[], [name, name], [name, "tools/EXAMPLE.py"], [name, "tools/build_catalog.py"]]:
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                cp.working(args)
+
+    def test_rejects_unapproved_kinds(self):
+        manifest = self.repo / cp.LIST
+        old = manifest.read_bytes()
+        for name in ["docs/private.md", "docs/../README.md", "dictionary/data.csv",
+                     "tools/*.py", "tools/extra.json", "tests/other.py", "tools"]:
+            manifest.write_bytes(old)
+            self.add_to_list(name)
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                cp.working([name])
+
+    def test_rechecks_new_contents(self):
+        name = "tools/example.py"
+        self.add_to_list(name)
+        item = self.repo / name
+        item.symlink_to(self.readme)
+        with self.assertRaises(ValueError):
+            cp.working([name])
+        item.unlink()
+        item.write_bytes(b"test@" + b"example.org")
+        with self.assertRaises(ValueError):
+            cp.working([name])
+        item.write_bytes(b"A\n")
+        with patch.object(cp, "tests", side_effect=lambda _: item.write_bytes(b"B\n")), self.assertRaises(ValueError):
+            cp.save("v2", "测试期间有变更", [name])
+        self.assertEqual(cp.snapshot(), cp.snapshot(self.first))
+        self.assertEqual(cp.line("tag", "--list"), "")
+
     def test_symbolic_link(self):
         self.readme.rename(self.repo / "other.md")
         self.readme.symlink_to("other.md")

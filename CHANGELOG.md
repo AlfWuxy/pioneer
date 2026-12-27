@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.3 · 2026-12-28
+
+- Add a conservative, opt-in check for a narrow class of inherited resident cues. Keep topic, method and main action distinct. [Decision rules and sources](docs/grounding.md)
+- Record candidate positions separately when the program cannot confirm the action. Compare with E.3.2 to measure dependence on this path. Earlier matchers and the default are unchanged.
+- Allow [explicitly named source and documentation files](docs/checkpoints.md) in a local checkpoint. Require the public manifest to agree and recheck the tested files before staging.
+
 ## r11-e.3.2 · 2026-12-28
 
 - Locate coordinated invitations, donation interest forms and conditions on in-kind donations. Flag isolated headings and uncertain activity references for review.

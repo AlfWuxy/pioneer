@@ -9,6 +9,7 @@ actiondict/boundaries.py
 actiondict/comparison.py
 actiondict/context.py
 actiondict/evidence.py
+actiondict/grounding.py
 actiondict/guidance.py
 actiondict/invitation.py
 actiondict/legacy/__init__.py
@@ -38,6 +39,7 @@ dictionary/rules.csv
 docs/boundaries.md
 docs/checkpoints.md
 docs/evidence.md
+docs/grounding.md
 docs/guidance.md
 docs/measurement.md
 docs/priority.md
@@ -70,6 +72,7 @@ tests/test_checkpoint.py
 tests/test_comparison.py
 tests/test_context.py
 tests/test_evidence.py
+tests/test_grounding.py
 tests/test_guidance.py
 tests/test_history.py
 tests/test_legacy.py

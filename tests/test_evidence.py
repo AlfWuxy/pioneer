@@ -185,10 +185,11 @@ class EvidenceTests(unittest.TestCase):
 
     def test_scopes_on_each_prior_version(self):
         self.assertEqual(DEFAULT, "R11-E.1")
-        self.assertEqual(VERSIONS[-1], "R11-E.3.2")
-        for previous in VERSIONS[-4:]:
+        current = "R11-E.3.2"
+        self.assertIn(current, VERSIONS)
+        for previous in VERSIONS[VERSIONS.index("R11-E.2"):VERSIONS.index(current)+1]:
             self.assertEqual(analyze("◇", previous)["version"], previous)
-            for pair in ((previous, VERSIONS[-1]), (VERSIONS[-1], previous)):
+            for pair in ((previous, current), (current, previous)):
                 out = compare("◇", *pair)
                 self.assertEqual(set(out["by_scope"]), set(measures.SCOPES))
                 self.assertTrue(all(r["status"] == ["No", "No"] for r in out["by_scope"].values()))

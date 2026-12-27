@@ -2,7 +2,7 @@
 
 What can readers do after a wildfire, according to a news article? This project tracks two separate questions. **Does the article offer any guidance to affected residents? Which actions does it describe, and where?**
 
-This checkpoint includes ten exploratory matchers. [R11-E.3.2](docs/evidence.md) separates coordinated requests, checks who receives a donation and keeps information links separate from registration routes. It preserves the [R11-E.3 scope definitions](docs/guidance.md). Each E.3 release also measures guidance to any reader, including public participants. The default remains R11-E.1 for existing scripts. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
+The repository includes eleven exploratory matchers. [R11-E.3.3](docs/grounding.md) offers a conservative screen for earlier nominations supported by a topic cue without a recorded verb. Compare it with [R11-E.3.2](docs/evidence.md) to see which decisions depend on this evidence. A software gap can trigger review even when a person would understand the instruction. The [scope definitions](docs/guidance.md) are unchanged. Each E.3 release also measures guidance to any reader, including public participants. The default remains R11-E.1 for existing scripts. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
 
 ## Run locally
 
@@ -10,8 +10,9 @@ Python 3.9+ with the standard library. Run commands from the repository root. Su
 
 ```sh
 python3 -B -m actiondict --list
-python3 -B -m actiondict --version R11-E.3.2 < /path/to/your/article.txt
-python3 -B -m actiondict --compare R11-E.2 --version R11-E.3.2 < /path/to/your/article.txt
+python3 -B -m actiondict --version R11-E.3.3 < /path/to/your/article.txt
+python3 -B -m actiondict --compare R11-E.2 --version R11-E.3.3 < /path/to/your/article.txt
+python3 -B -m actiondict --compare R11-E.3.2 --version R11-E.3.3 < /path/to/your/article.txt
 python3 -B tools/build_catalog.py --check
 python3 -B -m unittest discover -s tests
 ```
@@ -31,13 +32,16 @@ Use `--details` only in an authorized local workspace. It returns positions and 
 | [R11-E.3](docs/guidance.md) | Checks specific actions and their recipients. Reports resident guidance, public participation and any reader guidance separately. [55 priority decisions](docs/priority.md) |
 | [R11-E.3.1](docs/revision.md) | Checks competing roles, withdrawals, dates, public invitations and service providers. |
 | [R11-E.3.2](docs/evidence.md) | Distinguishes public invitations from section headings. Preserves separate choices, shared conditions and unresolved links. |
+| [R11-E.3.3](docs/grounding.md) | Rechecks the action behind inherited context cues. Flags missing links and keeps the previous position available for comparison. |
 | [Earlier states](history/README.md) | 24 reconstructable dictionary states and [five September rule iterations](actiondict/legacy/archive/README.md). Availability of an old rule table does not imply that its full matcher has been reconstructed. |
 
-The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. For the contextual checks, see [the operation register](docs/guidance.md#operation-register), [E.3.1 revisions](docs/revision.md) and [E.3.2 evidence notes](docs/evidence.md). Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
+The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. For the contextual checks, see [the operation register](docs/guidance.md#operation-register), [E.3.1 revisions](docs/revision.md) [E.3.2 evidence notes](docs/evidence.md) and [E.3.3 link checks](docs/grounding.md). Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
 
 ## 中文使用说明
 
-从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。R11-E.3、R11-E.3.1 和 [R11-E.3.2](docs/evidence.md) 的 `decisions.resident` 统计居民指引，`decisions.any` 另纳入公众参与等读者指引。比较结果将篇级变动、证据位置和机器归并的步骤分列。`null` 表示步骤无法完整归并。完整步骤、首次出现和主题仍需真人核对。
+从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。从 R11-E.3 起，各版的 `decisions.resident` 统计居民指引，`decisions.any` 另纳入公众参与等读者指引。比较结果将篇级变动、证据位置和机器归并的步骤分列。`null` 表示步骤无法完整归并。完整步骤、首次出现和主题仍需真人核对。
+
+建议并读 [R11-E.3.2](docs/evidence.md) 和 [R11-E.3.3](docs/grounding.md)。后者会把只定位到主题、无法核实具体行为的旧提名送去复读。`review_basis` 为 `machine_link` 表示程序没能确认关系，读者仍可能看得懂。是否采用某个版本作研究估计，须另做独立验证。
 
 这里只发布独立整理的词表、代码和来源索引。历史联系方式只用于匹配措辞。请勿在 issue、提交或讨论中贴报道、个人资料或逐篇结果。这个独立的研究工具没有获得任何机构背书。仓库目前未另行指定开源许可。
 

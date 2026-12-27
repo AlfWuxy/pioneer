@@ -2,7 +2,9 @@
 
 ## What the program estimates
 
-An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md), [R11-E.3.1](revision.md) and [R11-E.3.2](evidence.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
+An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md), [R11-E.3.1](revision.md), [R11-E.3.2](evidence.md) and [R11-E.3.3](grounding.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
+
+For E.3.3, report how many nominations depend solely on an inherited context cue with no recorded verb. Inspect the `review_basis` field before interpreting a `Check`. A machine that cannot recover the relation can defer a clear passage. Count these deferrals separately from human uncertainty. Re-read the full text to decide both the intended behavior and any change in eligibility.
 
 | Modern code | Interpretation | Counts in R11-E.1 resident presence |
 | --- | --- | --- |
