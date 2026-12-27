@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.5 · 2026-12-28
+
+- Separate directions from prior events, consulted topics and shared objects. Record relevant deadlines and conditions.
+- Link additional protective guidance to the action and the people or things concerned. Preserve ambiguous overlaps for review.
+- Keep the existing default and all earlier versions. [Evidence and limits](docs/focus.md)
+
 ## r11-e.3.4 · 2026-12-28
 
 - Check complaint roles, rental choices, reports, document requests and appeals. Keep the condition with the choice it governs.

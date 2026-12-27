@@ -192,7 +192,7 @@ class Interface(unittest.TestCase):
     def test_bidirectional_comparison(self):
         current = "R11-E.3.4"
         self.assertEqual(DEFAULT, "R11-E.1")
-        self.assertEqual(VERSIONS[-1], current)
+        self.assertIn(current, VERSIONS)
         self.assertEqual(set(VERSIONS[VERSIONS.index("R11-E.3"):]), SCOPED_VERSIONS)
         for previous in VERSIONS:
             for a, b in ((current, previous), (previous, current)):

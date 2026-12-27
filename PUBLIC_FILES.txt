@@ -10,6 +10,7 @@ actiondict/choices.py
 actiondict/comparison.py
 actiondict/context.py
 actiondict/evidence.py
+actiondict/focus.py
 actiondict/grounding.py
 actiondict/guidance.py
 actiondict/invitation.py
@@ -29,6 +30,7 @@ actiondict/modern/lexicon.json
 actiondict/modern/supplements.json
 actiondict/options.py
 actiondict/participation.py
+actiondict/protection.py
 actiondict/relations.py
 actiondict/revision.py
 actiondict/services.py
@@ -41,6 +43,7 @@ docs/boundaries.md
 docs/checkpoints.md
 docs/choices.md
 docs/evidence.md
+docs/focus.md
 docs/grounding.md
 docs/guidance.md
 docs/measurement.md
@@ -75,6 +78,7 @@ tests/test_choices.py
 tests/test_comparison.py
 tests/test_context.py
 tests/test_evidence.py
+tests/test_focus.py
 tests/test_grounding.py
 tests/test_guidance.py
 tests/test_history.py
