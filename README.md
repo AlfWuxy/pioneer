@@ -2,7 +2,7 @@
 
 What can readers do after a wildfire, according to a news article? This project tracks two separate questions. **Does the article offer any guidance to affected residents? Which actions does it describe, and where?**
 
-This checkpoint reproduces seven exploratory matchers. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
+This checkpoint includes eight exploratory matchers. [R11-E.3](docs/guidance.md) also reports a broader measure of guidance to any reader, including public participants. The default remains R11-E.1 for existing scripts. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
 
 ## Run locally
 
@@ -10,8 +10,8 @@ Python 3.9+ with the standard library. Run commands from the repository root. Su
 
 ```sh
 python3 -B -m actiondict --list
-python3 -B -m actiondict --version R11-E.1 < /path/to/your/article.txt
-python3 -B -m actiondict --compare V2 --version R11-E.1 < /path/to/your/article.txt
+python3 -B -m actiondict --version R11-E.3 < /path/to/your/article.txt
+python3 -B -m actiondict --compare R11-E.2 --version R11-E.3 < /path/to/your/article.txt
 python3 -B tools/build_catalog.py --check
 python3 -B -m unittest discover -s tests
 ```
@@ -28,13 +28,14 @@ Use `--details` only in an authorized local workspace. It returns positions and 
 | [R11](actiondict/modern/_r11.py) | Additional context checks and 16 supplemental rules |
 | [R11-E.1](actiondict/modern/__init__.py) | Rechecks service access. Supplemental matches go to a separate review queue. |
 | [R11-E.2](docs/boundaries.md) | Separates complaint recipients from actions and uncertain dates from otherwise usable service locations. |
+| [R11-E.3](docs/guidance.md) | Checks specific actions and their recipients. Reports resident guidance, public participation and any reader guidance separately. [55 priority decisions](docs/priority.md) |
 | [Earlier states](history/README.md) | 24 reconstructable dictionary states and [five September rule iterations](actiondict/legacy/archive/README.md). Availability of an old rule table does not imply that its full matcher has been reconstructed. |
 
-The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
+The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. New contextual checks are described in [the operation register](docs/guidance.md#operation-register). Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
 
 ## 中文使用说明
 
-从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。比较结果将篇级变动、证据位置和机器归并的步骤分列。完整步骤、首次出现和主题仍需真人核对。
+从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。R11-E.3 的 `decisions.resident` 统计居民指引，`decisions.any` 另纳入公众参与等读者指引。比较结果将篇级变动、证据位置和机器归并的步骤分列。`null` 表示步骤无法完整归并。完整步骤、首次出现和主题仍需真人核对。
 
 这里只发布独立整理的词表、代码和来源索引。历史联系方式只用于匹配措辞。请勿在 issue、提交或讨论中贴报道、个人资料或逐篇结果。这个独立的研究工具没有获得任何机构背书。仓库目前未另行指定开源许可。
 

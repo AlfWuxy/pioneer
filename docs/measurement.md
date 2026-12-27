@@ -2,7 +2,7 @@
 
 ## What the program estimates
 
-An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both.
+An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
 
 | Modern code | Interpretation | Counts in R11-E.1 resident presence |
 | --- | --- | --- |
@@ -13,15 +13,17 @@ An article contributes at most one nomination to a presence measure. A second ac
 | P | Public participation, volunteering or donation guidance | Stored separately |
 | X | Other or excluded item | No |
 
+R11-E.3 also identifies some provider activity as `B`. It contributes to neither measure.
+
 The historical V2 and V3 matchers return `candidate` spans. Their binary gates and scope differ from the modern codes. For R11-E.1 a valid deadline alone can provide access to a service if it belongs to that service. A publication date or an unrelated time does not establish access.
 
-`primary` is the machine nomination bit. It is zero for both Check and No. Preserve `status` for denominators. A Yes can still have unresolved evidence elsewhere. `n_actions` counts positive mentions. `n_steps` counts machine groupings within an article. The original identification logic groups using action, object, actor, direction, program and condition. R10 also includes the core ID. R11-E.1 normalizes whitespace and separates public and resident groupings. A program grouping cannot establish that two descriptions have the same meaning.
+`primary` is the machine nomination bit. It is zero for both Check and No. Preserve `status` for denominators. A Yes can still have unresolved evidence elsewhere. `n_actions` counts positive mentions. `n_steps` counts machine groupings within an article. The original identification logic groups using action, object, actor, direction, program and condition. R10 also includes the core ID. R11-E.1 normalizes whitespace and separates public and resident groupings. In R11-E.3, `n_actions` counts resident mentions and `n_steps` is null when a complete machine grouping is unavailable. A program grouping cannot establish that two descriptions have the same meaning.
 
 ## Where things appear
 
 Offsets refer to Unicode code points in the supplied text. The lower bound is included and the upper bound excluded. Do not change line endings, strip text or normalize Unicode between versions. A main span can rely on an earlier or later supporting span. A human reader must determine when the last necessary fact first became available.
 
-The comparison matches overlapping main spans one to one, maximizing the number of pairs. Fully paired positions can still have different endpoints and meanings. A single shared word suffices for overlap. Conversely, two unrelated locations can repeat one action. The comparator reports span equality separately.
+The comparison matches overlapping main spans one to one, maximizing the number of pairs. Fully paired positions can still have different endpoints and meanings. A single shared Unicode code point suffices for overlap. The E.2–E.3 `by_scope` comparison counts identical pairs separately, including duplicate intervals with their multiplicity. Conversely, two unrelated locations can repeat one action. The comparator reports span equality separately.
 
 ## Evidence behind the rules
 

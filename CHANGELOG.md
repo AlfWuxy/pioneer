@@ -2,6 +2,13 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3 · 2026-12-28
+
+- Report resident actions, services, public participation and guidance to any reader separately. Keep unresolved evidence specific to each audience.
+- Review reader roles, direction, access and timing. Distinguish reopening a claim, submitting an inventory and accessing care for pets. Preserve earlier matchers and the existing default.
+- Compare exact and overlapping evidence separately. Withhold a machine step total when some resident evidence lacks a grouping.
+- See the [operation register](docs/guidance.md) and [55 priority decisions](docs/priority.md). This is an exploratory checkpoint. Public participation needs independent review.
+
 ## r11-e.2 · 2026-12-27
 
 - A clearly directed complaint about wildfire loss can count while the recipient and precise topic remain pending.
