@@ -251,21 +251,26 @@ def _prior_veto(rows, p, offset):
     return "review" if conflict else ""
 
 
-def _audit_sentence(text, span, original, current, event, engine, lexicon, mixed=False):
+def _audit_sentence(text, span, original, current, event, engine, lexicon, mixed=False, revision=None):
     a, b = span
     sentence = text[a:b]
     scoped = event and not engine.base.has(engine.base.OTHER + "|" + engine.base.FUTURE, sentence)
     disputed = relations.dispute(sentence) or bool(engine.CUES["offtopic"].search(sentence))
     used, extra = set(), []
-    for k, p in _unique(_proposals(sentence)):
+    proposals = revision.candidates(sentence) if revision else _proposals(sentence)
+    for k, p in _unique(proposals):
         start, end = p["start"] + a, p["end"] + a
-        veto = _prior_veto(original, p, a)
+        if revision:
+            i, veto, prior = revision.links.bind(original, used, k, p, a)
+        else:
+            veto = _prior_veto(original, p, a)
+            i = _matching(original, used, start, end, k, p)
         if veto == "exclude":
             continue
-        i = _matching(original, used, start, end, k, p)
         if isinstance(i, tuple):
             for idx in i:
-                _hold(current[idx], "anchor", {k} | measures.possible(original[idx]))
+                roles = revision.links.retained_roles(original[idx]) if revision else measures.possible(original[idx])
+                _hold(current[idx], "anchor", {k} | roles)
                 current[idx]["candidate_span"] = [start, end]
                 used.add(idx)
             continue
@@ -274,18 +279,29 @@ def _audit_sentence(text, span, original, current, event, engine, lexicon, mixed
         if mixed and k == "P" and not engine.base.has(engine.base.LOCAL, sentence):
             related = False
         question = k == "P" and participation.invitation_question(sentence, p)
-        if question:
+        if revision and p.get("main_clause") is not None:
+            main = sentence[p["main_clause"]:]
+            conflict = relations.dispute(main) or bool(engine.CUES["offtopic"].search(sentence))
+        elif question:
             conflict = relations.dispute(sentence.rstrip("?？")) or bool(engine.CUES["offtopic"].search(sentence))
         else:
             conflict = disputed
         kind, why = _decision(k, p, related, conflict)
+        if (revision and not related and why == "object_link"
+                and "donation_purpose" in p.get("review_fields", [])):
+            # 行为用途与事件都不明。记录两个疑点，先核对是否确属本次火灾。
+            why = "event"
         if veto == "review":
             kind, why = "U", "prior_scope"
         row = _new_evidence(k, p, kind, why, a, sentence, old)
-        if veto and old:
+        if revision:
+            revision.links.reconcile(row, old, [original[j] for j in prior], veto)
+        elif veto and old:
             row["support"] = deepcopy(old["support"])
         if k == "S":
             services.audit(text, row, engine.ROLE + "|" + engine.base.AUD)
+        if revision:
+            revision.annotate(row, p, a, old)
         if old and old["rule"] == "A.complaint_issue" and p["operation"] == "complaint":
             row["issue"] = deepcopy(old.get("issue"))
             if kind == "A":
@@ -299,6 +315,8 @@ def _audit_sentence(text, span, original, current, event, engine, lexicon, mixed
         if i not in used:
             _check_previous(row, text, sentence, engine, lexicon)
     relations.qualify(sentence, a, current + extra)
+    if revision:
+        revision.review(text, sentence, a, current + extra)
     return extra
 
 
@@ -315,10 +333,12 @@ def _units(text, engine):
         yield start, b
 
 
-def refine(text, baseline):
+def refine(text, baseline, *, revision=None):
     """从原版的副本开始。同篇比较时每行保留原下标，新增证据没有原下标。"""
     engine, lexicon = modern.review_context()
     event = engine.base.has(engine.base.LOCAL, text) and engine.base.has(engine.base.FIRE, text)
+    if revision and revision.options.CITY_IMPACT.search(text):
+        event = True
     mixed = bool(_BROAD_APPEAL.search(text))
     original = baseline["trail"]
     rows, extra = deepcopy(original), []
@@ -330,7 +350,7 @@ def refine(text, baseline):
                 raise ValueError("基准分句超界")
             cursor += 1
         current = rows[begin:cursor]
-        extra.extend(_audit_sentence(text, span, original[begin:cursor], current, event, engine, lexicon, mixed))
+        extra.extend(_audit_sentence(text, span, original[begin:cursor], current, event, engine, lexicon, mixed, revision))
         rows[begin:cursor] = current
     if cursor != len(rows):
         raise ValueError("基准轨迹未用完")
@@ -349,5 +369,5 @@ def refine(text, baseline):
     return measures.summarize(rows, baseline)
 
 
-def analyze(text):
-    return refine(text, boundaries.analyze(text))
+def analyze(text, *, revision=None):
+    return refine(text, boundaries.analyze(text), revision=revision)

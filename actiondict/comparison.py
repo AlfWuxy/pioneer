@@ -50,7 +50,8 @@ def compare_outputs(before, after):
             "machine_steps": [before["n_steps"], after["n_steps"]],
         },
     }
-    if "R11-E.3" in result["versions"] and set(result["versions"]) <= {"R11-E.2", "R11-E.3"}:
+    versions = set(result["versions"])
+    if versions & {"R11-E.3", "R11-E.3.1"} and versions <= {"R11-E.2", "R11-E.3", "R11-E.3.1"}:
         from .measures import compare_scopes
         result["by_scope"] = compare_scopes(before["trail"], after["trail"])
     return result

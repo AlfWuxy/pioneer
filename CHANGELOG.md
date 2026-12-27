@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.1 · 2026-12-28
+
+- Reconcile prior corrections and conflicting reader roles against the same evidence positions.
+- Check explicit application windows, invitation scope and cross-provider links. Document the [evidence and limits](docs/revision.md).
+- Keep E.2 and E.3 available for direct comparison. The default remains E.1.
+
 ## r11-e.3 · 2026-12-28
 
 - Report resident actions, services, public participation and guidance to any reader separately. Keep unresolved evidence specific to each audience.

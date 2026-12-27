@@ -2,7 +2,7 @@
 
 ## What the program estimates
 
-An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
+An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both. In [R11-E.3](guidance.md) and [R11-E.3.1](revision.md), use `decisions.resident` and `decisions.any` for the two audience scopes. The top-level status still describes residents.
 
 | Modern code | Interpretation | Counts in R11-E.1 resident presence |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ The historical V2 and V3 matchers return `candidate` spans. Their binary gates a
 
 Offsets refer to Unicode code points in the supplied text. The lower bound is included and the upper bound excluded. Do not change line endings, strip text or normalize Unicode between versions. A main span can rely on an earlier or later supporting span. A human reader must determine when the last necessary fact first became available.
 
-The comparison matches overlapping main spans one to one, maximizing the number of pairs. Fully paired positions can still have different endpoints and meanings. A single shared Unicode code point suffices for overlap. The E.2–E.3 `by_scope` comparison counts identical pairs separately, including duplicate intervals with their multiplicity. Conversely, two unrelated locations can repeat one action. The comparator reports span equality separately.
+The comparison matches overlapping main spans one to one, maximizing the number of pairs. Fully paired positions can still have different endpoints and meanings. A single shared Unicode code point suffices for overlap. The `by_scope` comparison for E.2, E.3 and E.3.1 counts identical pairs separately, including duplicate intervals with their multiplicity. Conversely, two unrelated locations can repeat one action. The comparator reports span equality separately.
 
 ## Evidence behind the rules
 
