@@ -1,0 +1,21 @@
+"""一次分析一篇英文正文。篇级提名、证据位置和人工结论分别处理。"""
+from . import legacy, modern
+from .comparison import compare_outputs, positive_spans
+
+VERSIONS = ("V2", "V3-A", "V3-B", "R10", "R11", "R11-E.1")
+DEFAULT = "R11-E.1"
+
+
+def analyze(text, version=DEFAULT):
+    """传入未经删改的正文。保留原始 Unicode 位置和版本号。"""
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError("正文须为非空字符串")
+    if version not in VERSIONS:
+        raise ValueError("未知版本")
+    engine = legacy if version in {"V2", "V3-A", "V3-B"} else modern
+    return {"version": version, **engine.analyze(text, version)}
+
+
+def compare(text, before, after):
+    """始终使用同一输入。左、右版本独立运行。"""
+    return compare_outputs(analyze(text, before), analyze(text, after))

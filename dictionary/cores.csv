@@ -1,0 +1,92 @@
+core,topic,name,english,area
+K-R01-01,R01,撤离或离开危险区,evacuate or leave the area,二次危险、警报、撤离
+K-R01-02,R01,查自己的撤离分区,look up your evacuation zone,二次危险、警报、撤离
+K-R01-03,R01,查封路并避开,check road closures and avoid closed roads,二次危险、警报、撤离
+K-R01-04,R01,关注官方警报和天气预警,follow official alerts and weather warnings,二次危险、警报、撤离
+K-R01-05,R01,远离泥石流和洪水,stay away from mudflow and flood hazards,二次危险、警报、撤离
+K-R01-06,R01,给房屋防雨防泥石流,protect the property from rain and debris flow,二次危险、警报、撤离
+K-R01-07,R01,收拾撤离包,pack an evacuation bag,二次危险、警报、撤离
+K-R02-01,R02,官方说安全后再回家,return home only when officials say it is safe,安全返回与进入
+K-R02-02,R02,出示证件进入火区,show ID or proof to enter the burn area,安全返回与进入
+K-R02-03,R02,进屋前先检查房屋,inspect the home before going in,安全返回与进入
+K-R02-04,R02,远离并报告现场危险,stay clear of and report on-site hazards,安全返回与进入
+K-R03-01,R03,穿戴防护用品,wear protective gear,灰尘、烟雾、污染、防护
+K-R03-02,R03,安全清理烟灰,clean ash and soot safely,灰尘、烟雾、污染、防护
+K-R03-03,R03,检测住家污染,test the home for contamination,灰尘、烟雾、污染、防护
+K-R03-04,R03,检测土壤,test the soil,灰尘、烟雾、污染、防护
+K-R03-05,R03,避免或处理不安全的自来水,avoid or treat unsafe tap water,灰尘、烟雾、污染、防护
+K-R03-06,R03,检测自来水或井水,test tap or well water,灰尘、烟雾、污染、防护
+K-R03-07,R03,留在室内、减少户外活动,stay indoors and limit outdoor activity,灰尘、烟雾、污染、防护
+K-R03-08,R03,减少室内烟尘,reduce smoke inside the home,灰尘、烟雾、污染、防护
+K-R03-09,R03,丢弃受污染的物品和食物,throw away contaminated belongings and food,灰尘、烟雾、污染、防护
+K-R03-10,R03,让孩子和宠物远离烟灰,keep children and pets away from ash,灰尘、烟雾、污染、防护
+K-R03-11,R03,洗掉身上和衣服上的烟灰,wash ash off the body and clothes,灰尘、烟雾、污染、防护
+K-R03-12,R03,在可能受污染的院子里安全种植,garden safely where soil may be contaminated,灰尘、烟雾、污染、防护
+K-R03-13,R03,避开关闭的海水和沙滩上的火灾残留物,stay out of closed ocean water and off fire debris on the beach,灰尘、烟雾、污染、防护
+K-R04-01,R04,登记政府清障,sign up for government debris removal,清障和清理项目
+K-R04-02,R04,退出并自雇清障公司,opt out and hire a private debris contractor,清障和清理项目
+K-R04-03,R04,查询并跟进清理，含投诉,check on or complain about cleanup,清障和清理项目
+K-R04-04,R04,请志愿者帮忙清理,ask volunteers for cleanup help,清障和清理项目
+K-R05-01,R05,提交保险理赔,file an insurance claim,保险、物损和理赔
+K-R05-02,R05,记录损坏和损失,document damage and losses,保险、物损和理赔
+K-R05-03,R05,跟进保险公司,follow up with the insurer,保险、物损和理赔
+K-R05-04,R05,申请临住费用或预付款,ask for living expenses or an advance,保险、物损和理赔
+K-R05-05,R05,对理赔提出争议或投诉,dispute a claim or complain to the state,保险、物损和理赔
+K-R05-06,R05,申请免列清单、延期或重测,"ask for an inventory waiver, extension or retest",保险、物损和理赔
+K-R05-07,R05,使用租客保险,use renters insurance,保险、物损和理赔
+K-R05-08,R05,用理赔款换地重建、买房或安排开支,"use the insurance payout to rebuild elsewhere, buy, or cover costs",保险、物损和理赔
+K-R05-09,R05,理赔员来前保护房屋、做临时修补,protect the home from further damage before the adjuster comes,保险、物损和理赔
+K-R06-01,R06,申请 FEMA 援助,apply for FEMA help,灾害援助、贷款、物资与就业
+K-R06-02,R06,向 FEMA 提交材料,send documents to FEMA,灾害援助、贷款、物资与就业
+K-R06-03,R06,查询或申诉 FEMA 个案,check a FEMA case or appeal,灾害援助、贷款、物资与就业
+K-R06-04,R06,申请灾害贷款,apply for a disaster loan,灾害援助、贷款、物资与就业
+K-R06-05,R06,申请失业救助,apply for unemployment help,灾害援助、贷款、物资与就业
+K-R06-06,R06,领取或申请食物援助,get food aid,灾害援助、贷款、物资与就业
+K-R06-07,R06,申请本地救助金,apply for a local relief grant,灾害援助、贷款、物资与就业
+K-R06-08,R06,领取免费家用物品,pick up free household goods,灾害援助、贷款、物资与就业
+K-R06-09,R06,向机构请求援助,ask an agency for help,灾害援助、贷款、物资与就业
+K-R06-10,R06,申请接送或车辆补助、找回被拖的车,"get rides, vehicle aid, or a towed car back",灾害援助、贷款、物资与就业
+K-R06-11,R06,找工作、再就业服务,look for work or job training,灾害援助、贷款、物资与就业
+K-R07-01,R07,找临时住房或避难所,find temporary housing or shelter,暂住、租房、房东和驱逐
+K-R07-02,R07,申请租金援助,apply for rental assistance,暂住、租房、房东和驱逐
+K-R07-03,R07,和房东处理受损住房：清理、维修、退钱、租约,"settle damage with the landlord: cleanup, repairs, refund, lease",暂住、租房、房东和驱逐
+K-R07-04,R07,应对驱逐、寻求帮助,get help facing eviction,暂住、租房、房东和驱逐
+K-R07-05,R07,举报涨租或房屋状况,report rent gouging or unsafe housing,暂住、租房、房东和驱逐
+K-R08-01,R08,申请重建许可,apply for a rebuilding permit,修复、重建和许可
+K-R08-02,R08,去许可中心办理,visit a permit center,修复、重建和许可
+K-R08-03,R08,申请许可费减免,ask for permit fee relief,修复、重建和许可
+K-R08-04,R08,选图纸、雇设计师或施工方,choose a plan and hire a designer or builder,修复、重建和许可
+K-R08-05,R08,用防火材料重建,rebuild with fire-resistant materials,修复、重建和许可
+K-R08-06,R08,申请非营利维修或重建,apply for nonprofit repair or rebuilding help,修复、重建和许可
+K-R08-07,R08,在自家地块临时居住并办手续,"live on the lot during rebuilding, with the permit",修复、重建和许可
+K-R08-08,R08,申请重建补贴或返款,apply for a rebuilding rebate or subsidy,修复、重建和许可
+K-R08-09,R08,不重建，卖掉地块或搬走,sell the burned lot or move instead of rebuilding,修复、重建和许可
+K-R09-01,R09,申请房产税减免,ask for property tax relief,税、贷款宽限、法律与索赔计划
+K-R09-02,R09,报税时申报火灾损失,claim fire losses on taxes,税、贷款宽限、法律与索赔计划
+K-R09-03,R09,向贷款机构申请宽限,ask the mortgage lender for relief,税、贷款宽限、法律与索赔计划
+K-R09-04,R09,获得免费法律帮助,get free legal help,税、贷款宽限、法律与索赔计划
+K-R09-05,R09,参加讲座或法律门诊,attend a recovery workshop or clinic,税、贷款宽限、法律与索赔计划
+K-R09-06,R09,向电力公司赔偿计划索赔,file a claim with the utility compensation program,税、贷款宽限、法律与索赔计划
+K-R10-01,R10,照顾情绪：找辅导、打热线、少看火灾新闻,"get counseling, call a support line, or limit fire news",身心医疗、药品和检测
+K-R10-02,R10,就医、补药、补设备,"get medical care, medicine or equipment",身心医疗、药品和检测
+K-R10-03,R10,做血铅检测,get a blood lead test,身心医疗、药品和检测
+K-R11-01,R11,恢复水电气,"get power, gas or water restored",公用事业、证件、邮件
+K-R11-02,R11,关闭水电气,turn off utilities,公用事业、证件、邮件
+K-R11-03,R11,补办证件,replace lost documents,公用事业、证件、邮件
+K-R11-04,R11,转寄或领取邮件,forward or pick up mail,公用事业、证件、邮件
+K-R11-05,R11,处理水电气账单和账户,deal with utility bills and accounts,公用事业、证件、邮件
+K-R12-01,R12,去恢复中心,visit a recovery center,导航、恢复中心和个案支持
+K-R12-02,R12,打 211 或查恢复网站,call 211 or check the recovery website,导航、恢复中心和个案支持
+K-R12-03,R12,申请灾后个案管理员,request a disaster case manager,导航、恢复中心和个案支持
+K-R12-04,R12,联系社区恢复组织,contact a community recovery group,导航、恢复中心和个案支持
+K-R12-05,R12,寻找失联亲友,look for missing relatives or friends,导航、恢复中心和个案支持
+K-R13-01,R13,雇人前核查承包商,check a contractor before hiring,防骗、合同与承包商核验
+K-R13-02,R13,签书面合同、限制预付,get a written contract and limit payments,防骗、合同与承包商核验
+K-R13-03,R13,防范并举报诈骗,avoid and report scams,防骗、合同与承包商核验
+K-R14-01,R14,找回宠物、获得动物援助,find lost pets and get animal help,动物和宠物
+K-R14-02,R14,在家照料受灾宠物和牲畜,care for pets and livestock affected by the fire,动物和宠物
+K-R15-01,R15,孩子入学、转学、领校内支持,"enroll, transfer or get help for children in school",教育与照护
+K-R15-02,R15,找或申请托儿,find or apply for child care,教育与照护
+K-PUB1-01,PUB1,捐钱捐物,donate money or goods,捐助与劝阻
+K-PUB2-01,PUB2,志愿服务或帮助邻居,volunteer or help neighbors,志愿帮助
+K-PUB3-01,PUB3,参与公共决策,take part in public decisions,公共参与

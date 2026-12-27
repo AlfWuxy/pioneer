@@ -1,0 +1,37 @@
+# Reading the outputs
+
+## What the program estimates
+
+An article contributes at most one nomination to a presence measure. A second action can change the inventory while leaving the article count unchanged. This is why the API reports both.
+
+| Modern code | Interpretation | Counts in R11-E.1 resident presence |
+| --- | --- | --- |
+| A | Direction to a resident to take or avoid an action | Yes |
+| S | Service with a beneficiary and usable access evidence | Yes |
+| U | Evidence unresolved | Retained for review |
+| R0 | Resource mention without sufficient access or audience evidence | No |
+| P | Public participation, volunteering or donation guidance | Stored separately |
+| X | Other or excluded item | No |
+
+The historical V2 and V3 matchers return `candidate` spans. Their binary gates and scope differ from the modern codes. For R11-E.1 a valid deadline alone can provide access to a service if it belongs to that service. A publication date or an unrelated time does not establish access.
+
+`primary` is the machine nomination bit. It is zero for both Check and No. Preserve `status` for denominators. A Yes can still have unresolved evidence elsewhere. `n_actions` counts positive mentions. `n_steps` counts machine groupings within an article. The original identification logic groups using action, object, actor, direction, program and condition. R10 also includes the core ID. R11-E.1 normalizes whitespace and separates public and resident groupings. A program grouping cannot establish that two descriptions have the same meaning.
+
+## Where things appear
+
+Offsets refer to Unicode code points in the supplied text. The lower bound is included and the upper bound excluded. Do not change line endings, strip text or normalize Unicode between versions. A main span can rely on an earlier or later supporting span. A human reader must determine when the last necessary fact first became available.
+
+The comparison matches overlapping main spans one to one, maximizing the number of pairs. Fully paired positions can still have different endpoints and meanings. A single shared word suffices for overlap. Conversely, two unrelated locations can repeat one action. The comparator reports span equality separately.
+
+## Evidence behind the rules
+
+- [Core sources](../dictionary/core_sources.csv) records 153 relationships to 109 public URLs. The historical review marked 141 as direct and 12 as partial. They support candidate concepts. They cannot certify classifications in an article.
+- [Rule-specific references](../dictionary/rule_sources.csv) contains 11 narrower source notes. The catalog joins on complete rule IDs. For example, K-R05-05/p5 links to S02, S09 and S10. S01 is attached to other forms within the same concept. The source may describe a contrasting situation.
+- [Annotations](../dictionary/annotations.csv) preserves the initial review category and a 55-item discussion list. Exactly 52 are context questions and three concern the classification of frames F048, F051 and F119. The source review and the discussion priority do not determine the article label.
+- Numbers, organization names and contact expressions are historical lexical features. For example, an [archived LA County notice](https://lacounty.gov/2025/03/10/la-county-household-relief-grant-application-period-closes-march-12/) describes a time-limited grant. No current service availability should be inferred from the dictionary.
+
+## Research status
+
+An independent evaluation should measure missed and extra articles separately from missed and extra actions or locations. Retain unresolved cases, document the denominator and account for near-duplicate families. A separate full-text reading is needed before reviewers see automated cues. Engineering checks, development counts and agreement between versions cannot establish precision, recall or effects on readers.
+
+The public projection retains self-developed rules and contextual code. It omits source articles, historical examples, per-document outputs, calibration counts, internal notes, correspondence and data access code. The assistant helped export these materials, write tooling and run engineering checks. Human adjudication is separate. These files do not provide a licensed corpus or a complete replication of the underlying research.

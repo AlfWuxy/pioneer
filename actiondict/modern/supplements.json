@@ -1,0 +1,114 @@
+[
+  {
+    "code": "D01",
+    "core": "K-R01-04",
+    "act": "subscribe",
+    "object": "emergency alerts",
+    "regex": "(?P<v>sign up|register|enroll|subscribe)\\s+(?:for|to(?: receive)?)\\s+(?P<o>(?:the\\s+|local\\s+|county's\\s+|wireless\\s+|emergency\\s+|fire\\s+|weather\\s+|evacuation\\s+|public safety\\s+|free\\s+){0,5}(?:alerts?|notifications?|warnings?|alert system|alert program|text alerts?|alert\\s*la(?:\\s+county)?))\\b"
+  },
+  {
+    "code": "D02",
+    "core": "K-R05-01",
+    "act": "file",
+    "object": "insurance claim",
+    "regex": "(?P<v>file|open|submit|make|initiate)\\s+(?:a\\s+|an\\s+|their\\s+|your\\s+|the\\s+|new\\s+|first\\s+|individual\\s+|initial\\s+|homeowners['’]?\\s+|property\\s+|fire\\s+){0,4}(?P<o>(?:insurance\\s+)?claims?)\\b"
+  },
+  {
+    "code": "D03",
+    "core": "K-R04-01",
+    "act": "complete",
+    "object": "right of entry form",
+    "regex": "(?P<v>complete|sign|submit|fill out|turn in|file|return|provide)\\s+(?:the\\s+|a\\s+|an\\s+|your\\s+|their\\s+|completed\\s+|signed\\s+){0,4}(?P<o>(?:right[- ]of[- ]entry|r\\.?o\\.?e\\.?)(?:\\s+(?:permit|agreement|forms?|paperwork|documents?))?)\\b"
+  },
+  {
+    "code": "D04",
+    "core": "K-R04-02",
+    "act": "opt out",
+    "object": "public debris removal",
+    "regex": "(?P<v>opt out|withdraw)\\s+(?:of\\s+|from\\s+)?(?:the\\s+|free\\s+|government[- ]funded\\s+|government\\s+|federal\\s+|county\\s+|public\\s+|state\\s+|private property\\s+){0,4}(?P<o>(?:debris|cleanup|clean-up|clean up)(?:\\s+removal)?(?:\\s+program)?)\\b"
+  },
+  {
+    "code": "D05",
+    "core": "K-R01-01",
+    "act": "evacuate",
+    "object": "unsafe area",
+    "regex": "(?P<v>evacuate|leave|get out of)\\s+(?:their\\s+|your\\s+|the\\s+|affected\\s+|impacted\\s+|low[- ]lying\\s+){0,3}(?P<o>areas?|zones?|homes?|canyons?|neighborhoods?|communities|residences?)\\b"
+  },
+  {
+    "code": "D06",
+    "core": "K-R03-01",
+    "act": "wear",
+    "object": "protective equipment",
+    "regex": "(?P<v>wear|use|put on)\\s+(?:a\\s+|an\\s+|the\\s+|well[- ]fitting\\s+|properly fitted\\s+|protective\\s+|proper\\s+|certified\\s+){0,4}(?P<o>(?:n[- ]?95|kn[- ]?95|p[- ]?100|n[- ]?100)(?:\\s+(?:respirators?|masks?))?|respirators?|masks?|goggles?|gloves?)\\b"
+  },
+  {
+    "code": "D07",
+    "core": "K-R06-01",
+    "act": "apply",
+    "object": "FEMA assistance",
+    "regex": "(?P<v>apply|register|sign up)\\s+(?:for\\s+|with\\s+|to receive\\s+|the\\s+|individual\\s+|federal\\s+|direct\\s+){0,4}(?P<o>fema(?:'s)?(?:\\s+(?:individual|disaster|financial|emergency|rental)){0,2}(?:\\s+(?:aid|assistance|grants?|benefits?))?|disaster assistance)\\b"
+  },
+  {
+    "code": "D08",
+    "core": "K-R02-01",
+    "act": "return",
+    "object": "home",
+    "regex": "(?P<v>return|go back|come back|reenter|re-enter)\\s+(?:to\\s+|their\\s+|your\\s+|damaged\\s+|burned\\s+|the\\s+){0,3}(?P<o>homes?|properties|residences?)\\b"
+  },
+  {
+    "code": "D09",
+    "core": "K-R04-01",
+    "act": "enroll",
+    "object": "public debris removal",
+    "regex": "(?P<v>sign up|opt in|enroll|register|apply)\\s+(?:in\\s+|to\\s+|for\\s+|the\\s+|a\\s+|free\\s+|public\\s+|government[- ]funded\\s+|federal\\s+|private property\\s+|county\\s+){0,6}(?P<o>debris[- ]removal(?:\\s+program)?)\\b"
+  },
+  {
+    "code": "D10",
+    "core": "K-R05-03",
+    "act": "contact",
+    "object": "insurer",
+    "regex": "(?P<v>contact|call|notify|reach out to|ask|speak with|speak to|check with)\\s+(?:your\\s+|their\\s+|the\\s+|an\\s+|homeowners['’]?\\s+){0,3}(?P<o>insurers?|insurance (?:companies|company|agents?|providers?|carriers?|adjusters?)|claims? adjusters?)\\b"
+  },
+  {
+    "code": "D11",
+    "core": "K-R03-04",
+    "act": "test",
+    "object": "soil",
+    "regex": "(?P<v>test|sample|check|arrange testing of|get|have)\\s+(?:the\\s+|your\\s+|their\\s+|garden\\s+|yard\\s+|property.s\\s+|residential\\s+){0,3}(?P<o>soil(?:\\s+(?:sampled|checked|tested|testing))?)\\b"
+  },
+  {
+    "code": "D12",
+    "core": "K-R03-06",
+    "act": "test",
+    "object": "drinking water",
+    "regex": "(?P<v>test|sample|check|get|have)\\s+(?:their\\s+|your\\s+|the\\s+|private\\s+){0,3}(?P<o>(?:(?:drinking|tap|well)\\s+)?water(?:\\s+(?:sampled|checked|tested|testing))?)\\b"
+  },
+  {
+    "code": "D13",
+    "core": "K-R06-02",
+    "act": "submit",
+    "object": "FEMA documents",
+    "regex": "(?P<v>submit|upload|send|provide|bring|return)\\s+(?:your\\s+|their\\s+|the\\s+|additional\\s+|required\\s+|a\\s+|supporting\\s+){0,4}(?P<o>documentation|documents?|proof of (?:identity|occupancy|ownership|residency)|copies of receipts)\\b"
+  },
+  {
+    "code": "D14",
+    "core": "K-R12-02",
+    "act": "contact",
+    "object": "recovery information",
+    "regex": "(?P<v>dial|call|text|visit|go to|check)\\s+(?:the\\s+)?(?P<o>2[- ]?1[- ]?1|(?:www\\.)?(?:recovery\\.lacounty\\.gov|lacounty\\.gov/recovery|recovery\\.lacity\\.gov|disasterassistance\\.gov|211la\\.org)(?:/[a-z0-9_./-]*)?)\\b"
+  },
+  {
+    "code": "D15",
+    "core": "K-R08-01",
+    "act": "apply",
+    "object": "rebuilding permit",
+    "regex": "(?P<v>apply for|file for|request|obtain|submit|secure)\\s+(?:the\\s+|their\\s+|a\\s+|your\\s+){0,3}(?P<o>(?:rebuilding|building|reconstruction|repair|construction)\\s+permits?(?:\\s+applications?)?)\\b"
+  },
+  {
+    "code": "D16",
+    "core": "K-R01-06",
+    "act": "collect",
+    "object": "sandbags",
+    "regex": "(?P<v>pick up|collect|obtain|fill|request)\\s+(?:empty\\s+|free\\s+|unfilled\\s+|the\\s+|their\\s+|your\\s+){0,3}(?P<o>sandbags?)\\b"
+  }
+]

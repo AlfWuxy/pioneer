@@ -1,9 +1,38 @@
 # Action Dictionary
 
-An experimental, versioned dictionary for studying how news coverage of wildfire recovery describes actions residents can take.
+What can readers do after a wildfire, according to a news article? This project tracks two separate questions. **Does the article offer any guidance to affected residents? Which actions does it describe, and where?**
 
-This archival checkpoint contains the [September baseline and November matchers](actiondict/legacy/), the [five September rule tables](actiondict/legacy/archive/README.md) and [24 recoverable dictionary states](history/README.md). Their publication date records the import. Earlier edits were made outside this repository.
+This checkpoint reproduces six exploratory matchers. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
 
-Run `python3 history/snapshot.py` to list the dictionary snapshots. Run `python3 -B -m unittest discover -s tests` to check their structure. Historical contact terms are lexical patterns only. No article text, individual judgments or study datasets are distributed here.
+## Run locally
 
-本次导入保留早期规则和可以复原的历史差量。词表相同的版本，识别逻辑仍可能不同。每个版本的可用范围见历史索引。
+Python 3.9+ with the standard library. Run commands from the repository root. Supply one authorized article body in UTF-8 through standard input. The analysis runs offline.
+
+```sh
+python3 -B -m actiondict --list
+python3 -B -m actiondict --version R11-E.1 < /path/to/your/article.txt
+python3 -B -m actiondict --compare V2 --version R11-E.1 < /path/to/your/article.txt
+python3 -B tools/build_catalog.py --check
+python3 -B -m unittest discover -s tests
+```
+
+Use `--details` only in an authorized local workspace. It returns positions and rule IDs. Keep those outputs private. `Check` is unresolved. `No` means the program found no qualifying evidence. A blank or unreadable input fails instead of producing a negative label.
+
+## Find a version
+
+| Name | Contents |
+| --- | --- |
+| [V2](actiondict/legacy/rules_v2.json) | 339 rules, within a clause |
+| [V3-A and V3-B](actiondict/legacy/rules_v3.json) | 416 shared rules for 339 parent concepts. X3 can inherit an audience cue from a preceding segment. X2 omits that route. |
+| [R10](actiondict/modern/_r10.py) | Final R10.4 development snapshot, including 170 action–object frames |
+| [R11](actiondict/modern/_r11.py) | Additional context checks and 16 supplemental rules |
+| [R11-E.1](actiondict/modern/__init__.py) | Rechecks service access. Supplemental matches go to a separate review queue. |
+| [Earlier states](history/README.md) | 24 reconstructable dictionary states and [five September rule iterations](actiondict/legacy/archive/README.md). Availability of an old rule table does not imply that its full matcher has been reconstructed. |
+
+The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
+
+## 中文使用说明
+
+从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。比较结果将篇级变动、证据位置和机器归并的步骤分列。完整步骤、首次出现和主题仍需真人核对。
+
+这里只发布独立整理的词表、代码和来源索引。历史联系方式只用于匹配措辞。请勿在 issue、提交或讨论中贴报道、个人资料或逐篇结果。这个独立的研究工具没有获得任何机构背书。仓库目前未另行指定开源许可。
