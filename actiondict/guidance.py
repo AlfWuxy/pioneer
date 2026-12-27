@@ -357,6 +357,9 @@ def refine(text, baseline, *, revision=None):
         rows[begin:cursor] = current
     if cursor != len(rows):
         raise ValueError("基准轨迹未用完")
+    # E.3.8 的并列求助需要同时核对分号两侧的旧判，不能从被撤回的首项继承受众。
+    if hasattr(revision, "review_group"):
+        revision.review_group(text, rows + extra)
     for i, (old, row) in enumerate(zip(original, rows)):
         if row != old:
             row["e2"] = {k: deepcopy(old.get(k)) for k in _CHANGE}

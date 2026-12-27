@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.8 · 2026-12-28
+
+- Link contact verbs, methods, recipients and eligibility information. Recheck when an apparent verb describes a provider's channel.
+- Check the earlier decisions on all items before sharing a beneficiary and schedule across coordinated helplines. The default and previous interfaces remain available.
+- [Sources, field meanings and limits](docs/contact.md)
+
 ## r11-e.3.7 · 2026-12-28
 
 - Preserve beneficiary-specific time limits and concrete schedules. Keep qualifying dates and provider response times separate.

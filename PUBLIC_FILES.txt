@@ -9,6 +9,7 @@ actiondict/access.py
 actiondict/boundaries.py
 actiondict/choices.py
 actiondict/comparison.py
+actiondict/contact.py
 actiondict/context.py
 actiondict/evidence.py
 actiondict/focus.py
@@ -46,6 +47,7 @@ docs/access.md
 docs/boundaries.md
 docs/checkpoints.md
 docs/choices.md
+docs/contact.md
 docs/evidence.md
 docs/focus.md
 docs/grounding.md
@@ -81,6 +83,7 @@ tests/test_boundaries.py
 tests/test_catalog.py
 tests/test_checkpoint.py
 tests/test_choices.py
+tests/test_contact.py
 tests/test_comparison.py
 tests/test_context.py
 tests/test_evidence.py
