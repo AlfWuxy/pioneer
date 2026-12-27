@@ -13,6 +13,7 @@ actiondict/evidence.py
 actiondict/focus.py
 actiondict/grounding.py
 actiondict/guidance.py
+actiondict/headings.py
 actiondict/invitation.py
 actiondict/legacy/__init__.py
 actiondict/legacy/_matcher.py
@@ -46,6 +47,7 @@ docs/evidence.md
 docs/focus.md
 docs/grounding.md
 docs/guidance.md
+docs/headings.md
 docs/measurement.md
 docs/priority.md
 docs/revision.md
@@ -81,6 +83,7 @@ tests/test_evidence.py
 tests/test_focus.py
 tests/test_grounding.py
 tests/test_guidance.py
+tests/test_headings.py
 tests/test_history.py
 tests/test_legacy.py
 tests/test_modern.py

@@ -2,7 +2,7 @@
 from . import legacy, modern
 from .comparison import compare_outputs, positive_spans
 
-VERSIONS = ("V2", "V3-A", "V3-B", "R10", "R11", "R11-E.1", "R11-E.2", "R11-E.3", "R11-E.3.1", "R11-E.3.2", "R11-E.3.3", "R11-E.3.4", "R11-E.3.5")
+VERSIONS = ("V2", "V3-A", "V3-B", "R10", "R11", "R11-E.1", "R11-E.2", "R11-E.3", "R11-E.3.1", "R11-E.3.2", "R11-E.3.3", "R11-E.3.4", "R11-E.3.5", "R11-E.3.6")
 SCOPED_VERSIONS = frozenset(v for v in VERSIONS if v == "R11-E.3" or v.startswith("R11-E.3."))
 DEFAULT = "R11-E.1"
 
@@ -13,6 +13,9 @@ def analyze(text, version=DEFAULT):
         raise ValueError("正文须为非空字符串")
     if version not in VERSIONS:
         raise ValueError("未知版本")
+    if version == "R11-E.3.6":
+        from . import guidance, headings
+        return {"version": version, **guidance.analyze(text, revision=headings)}
     if version == "R11-E.3.5":
         from . import focus, guidance
         return {"version": version, **guidance.analyze(text, revision=focus)}

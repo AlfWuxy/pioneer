@@ -2,7 +2,9 @@
 
 What can readers do after a wildfire, according to a news article? This project tracks two separate questions. **Does the article offer any guidance to affected residents? Which actions does it describe, and where?**
 
-The repository includes thirteen exploratory matchers. [R11-E.3.5](docs/focus.md) separates an instruction from its conditions, purpose and shared objects. [R11-E.3.4](docs/choices.md) checks the specific choices offered to a reader, including an appeal, a complaint or a public invitation. [R11-E.3.3](docs/grounding.md) offers a conservative screen for earlier nominations supported by a topic cue without a recorded verb. Compare it with [R11-E.3.2](docs/evidence.md) to see which decisions depend on this evidence. A software gap can trigger review even when a person would understand the instruction. The [scope definitions](docs/guidance.md) are unchanged. Each E.3 release also measures guidance to any reader, including public participants. The default remains R11-E.1 for existing scripts. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
+The repository includes fourteen exploratory matchers. [R11-E.3.6](docs/headings.md) distinguishes a heading from an invitation, an expression of interest and a request for future notices. From E.3 onward, the analyzer reports guidance for residents and guidance for any reader separately. A program can leave a clear instruction unresolved when it cannot link the supporting words. Independent human review is necessary before using these nominations as research estimates.
+
+The default remains R11-E.1 for existing scripts. Only the rules, code, tests and provenance are public. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
 
 ## Run locally
 
@@ -10,9 +12,9 @@ Python 3.9+ with the standard library. Run commands from the repository root. Su
 
 ```sh
 python3 -B -m actiondict --list
-python3 -B -m actiondict --version R11-E.3.5 < /path/to/your/article.txt
-python3 -B -m actiondict --compare R11-E.2 --version R11-E.3.5 < /path/to/your/article.txt
-python3 -B -m actiondict --compare R11-E.3.4 --version R11-E.3.5 < /path/to/your/article.txt
+python3 -B -m actiondict --version R11-E.3.6 < /path/to/your/article.txt
+python3 -B -m actiondict --compare R11-E.2 --version R11-E.3.6 < /path/to/your/article.txt
+python3 -B -m actiondict --compare R11-E.3.5 --version R11-E.3.6 < /path/to/your/article.txt
 python3 -B tools/build_catalog.py --check
 python3 -B -m unittest discover -s tests
 ```
@@ -35,13 +37,16 @@ Use `--details` only in an authorized local workspace. It returns positions and 
 | [R11-E.3.3](docs/grounding.md) | Rechecks the action behind inherited context cues. Flags missing links and keeps the previous position available for comparison. |
 | [R11-E.3.4](docs/choices.md) | Checks rights, complaint roles and public invitations. Distinguishes an alternative from a way of carrying out one action. |
 | [R11-E.3.5](docs/focus.md) | Checks whether terms express an instruction, a condition, a shared object or the purpose of a task. |
+| [R11-E.3.6](docs/headings.md) | Separates registration, interest and notices. Keeps isolated headings and unresolved purposes for review. |
 | [Earlier states](history/README.md) | 24 reconstructable dictionary states and [five September rule iterations](actiondict/legacy/archive/README.md). Availability of an old rule table does not imply that its full matcher has been reconstructed. |
 
-The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. For the contextual checks, see [the operation register](docs/guidance.md#operation-register), [E.3.1 revisions](docs/revision.md), [E.3.2 evidence notes](docs/evidence.md), [E.3.3 link checks](docs/grounding.md), [E.3.4 reader choices](docs/choices.md) and [E.3.5 conditions and purposes](docs/focus.md). Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
+The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. For the contextual checks, see [the operation register](docs/guidance.md#operation-register), [E.3.1 revisions](docs/revision.md), [E.3.2 evidence notes](docs/evidence.md), [E.3.3 link checks](docs/grounding.md), [E.3.4 reader choices](docs/choices.md), [E.3.5 conditions and purposes](docs/focus.md) and [E.3.6 registrations](docs/headings.md). Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.
 
 ## 中文使用说明
 
 从 [1,496 条可读规则](dictionary/rules.csv) 查编号，用 [历史索引](history/README.md) 回看旧版。运行时用 `--version` 指定版本，`--compare` 指定左侧基准。从 R11-E.3 起，各版的 `decisions.resident` 统计居民指引，`decisions.any` 另纳入公众参与等读者指引。比较结果将篇级变动、证据位置和机器归并的步骤分列。`null` 表示步骤无法完整归并。完整步骤、首次出现和主题仍需真人核对。
+
+[R11-E.3.6](docs/headings.md) 区分栏目、登记意向、接收消息和报名。若本次火灾的归属仍须结合上下文确认，新识别的意向或订阅动作只提示公众复读。
 
 [R11-E.3.5](docs/focus.md) 区分主要动作、前提、条件和受事。例如，业主此前未提交表格可能是办理下一项手续的前提，不能据此认定报道要求这些业主现在交表。
 

@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.6 · 2026-12-28
+
+- Distinguish isolated headings and form names from invitations, including common list formatting.
+- Locate volunteer registration, interest lists and opportunity notices separately. Retain missing purpose links for public review.
+- Keep previous releases and the default. [Sources, implementation and remaining questions](docs/headings.md)
+
 ## r11-e.3.5 · 2026-12-28
 
 - Separate directions from prior events, consulted topics and shared objects. Record relevant deadlines and conditions.

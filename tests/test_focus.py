@@ -188,7 +188,7 @@ class Coordinates(unittest.TestCase):
 
     def test_version_boundaries(self):
         new = "R11-E.3.5"
-        self.assertEqual(VERSIONS[-1], new)
+        self.assertIn(new, VERSIONS)
         self.assertEqual(DEFAULT, "R11-E.1")
         self.assertEqual(analyze("◇")["version"], DEFAULT)
         for version in VERSIONS:
