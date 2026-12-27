@@ -1,0 +1,19 @@
+{
+  "frames": {
+    "F137": {"core_id": "K-R07-03", "act": "appeal", "object": "security deposit decision", "expressions": ["contest", "appeal", "file", "submit", "request"], "target_regex": "(?:security )?deposit appeals?|deposit dispute|deposit (?:refunds?|returns?|claims?)|retention of (?:a |the )?deposit"},
+    "F138": {"core_id": "K-R07-02", "act": "request", "object": "replacement housing assistance", "expressions": ["apply", "request", "seek", "claim", "file"], "target_regex": "replacement deposits?|relocation costs?|moving expenses?|moving allowances?|relocation declarations?|housing certificates?"},
+    "F139": {"core_id": "K-R07-01", "act": "renew", "object": "temporary lodging voucher", "expressions": ["renew", "extend", "request", "replace"], "target_regex": "motel vouchers?|hotel vouchers?|temporary lodging vouchers?|emergency lodging vouchers?"},
+    "F140": {"core_id": "K-R11-03", "act": "order", "object": "replacement record", "expressions": ["order", "request", "apply", "replace", "obtain"], "target_regex": "household occupancy cards?|occupancy records?|household registration|replacement identification|identity documents?|proof of residence"},
+    "F141": {"core_id": "K-R15-01", "act": "request", "object": "replacement school record", "expressions": ["order", "obtain", "request", "ask", "replace"], "target_regex": "school enrollment certificates?|school certificates?|attendance records?|attendance history|school transcripts?|enrollment records?"},
+    "F142": {"core_id": "K-R15-01", "act": "claim", "object": "school expense reimbursement", "expressions": ["apply", "request", "claim", "submit", "seek"], "target_regex": "reimbursement for .{0,28}(?:uniforms?|school supplies)|replacement school uniforms?|school expense grants?"},
+    "F143": {"core_id": "K-R06-07", "act": "submit", "object": "aid extension document", "expressions": ["submit", "send", "mail", "return", "sign", "complete", "file"], "target_regex": "(?:\\w+ )?(?:renewal|extension|award|claim) (?:cards?|slips?|forms?)"},
+    "F144": {"core_id": "K-R07-03", "act": "copy", "object": "lease", "expressions": ["copy", "make a copy of", "make a separate copy of", "retain", "store"], "target_regex": "lease|leases|rental agreements?"},
+    "F145": {"core_id": "K-R06-08", "act": "show", "object": "collection ticket", "expressions": ["show", "present", "bring", "display"], "target_regex": "(?:matching |claim |entry |service |collection )?(?:tickets?|stubs?|pickup cards?)"},
+    "F146": {"core_id": "K-R05-04", "act": "submit", "object": "lodging receipts", "expressions": ["submit", "send", "mail", "forward", "upload"], "target_regex": "hotel receipts?|overnight expenses?|lodging receipts?|motel receipts?|living expense statements?"},
+    "F147": {"core_id": "K-R08-01", "act": "request", "object": "building plans", "expressions": ["ask", "obtain", "request", "borrow", "collect"], "target_regex": "floor plans?|building plans?|blueprints"},
+    "F148": {"core_id": "K-R13-02", "act": "sign", "object": "waiver", "expressions": ["sign", "agree to", "accept"], "target_regex": "blanket waivers?|liability waivers?|releases? of liability"},
+    "F149": {"core_id": "K-PUB1-01", "act": "donate", "object": "donated material", "expressions": ["contribute", "pledge", "give", "drop off", "donate", "send", "bring"], "target_regex": "supplies|food|clothing|clothes|coats?|bedding|toiletries|books?|school supplies|pillowcases?"},
+    "F150": {"core_id": "K-PUB2-01", "act": "volunteer", "object": "volunteer shift", "expressions": ["offer", "commit", "volunteer", "sign up", "join"], "target_regex": "shifts?|sorting|packing|distribution|driving|deliveries|collection"},
+    "F151": {"core_id": "K-PUB3-01", "act": "participate", "object": "public consultation", "expressions": ["speak", "comment", "attend", "debate", "protest", "join"], "target_regex": "consultation|public debate|budget hearing|civic forum|public meeting"}
+  }
+}

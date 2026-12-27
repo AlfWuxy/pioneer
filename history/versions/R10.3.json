@@ -1,0 +1,8 @@
+{
+  "frames": {
+    "F152": {"core_id": "K-R15-01", "act": "collect", "object": "school materials", "expressions": ["pick up", "collect", "reserve", "obtain", "request"], "target_regex": "(?:replacement |new |donated )?(?:school bags?|backpacks?|school uniforms?|school books?|classroom materials?|textbooks?)"},
+    "F153": {"core_id": "K-R06-10", "act": "request", "object": "transit pass", "expressions": ["request", "order", "pick up", "collect", "obtain", "apply for", "renew"], "target_regex": "(?:replacement |new |free )?(?:transit|bus|train|rail|metro|transportation) (?:tickets?|passes|pass|vouchers?|cards?)"},
+    "F154": {"core_id": "K-R07-02", "act": "apply", "object": "housing subsidy", "expressions": ["apply", "register", "request", "seek", "file"], "target_regex": "rent subsidies|rent supplements?|room subsid(?:y|ies)|lodging allowances?|housing subsid(?:y|ies)"},
+    "F155": {"core_id": "K-R06-08", "act": "collect", "object": "household relief goods", "expressions": ["collect", "choose", "pick up", "obtain", "request", "reserve", "take home"], "target_regex": "(?:winter )?coats?|kitchenware|cookware|household goods|household supplies|kitchen sets?|lamps?|clothing kits?|storage lockers?"}
+  }
+}

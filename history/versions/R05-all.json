@@ -1,0 +1,6 @@
+{
+  "rules": {
+    "RX-Y014": {"concept_id": "AC-24014", "theme": "R03", "actor": "resident", "polarity": "AFF", "action": "seal", "object": "soil sample bag", "verbs": ["seal", "close"], "objects": ["soil sample bag", "soil bag", "zip-top bag containing the soil", "soil collection bag", "bag of soil"]},
+    "RX-Y015": {"concept_id": "AC-24015", "theme": "R05", "actor": "resident", "polarity": "AFF", "action": "check", "object": "zip code for insurance moratorium", "verbs": ["check", "look up", "verify", "confirm"], "objects": ["zip code", "zip codes", "zip code eligibility", "zip code coverage", "zip"]}
+  }
+}

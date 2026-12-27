@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "RX-A041": {"verbs": ["check", "review", "consult", "read"], "objects": ["soil sampling instructions", "soil sample collection procedures", "soil sampling collection procedure", "county soil testing instructions"], "pairs": [{"verbs": ["check", "review", "consult", "read"], "objects": ["soil sampling instructions", "soil sample collection procedures", "soil sampling collection procedure", "county soil testing instructions"]}]},
+    "RX-A059": null,
+    "RX-D001": {"objects": ["disaster distress helpline", "samhsa disaster distress helpline", "calhope warm line", "988", "988 suicide and crisis lifeline", "988 lifeline", "988 crisis line", "800-854-7771", "1-800-854-7771", "la county mental health help line", "county mental health help line", "dmh help line"], "pairs": [{"verbs": ["call", "contact", "reach out to"], "objects": ["disaster distress helpline", "samhsa disaster distress helpline"]}, {"verbs": ["call", "contact", "reach out to"], "objects": ["calhope warm line"]}, {"verbs": ["text"], "objects": ["disaster distress helpline", "samhsa disaster distress helpline"]}, {"verbs": ["call", "text"], "objects": ["988", "988 suicide and crisis lifeline", "988 lifeline", "988 crisis line"]}, {"verbs": ["call", "dial"], "objects": ["800-854-7771", "1-800-854-7771", "la county mental health help line", "county mental health help line", "dmh help line"]}]},
+    "RX-D002": {"verbs": ["seek", "ask for", "request", "get"], "objects": ["help from a counselor", "support from a counselor", "emotional support from a counselor", "help from a crisis counselor", "support from counselors"], "pairs": [{"verbs": ["seek", "ask for", "request", "get"], "objects": ["help from a counselor", "support from a counselor", "emotional support from a counselor", "help from a crisis counselor", "support from counselors"]}]},
+    "RX-D017": null,
+    "RX-D024": null,
+    "RX-D029": null,
+    "RX-D031": null,
+    "RX-F002": null,
+    "RX-G039": null,
+    "RX-H012": null,
+    "RX-H043": null,
+    "RX-H044": null,
+    "RX-H045": null,
+    "RX-I016": null,
+    "RX-J026": null,
+    "RX-J030": null,
+    "RX-K002": null
+  }
+}

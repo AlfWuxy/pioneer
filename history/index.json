@@ -1,0 +1,280 @@
+{
+  "R00": {
+    "base": null,
+    "file": "R00.json",
+    "counts": {
+      "rules": 182,
+      "concepts": 182
+    },
+    "sha256": "00d822edfc1235d55fbf86aa42e0a810ff4368e3b9bcbf88f0f232d079250c6e",
+    "change": "归档候选词表"
+  },
+  "R01": {
+    "base": "R00",
+    "file": "R01.json",
+    "counts": {
+      "rules": 182,
+      "concepts": 182
+    },
+    "sha256": "6eab4e6ef98ba289a89e83ad83bca66244de38c084bf3590c80738af29cf5967",
+    "change": "归档候选词表"
+  },
+  "R02": {
+    "base": "R01",
+    "file": "R02.json",
+    "counts": {
+      "rules": 209,
+      "concepts": 201
+    },
+    "sha256": "68b81d9a6843ed0bb85722fec215f5015ede024979ac8ea8ddfa5ede6212ba19",
+    "change": "归档候选词表"
+  },
+  "R03A": {
+    "base": "R02",
+    "file": "R03A.json",
+    "counts": {
+      "rules": 251,
+      "concepts": 241
+    },
+    "sha256": "fa6ba31b2c4f1fd4fee97635ea4000498fed5da7db5303f917a36fb2eb80aae7",
+    "change": "归档候选词表"
+  },
+  "R03G": {
+    "base": "R03A",
+    "file": "R03G.json",
+    "counts": {
+      "rules": 299,
+      "concepts": 287
+    },
+    "sha256": "af2bbbb02eb2b0ee321f1f8d0afd4c17e8ace92cf14edf5fa880b28750ea8d4f",
+    "change": "归档候选词表"
+  },
+  "R04": {
+    "base": "R03G",
+    "file": "R04.json",
+    "counts": {
+      "rules": 380,
+      "concepts": 367
+    },
+    "sha256": "3e5caa055d8911289420a3d0fafb64218121b55457e600ab61e18583d57a6b17",
+    "change": "归档候选词表"
+  },
+  "R04J": {
+    "base": "R04",
+    "file": "R04J.json",
+    "counts": {
+      "rules": 422,
+      "concepts": 405
+    },
+    "sha256": "3a3f15422b2e905d67b6181faeb53048f3c4a1ff91f216a1e539bf8a3678137b",
+    "change": "归档候选词表"
+  },
+  "R04Y": {
+    "base": "R04J",
+    "file": "R04Y.json",
+    "counts": {
+      "rules": 527,
+      "concepts": 510
+    },
+    "sha256": "0ea45c22e6f6aa5ef6e0b467bc955b54a72a9ad01ab2ec2f605f0a501101f888",
+    "change": "归档候选词表"
+  },
+  "R05-all": {
+    "base": "R04Y",
+    "file": "R05-all.json",
+    "counts": {
+      "rules": 529,
+      "concepts": 512
+    },
+    "sha256": "e34cf76bec3f88ef14d52cea22a7f36db34b5c88c420bccbaf0125c448a8bf09",
+    "change": "候选全集，另存主配置"
+  },
+  "R05": {
+    "base": "R05-all",
+    "file": "R05.json",
+    "counts": {
+      "rules": 501,
+      "concepts": 484
+    },
+    "sha256": "a17969c80a20fc7fd41adc55006296e127f2012a747adefb4f79406defde00f2",
+    "change": "主配置 primary"
+  },
+  "R07.1": {
+    "base": "R05",
+    "file": null,
+    "counts": {
+      "rules": 501,
+      "concepts": 484
+    },
+    "sha256": "a17969c80a20fc7fd41adc55006296e127f2012a747adefb4f79406defde00f2",
+    "change": "沿用 R05 主词表，加入配置开关",
+    "added_switches": {
+      "resolve_fallback": "on",
+      "purpose_cues": "flag",
+      "media_conduit": "off"
+    }
+  },
+  "R07.2": {
+    "base": "R07.1",
+    "file": "R07.2.json",
+    "counts": {
+      "rules": 486,
+      "concepts": 469
+    },
+    "sha256": "62faf3449068bdd66c584ccbaf8866eab8faadfec878ab0a6644b9c071bdb96d",
+    "change": "切换证据筛选后的主词表",
+    "added_switches": {
+      "evidence_profile": "primary"
+    }
+  },
+  "R07.3": {
+    "base": "R07.2",
+    "file": null,
+    "counts": {
+      "rules": 486,
+      "concepts": 469
+    },
+    "sha256": "62faf3449068bdd66c584ccbaf8866eab8faadfec878ab0a6644b9c071bdb96d",
+    "change": "新增语句结构规则",
+    "added_switches": {
+      "clause_rank": "on",
+      "coordination": "on",
+      "dash_label": "on",
+      "own_complement": "on",
+      "segmentation": "on",
+      "discourse_adverbs": "on"
+    }
+  },
+  "R07.4": {
+    "base": "R07.3",
+    "file": null,
+    "counts": {
+      "rules": 486,
+      "concepts": 469
+    },
+    "sha256": "62faf3449068bdd66c584ccbaf8866eab8faadfec878ab0a6644b9c071bdb96d",
+    "change": "加入受众和框架开关，两者默认关闭",
+    "added_switches": {
+      "audience_switch": "off",
+      "frame_switch": "off",
+      "parser": "regex"
+    }
+  },
+  "R07.5": {
+    "base": "R07.4",
+    "file": null,
+    "counts": {
+      "rules": 486,
+      "concepts": 469
+    },
+    "sha256": "62faf3449068bdd66c584ccbaf8866eab8faadfec878ab0a6644b9c071bdb96d",
+    "change": "加入效力判定",
+    "added_switches": {
+      "validity_switch": "on",
+      "validity_min_strength": "2",
+      "validity_pending": "u3"
+    }
+  },
+  "R07.6": {
+    "base": "R07.5",
+    "file": null,
+    "counts": {
+      "rules": 486,
+      "concepts": 469
+    },
+    "sha256": "62faf3449068bdd66c584ccbaf8866eab8faadfec878ab0a6644b9c071bdb96d",
+    "change": "引入按概念划分步骤的设置",
+    "added_switches": {
+      "step_split": "on",
+      "step_key": "concept"
+    }
+  },
+  "R08": {
+    "base": null,
+    "file": "R08.json",
+    "counts": {
+      "cores": 88,
+      "patterns": 1001,
+      "frames": 0
+    },
+    "sha256": "48dfa564cf5ba673a1b53e25c48eb8c76ec8f047fc93cfbe00613ec835c6109a",
+    "change": "R09.1 包内保留的 R08 词表"
+  },
+  "R09": {
+    "base": "R08",
+    "file": "R09.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 0
+    },
+    "sha256": "57fcbec93cf283bb0e01c37b36f5bdcf9c875a4c37108c87427a401474396626",
+    "change": "R09 主词表"
+  },
+  "R09.1": {
+    "base": "R09",
+    "file": null,
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 0
+    },
+    "sha256": "57fcbec93cf283bb0e01c37b36f5bdcf9c875a4c37108c87427a401474396626",
+    "change": "沿用 R09 词表，发行清单有五份引擎文件不同"
+  },
+  "R10.0": {
+    "base": "R09.1",
+    "file": "R10.0.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 0
+    },
+    "sha256": "33243b12e2c32fede84843be3eee461f500fd94da7ee75a6317286b19282b04f",
+    "change": "加入模板分流和核心对象线索"
+  },
+  "R10.1": {
+    "base": "R10.0",
+    "file": "R10.1.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 136
+    },
+    "sha256": "280d7b37683b7b8884ee59efa69ed3a59f8c292f91d6cf04b486b2a1cab0bd48",
+    "change": "715 条模板变更分流，新增 136 个动宾框"
+  },
+  "R10.2": {
+    "base": "R10.1",
+    "file": "R10.2.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 151
+    },
+    "sha256": "02a26cb3e945ecd015614a7fec4858d6f4162c646b60f185c88c28dfe2a96712",
+    "change": "新增 15 个动宾框"
+  },
+  "R10.3": {
+    "base": "R10.2",
+    "file": "R10.3.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 155
+    },
+    "sha256": "a9dba18e27fcaad7d6f929600db4afe9f62bea9006a991ec0001f52f74a5543c",
+    "change": "新增 4 个动宾框"
+  },
+  "R10.4": {
+    "base": "R10.3",
+    "file": "R10.4.json",
+    "counts": {
+      "cores": 91,
+      "patterns": 1310,
+      "frames": 170
+    },
+    "sha256": "6212a324e27abf3b710e4d4f86e97a03487f33e8b9f3c145773a074b0c679f61",
+    "change": "更新 K-R08-08 的对象线索，新增 15 个动宾框"
+  }
+}

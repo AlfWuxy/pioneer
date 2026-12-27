@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+review.html linguist-generated=true
+dictionary/rules.csv linguist-generated=true

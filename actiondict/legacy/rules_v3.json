@@ -1,0 +1,2502 @@
+{
+  "max_words_between": 9,
+  "gap_metric": "start",
+  "rules": [
+    {
+      "rule_id": "V24_D01_APPLY_FEMA_DISASTER_ASSISTANCE_ONLINE",
+      "concept_id": "V24_D01_APPLY_FEMA_DISASTER_ASSISTANCE_ONLINE",
+      "action_regex": "(?i)\\b(?:apply|applying\\s+online|applies|applying|applied|applied\\s+online|applies\\s+online|apply\\s+online|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+assistance|disaster\\s+assistance|disasterassistance\\s+gov)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_VIA_FEMA_APP",
+      "concept_id": "V24_D01_APPLY_VIA_FEMA_APP",
+      "action_regex": "(?i)\\b(?:apply|applies|applying|applied|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+app|fema\\s+assistance|disaster\\s+assistance)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CALL_FEMA_HELPLINE_APPLY",
+      "concept_id": "V24_D01_CALL_FEMA_HELPLINE_APPLY",
+      "action_regex": "(?i)\\b(?:call|apply\\s+for\\s+assistance|called|calling|calls|applied\\s+for\\s+assistance|applies\\s+for\\s+assistance|applying\\s+for\\s+assistance|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+helpline|assistance|application|fema\\s+helplines|applications|form|template)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CHECK_APPLICATION_STATUS_HELPLINE",
+      "concept_id": "V24_D01_CHECK_APPLICATION_STATUS_HELPLINE",
+      "action_regex": "(?i)\\b(?:get\\s+the\\s+status|call|gets\\s+the\\s+status|getting\\s+the\\s+status|got\\s+the\\s+status|gotten\\s+the\\s+status|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+helpline|application|status\\s+of\\s+your\\s+application|fema\\s+helplines|applications|status\\s+of\\s+your\\s+applications|form|template|status\\s+of\\s+your\\s+form|status\\s+of\\s+your\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D01_VISIT_DRC_APPLY_FEDERAL_ASSISTANCE",
+      "concept_id": "V24_D01_VISIT_DRC_APPLY_FEDERAL_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:get\\s+help\\s+applying|get\\s+in\\s+person\\s+assistance|gets\\s+help\\s+applying|getting\\s+help\\s+applying|got\\s+help\\s+applying|gotten\\s+help\\s+applying|gets\\s+in\\s+person\\s+assistance|getting\\s+in\\s+person\\s+assistance|got\\s+in\\s+person\\s+assistance|gotten\\s+in\\s+person\\s+assistance)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+recovery\\s+center|federal\\s+assistance|drc|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D01_RECEIVE_FEMA_APPLICATION_UPDATES_AT_DRC",
+      "concept_id": "V24_D01_RECEIVE_FEMA_APPLICATION_UPDATES_AT_DRC",
+      "action_regex": "(?i)\\b(?:receive\\s+updates|learn\\s+about\\s+the\\s+appeals\\s+process|received\\s+updates|receives\\s+updates|receiving\\s+updates|learned\\s+about\\s+the\\s+appeals\\s+process|learning\\s+about\\s+the\\s+appeals\\s+process|learns\\s+about\\s+the\\s+appeals\\s+process)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+application|assistance|appeals\\s+process|fema\\s+applications|appeals\\s+processes|fema\\s+form|fema\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_FEDERAL_DISASTER_AID_HOUSING_REPAIR",
+      "concept_id": "V24_D01_APPLY_FEDERAL_DISASTER_AID_HOUSING_REPAIR",
+      "action_regex": "(?i)\\b(?:apply\\s+for|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:federal\\s+disaster\\s+aid|housing|home\\s+repair\\s+assistance|fema\\s+assistance|federal\\s+disaster\\s+aids|housings)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DISASTER_ASSISTANCE_GOV_CA",
+      "concept_id": "V24_D01_APPLY_DISASTER_ASSISTANCE_GOV_CA",
+      "action_regex": "(?i)\\b(?:apply\\s+for|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+assistance|disasterassistance\\s+gov)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_SBA_DISASTER_LOAN_ONLINE",
+      "concept_id": "V24_D01_APPLY_SBA_DISASTER_LOAN_ONLINE",
+      "action_regex": "(?i)\\b(?:apply\\s+online|submit\\s+their\\s+loan\\s+applications|apply\\s+for|applied\\s+online|applies\\s+online|applying\\s+online|submits\\s+their\\s+loan\\s+applications|submitted\\s+their\\s+loan\\s+applications|submitting\\s+their\\s+loan\\s+applications|applied\\s+for|applies\\s+for|applying\\s+for|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+loan|sba\\s+disaster\\s+loan|loan\\s+applications|disaster\\s+loans|sba\\s+disaster\\s+loans|loan\\s+application|loan\\s+forms|loan\\s+templates)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_SBA_HOME_PERSONAL_PROPERTY_LOAN",
+      "concept_id": "V24_D01_APPLY_SBA_HOME_PERSONAL_PROPERTY_LOAN",
+      "action_regex": "(?i)\\b(?:apply|borrow|repair[\\s\\-]+or[\\s\\-]+replace|applies|applying|applied|borrowed|borrowing|borrows|repaired[\\s\\-]+or[\\s\\-]+replace|repairing[\\s\\-]+or[\\s\\-]+replace|repairs[\\s\\-]+or[\\s\\-]+replace|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:home|personal[\\s\\-]+property|primary[\\s\\-]+residence|sba|disaster[\\s\\-]+loan|sba[\\s\\-]+loan|homes|personal[\\s\\-]+properties|primary[\\s\\-]+residences|disaster[\\s\\-]+loans|sba[\\s\\-]+loans)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_SBA_EIDL",
+      "concept_id": "V24_D01_APPLY_SBA_EIDL",
+      "action_regex": "(?i)\\b(?:apply\\s+for|offers|applied\\s+for|applies\\s+for|applying\\s+for|offer|offered|offering|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:economic\\s+injury\\s+disaster\\s+loans|eidl|working\\s+capital|economic\\s+injury\\s+disaster\\s+loan|working\\s+capitals)\\b"
+    },
+    {
+      "rule_id": "V24_D01_SCHEDULE_SBA_RECOVERY_CENTER_APPOINTMENT",
+      "concept_id": "V24_D01_SCHEDULE_SBA_RECOVERY_CENTER_APPOINTMENT",
+      "action_regex": "(?i)\\b(?:schedule|apply\\s+online|scheduled|schedules|scheduling|applied\\s+online|applies\\s+online|applying\\s+online|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:recovery\\s+center\\s+appointments|sba\\s+disaster\\s+loan|in\\s+person\\s+appointment|recovery\\s+center\\s+appointment|sba\\s+disaster\\s+loans|in\\s+person\\s+appointments)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CHECK_SBA_LOAN_APPLICATION_STATUS",
+      "concept_id": "V24_D01_CHECK_SBA_LOAN_APPLICATION_STATUS",
+      "action_regex": "(?i)\\b(?:check|manage|checked|checking|checks|managed|manages|managing)\\b",
+      "object_regex": "(?i)\\b(?:application\\s+status|loan|sba\\s+loan\\s+portal|application\\s+statuses|loans|sba\\s+loan\\s+portals|form\\s+status|template\\s+status)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DISASTER_UNEMPLOYMENT_ASSISTANCE",
+      "concept_id": "V24_D01_APPLY_DISASTER_UNEMPLOYMENT_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:apply\\s+for|file|files|filing|filed|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+unemployment\\s+assistance|dua|dua\\s+benefits|unemployment\\s+benefits|dua\\s+benefit|unemployment\\s+benefit)\\b"
+    },
+    {
+      "rule_id": "V24_D01_FILE_DUA_CLAIM_MYEDD",
+      "concept_id": "V24_D01_FILE_DUA_CLAIM_MYEDD",
+      "action_regex": "(?i)\\b(?:apply|file|submitting\\s+an\\s+application|submit|open|make|start|lodge|applies|applying|applied|files|filing|filed|submits|submitting|submitted|submit\\s+an\\s+application|submits\\s+an\\s+application|submitted\\s+an\\s+application|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging)\\b",
+      "object_regex": "(?i)\\b(?:myedd|ui\\s+online|benefits|dua|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|benefit|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DUA_AT_DRC",
+      "concept_id": "V24_D01_APPLY_DUA_AT_DRC",
+      "action_regex": "(?i)\\b(?:help\\s+in\\s+person|helped\\s+in\\s+person|helping\\s+in\\s+person|helps\\s+in\\s+person)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+recovery\\s+centers|local\\s+assistance\\s+centers|benefits|disaster\\s+recovery\\s+center|local\\s+assistance\\s+center|benefit)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CONTACT_MORTGAGE_SERVICER_RELIEF",
+      "concept_id": "V24_D01_CONTACT_MORTGAGE_SERVICER_RELIEF",
+      "action_regex": "(?i)\\b(?:contact|obtain\\s+relief|requesting\\s+initial\\s+relief|contacted|contacting|contacts|obtained\\s+relief|obtaining\\s+relief|obtains\\s+relief|request\\s+initial\\s+relief|requested\\s+initial\\s+relief|requests\\s+initial\\s+relief)\\b",
+      "object_regex": "(?i)\\b(?:mortgage\\s+servicer|mortgage\\s+relief|forbearance|mortgage\\s+reliefs)\\b"
+    },
+    {
+      "rule_id": "V24_D01_REQUEST_MORTGAGE_FORBEARANCE",
+      "concept_id": "V24_D01_REQUEST_MORTGAGE_FORBEARANCE",
+      "action_regex": "(?i)\\b(?:requesting|offer|providing|request|requested|requests|offered|offering|offers|provide|provided|provides)\\b",
+      "object_regex": "(?i)\\b(?:mortgage\\s+payment\\s+forbearance|forbearance\\s+period|mortgage\\s+payments|forbearance\\s+periods|mortgage\\s+payment)\\b"
+    },
+    {
+      "rule_id": "V24_D01_USE_CALASSIST_MORTGAGE_FUND",
+      "concept_id": "V24_D01_USE_CALASSIST_MORTGAGE_FUND",
+      "action_regex": "(?i)\\b(?:provide\\s+relief|expanded|provided\\s+relief|provides\\s+relief|providing\\s+relief|expand|expanding|expands)\\b",
+      "object_regex": "(?i)\\b(?:calassist\\s+mortgage\\s+fund|mortgage\\s+payments|relief|calassist\\s+mortgage\\s+funds|mortgage\\s+payment|reliefs)\\b"
+    },
+    {
+      "rule_id": "V24_D01_FILE_MC_PROPERTY_REASSESSMENT",
+      "concept_id": "V24_D01_FILE_MC_PROPERTY_REASSESSMENT",
+      "action_regex": "(?i)\\b(?:file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:application\\s+for\\s+reassessment|m\\s+c\\s+claim|ads\\s+820|tax\\s+relief|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|application\\s+for\\s+reassessments|m\\s+c\\s+claims|tax\\s+reliefs|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims|form\\s+for\\s+reassessment|template\\s+for\\s+reassessment)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CLAIM_CASUALTY_LOSS_TAX_RETURN",
+      "concept_id": "V24_D01_CLAIM_CASUALTY_LOSS_TAX_RETURN",
+      "action_regex": "(?i)\\b(?:claim|choose\\s+to\\s+claim|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|claimed|claiming|claims|chooses\\s+to\\s+claim|choosing\\s+to\\s+claim|chose\\s+to\\s+claim|chosen\\s+to\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+related\\s+losses|casualty\\s+loss|return|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|disaster\\s+related\\s+loss|casualty\\s+losses|returns|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D01_WRITE_FEMA_DECLARATION_ON_TAX_RETURN",
+      "concept_id": "V24_D01_WRITE_FEMA_DECLARATION_ON_TAX_RETURN",
+      "action_regex": "(?i)\\b(?:write|claiming\\s+a\\s+loss|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|writes|writing|written|wrote|claim\\s+a\\s+loss|claimed\\s+a\\s+loss|claims\\s+a\\s+loss|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+declaration\\s+number|return|loss|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|fema\\s+declaration\\s+numbers|returns|losses|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CONTACT_IRS_DISASTER_TAX_RELIEF",
+      "concept_id": "V24_D01_CONTACT_IRS_DISASTER_TAX_RELIEF",
+      "action_regex": "(?i)\\b(?:contact\\s+the\\s+irs|need\\s+to\\s+contact|contacted\\s+the\\s+irs|contacting\\s+the\\s+irs|contacts\\s+the\\s+irs|needed\\s+to\\s+contact|needing\\s+to\\s+contact|needs\\s+to\\s+contact)\\b",
+      "object_regex": "(?i)\\b(?:tax\\s+relief|disaster\\s+area|penalty|tax\\s+reliefs|disaster\\s+areas|penalties)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_211_HOUSING_ASSISTANCE_VOUCHERS",
+      "concept_id": "V24_D01_APPLY_211_HOUSING_ASSISTANCE_VOUCHERS",
+      "action_regex": "(?i)\\b(?:apply\\s+to|apply\\s+for|applied\\s+to|applies\\s+to|applying\\s+to|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:housing\\s+assistance|hotel\\s+vouchers|211\\s+la|hotel\\s+voucher)\\b"
+    },
+    {
+      "rule_id": "V24_D01_CALL_211_FOR_ASSISTANCE",
+      "concept_id": "V24_D01_CALL_211_FOR_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:call|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:211|assistance)\\b"
+    },
+    {
+      "rule_id": "V24_D01_SEEK_STAYHOUSED_RENTAL_ASSISTANCE",
+      "concept_id": "V24_D01_SEEK_STAYHOUSED_RENTAL_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:seek|facing|seeking|seeks|sought|face|faced|faces)\\b",
+      "object_regex": "(?i)\\b(?:stayhoused\\s+la|eviction\\s+defense|rental\\s+assistance|housing\\s+instability|eviction\\s+defenses|housing\\s+instabilities)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_COUNTY_RELIEF_FUND_HOUSING_COSTS",
+      "concept_id": "V24_D01_APPLY_COUNTY_RELIEF_FUND_HOUSING_COSTS",
+      "action_regex": "(?i)\\b(?:apply|sign\\s+up|online\\s+application|applies|applying|applied|signed\\s+up|signing\\s+up|signs\\s+up|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:housing\\s+costs|living\\s+expenses|relief\\s+fund|online\\s+application|housing\\s+cost|living\\s+expense|relief\\s+funds|online\\s+applications|online\\s+form|online\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_WORKER_RELIEF_FUND",
+      "concept_id": "V24_D01_APPLY_WORKER_RELIEF_FUND",
+      "action_regex": "(?i)\\b(?:apply\\s+for|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:worker\\s+relief\\s+fund|direct\\s+financial\\s+relief|small\\s+business\\s+and\\s+worker\\s+relief\\s+funds|worker\\s+relief\\s+funds|direct\\s+financial\\s+reliefs|small\\s+business\\s+and\\s+worker\\s+relief\\s+fund)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DPSS_DISASTER_ASSISTANCE_PROGRAMS",
+      "concept_id": "V24_D01_APPLY_DPSS_DISASTER_ASSISTANCE_PROGRAMS",
+      "action_regex": "(?i)\\b(?:provides\\s+disaster\\s+assistance|apply|applies|applying|applied|provide\\s+disaster\\s+assistance|provided\\s+disaster\\s+assistance|providing\\s+disaster\\s+assistance|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:general\\s+relief|calworks|calfresh|medi\\s+cal|disaster\\s+assistance|general\\s+reliefs)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_TEMPORARY_HOUSING_PERMITS",
+      "concept_id": "V24_D01_APPLY_TEMPORARY_HOUSING_PERMITS",
+      "action_regex": "(?i)\\b(?:apply\\s+for|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:temporary\\s+housing\\s+permits|rebuilding|temporary\\s+housing\\s+permit)\\b"
+    },
+    {
+      "rule_id": "V24_D01_REGISTER_DISASTER_INCOME_LOSS_ON_UI_APP",
+      "concept_id": "V24_D01_REGISTER_DISASTER_INCOME_LOSS_ON_UI_APP",
+      "action_regex": "(?i)\\b(?:check\\s+the\\s+box|apply\\s+for\\s+benefits|checked\\s+the\\s+box|checking\\s+the\\s+box|checks\\s+the\\s+box|applied\\s+for\\s+benefits|applies\\s+for\\s+benefits|applying\\s+for\\s+benefits|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:application|disaster|unemployment|applications|disasters|form|template)\\b"
+    },
+    {
+      "rule_id": "V24_D01_GET_FREE_TAX_HELP_VITA_DISASTER",
+      "concept_id": "V24_D01_GET_FREE_TAX_HELP_VITA_DISASTER",
+      "action_regex": "(?i)\\b(?:get\\s+free\\s+help\\s+preparing|find|gets\\s+free\\s+help\\s+preparing|getting\\s+free\\s+help\\s+preparing|got\\s+free\\s+help\\s+preparing|gotten\\s+free\\s+help\\s+preparing|finding|finds|found)\\b",
+      "object_regex": "(?i)\\b(?:tax\\s+return|vita|tax\\s+counseling\\s+for\\s+the\\s+elderly|tax\\s+returns|tax\\s+counseling\\s+for\\s+the\\s+elderlies)\\b"
+    },
+    {
+      "rule_id": "V24_D02_FILE_INSURANCE_CLAIM",
+      "concept_id": "V24_D02_FILE_INSURANCE_CLAIM",
+      "action_regex": "(?i)\\b(?:file|file\\s+a\\s+claim|submit\\s+a\\s+claim|report|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|filed\\s+a\\s+claim|files\\s+a\\s+claim|filing\\s+a\\s+claim|submits\\s+a\\s+claim|submitted\\s+a\\s+claim|submitting\\s+a\\s+claim|reported|reporting|reports|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+claim|insurance\\s+company|insurance|claim\\s+with\\s+your\\s+insurance|damages|a\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+claims|insurance\\s+companies|insurances|claim\\s+with\\s+your\\s+insurances|damage|a\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_CONTACT_AGENT_FILE_CLAIM",
+      "concept_id": "V24_D02_CONTACT_AGENT_FILE_CLAIM",
+      "action_regex": "(?i)\\b(?:contact|call|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|contacted|contacting|contacts|called|calling|calls|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+agent|insurance\\s+company|claim|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+agents|insurance\\s+companies|claims|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_FEMA_FILE_CLAIM_RIGHT_AWAY",
+      "concept_id": "V24_D02_FEMA_FILE_CLAIM_RIGHT_AWAY",
+      "action_regex": "(?i)\\b(?:file|file\\s+a\\s+claim|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|filed\\s+a\\s+claim|files\\s+a\\s+claim|filing\\s+a\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+company|insurance\\s+claim|insurance\\s+coverage|a\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+companies|insurance\\s+claims|insurance\\s+coverages|a\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_CONTACT_INSURER_FILE_CLAIM",
+      "concept_id": "V24_D02_CONTACT_INSURER_FILE_CLAIM",
+      "action_regex": "(?i)\\b(?:contact|file|file\\s+a\\s+claim|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|contacted|contacting|contacts|filed\\s+a\\s+claim|files\\s+a\\s+claim|filing\\s+a\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+company|claim|insurance\\s+settlement|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+companies|claims|insurance\\s+settlements|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_CALL_AGENT_FILE_CLAIM_AFTER_FIRE",
+      "concept_id": "V24_D02_CALL_AGENT_FILE_CLAIM_AFTER_FIRE",
+      "action_regex": "(?i)\\b(?:call|file|file\\s+a\\s+claim|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|called|calling|calls|filed\\s+a\\s+claim|files\\s+a\\s+claim|filing\\s+a\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+agent|claim|damaged\\s+items|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+agents|claims|damaged\\s+item|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_DOCUMENT_DAMAGES_PHOTOS",
+      "concept_id": "V24_D02_DOCUMENT_DAMAGES_PHOTOS",
+      "action_regex": "(?i)\\b(?:document|take\\s+photos|make\\s+a\\s+list|photograph|documented|documenting|documents|taken\\s+photos|takes\\s+photos|taking\\s+photos|took\\s+photos|made\\s+a\\s+list|makes\\s+a\\s+list|making\\s+a\\s+list|photographed|photographing|photographs)\\b",
+      "object_regex": "(?i)\\b(?:damages|damaged\\s+home|belongings|damaged\\s+items|list\\s+of\\s+damages|damage|damaged\\s+homes|damaged\\s+item|list\\s+of\\s+damage)\\b"
+    },
+    {
+      "rule_id": "V24_D02_PHOTOGRAPH_DAMAGED_ITEMS_INSURANCE",
+      "concept_id": "V24_D02_PHOTOGRAPH_DAMAGED_ITEMS_INSURANCE",
+      "action_regex": "(?i)\\b(?:take\\s+photographs|photograph|take\\s+photos|taken\\s+photographs|takes\\s+photographs|taking\\s+photographs|took\\s+photographs|photographed|photographing|photographs|taken\\s+photos|takes\\s+photos|taking\\s+photos|took\\s+photos)\\b",
+      "object_regex": "(?i)\\b(?:damaged\\s+items|insurance\\s+purposes|damaged\\s+property|damaged\\s+item|insurance\\s+purpose|damaged\\s+properties)\\b"
+    },
+    {
+      "rule_id": "V24_D02_SAVE_RECEIPTS_REPAIR_CLEANUP",
+      "concept_id": "V24_D02_SAVE_RECEIPTS_REPAIR_CLEANUP",
+      "action_regex": "(?i)\\b(?:save|keep|keep\\s+receipts|saved|saves|saving|keeping|keeps|kept|keeping\\s+receipts|keeps\\s+receipts|kept\\s+receipts)\\b",
+      "object_regex": "(?i)\\b(?:receipts|post\\s+damage\\s+repair|cleanup|bills|receipt|post\\s+damage\\s+repairs|cleanups|bill)\\b"
+    },
+    {
+      "rule_id": "V24_D02_REPORT_DAMAGE_START_CLAIM",
+      "concept_id": "V24_D02_REPORT_DAMAGE_START_CLAIM",
+      "action_regex": "(?i)\\b(?:report|start|call|file|submit|open|make|lodge|files|filing|filed|submits|submitting|submitted|reported|reporting|reports|started|starting|starts|called|calling|calls|opened|opening|opens|made|makes|making|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:property\\s+damage|insurance\\s+company|claim\\s+process|agent|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|property\\s+damages|insurance\\s+companies|claim\\s+processes|agents|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_OBTAIN_POLICY_COPY",
+      "concept_id": "V24_D02_OBTAIN_POLICY_COPY",
+      "action_regex": "(?i)\\b(?:obtain|request|get|obtained|obtaining|obtains|requested|requesting|requests|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+policy|homeowner's\\s+insurance\\s+policy|declarations\\s+page|policy|insurance\\s+policies|homeowner's\\s+insurance\\s+policies|declarations\\s+pages|policies)\\b"
+    },
+    {
+      "rule_id": "V24_D02_ASK_COVERAGE_LIMITS",
+      "concept_id": "V24_D02_ASK_COVERAGE_LIMITS",
+      "action_regex": "(?i)\\b(?:ask|explain|claim|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|asked|asking|asks|explained|explaining|explains|claimed|claiming|claims|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:coverage|rebuild|personal\\s+belongings|living\\s+expenses|coverage\\s+benefits|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|coverages|living\\s+expense|coverage\\s+benefit|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_TRACK_ALE_EXPENSES",
+      "concept_id": "V24_D02_TRACK_ALE_EXPENSES",
+      "action_regex": "(?i)\\b(?:track|manage|keep|account\\s+for|tracked|tracking|tracks|managed|manages|managing|keeping|keeps|kept|accounted\\s+for|accounting\\s+for|accounts\\s+for)\\b",
+      "object_regex": "(?i)\\b(?:additional\\s+living\\s+expense|ale|additional\\s+expenses|living\\s+expenses|temporary\\s+rent|additional\\s+living\\s+expenses|ales|additional\\s+expense|living\\s+expense|temporary\\s+rents)\\b"
+    },
+    {
+      "rule_id": "V24_D02_KEEP_ALE_RECEIPTS",
+      "concept_id": "V24_D02_KEEP_ALE_RECEIPTS",
+      "action_regex": "(?i)\\b(?:keep|account\\s+for|save|keeping|keeps|kept|accounted\\s+for|accounting\\s+for|accounts\\s+for|saved|saves|saving)\\b",
+      "object_regex": "(?i)\\b(?:receipts|bills|hotel\\s+bills|emergency\\s+shelter|additional\\s+living\\s+expenses|receipt|bill|hotel\\s+bill|emergency\\s+shelters|additional\\s+living\\s+expense)\\b"
+    },
+    {
+      "rule_id": "V24_D02_CLAIM_DIARY_DOCUMENT_CONVERSATIONS",
+      "concept_id": "V24_D02_CLAIM_DIARY_DOCUMENT_CONVERSATIONS",
+      "action_regex": "(?i)\\b(?:document|keep\\s+a\\s+log|make\\s+copies|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|documented|documenting|documents|keeping\\s+a\\s+log|keeps\\s+a\\s+log|kept\\s+a\\s+log|made\\s+copies|makes\\s+copies|making\\s+copies|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:claim\\s+diary|insurer|adjuster|claim|correspondence|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|claim\\s+diaries|insurers|adjusters|claims|correspondences|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_GET_CONTRACTOR_ESTIMATE_REBUILD",
+      "concept_id": "V24_D02_GET_CONTRACTOR_ESTIMATE_REBUILD",
+      "action_regex": "(?i)\\b(?:get|obtain|compare|gets|getting|got|gotten|obtained|obtaining|obtains|compared|compares|comparing)\\b",
+      "object_regex": "(?i)\\b(?:contractor's\\s+estimate|bid|cost\\s+to\\s+rebuild|coverage\\s+limits|licensed\\s+contractor|contractor's\\s+estimates|bids|coverage\\s+limit|licensed\\s+contractors)\\b"
+    },
+    {
+      "rule_id": "V24_D02_FILE_COMPLAINT_CDI",
+      "concept_id": "V24_D02_FILE_COMPLAINT_CDI",
+      "action_regex": "(?i)\\b(?:file\\s+a\\s+complaint|file|call|contact|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|filed\\s+a\\s+complaint|files\\s+a\\s+complaint|filing\\s+a\\s+complaint|called|calling|calls|contacted|contacting|contacts|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:complaint|department\\s+of\\s+insurance|hotline|claim\\s+dispute|request\\s+for\\s+assistance|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|complaints|department\\s+of\\s+insurances|claim\\s+disputes|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_BEGIN_CLAIMS_PROCESS_CONTACT_COMPANY",
+      "concept_id": "V24_D02_BEGIN_CLAIMS_PROCESS_CONTACT_COMPANY",
+      "action_regex": "(?i)\\b(?:begin|contact|start|file|submit|open|make|lodge|files|filing|filed|submits|submitting|submitted|began|beginning|begins|begun|contacted|contacting|contacts|started|starting|starts|opened|opening|opens|made|makes|making|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:claims\\s+process|insurance\\s+company|agent|claim|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|claims\\s+processes|insurance\\s+companies|agents|claims|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_WORK_TOWARD_FAIR_SETTLEMENT",
+      "concept_id": "V24_D02_WORK_TOWARD_FAIR_SETTLEMENT",
+      "action_regex": "(?i)\\b(?:work\\s+with|achieve|settle|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|worked\\s+with|working\\s+with|works\\s+with|achieved|achieves|achieving|settled|settles|settling|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:settlement|claims\\s+adjuster|insurance\\s+company|coverage|claim|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|settlements|claims\\s+adjusters|insurance\\s+companies|coverages|claims|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_LIST_DAMAGED_PERSONAL_PROPERTY",
+      "concept_id": "V24_D02_LIST_DAMAGED_PERSONAL_PROPERTY",
+      "action_regex": "(?i)\\b(?:make\\s+lists|list|document|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|made\\s+lists|makes\\s+lists|making\\s+lists|listed|listing|lists|documented|documenting|documents|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:damaged\\s+items|personal\\s+property|personal\\s+property\\s+loss|appliances|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|damaged\\s+item|personal\\s+properties|personal\\s+property\\s+losses|appliance|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_PROTECT_PROPERTY_TEMPORARY_REPAIRS",
+      "concept_id": "V24_D02_PROTECT_PROPERTY_TEMPORARY_REPAIRS",
+      "action_regex": "(?i)\\b(?:protect|make\\s+temporary\\s+repairs|cover|save|protected|protecting|protects|made\\s+temporary\\s+repairs|makes\\s+temporary\\s+repairs|making\\s+temporary\\s+repairs|covered|covering|covers|saved|saves|saving)\\b",
+      "object_regex": "(?i)\\b(?:property|temporary\\s+repairs|receipts|further\\s+damage|properties|temporary\\s+repair|receipt|further\\s+damages)\\b"
+    },
+    {
+      "rule_id": "V24_D02_COMPLETE_PROOF_OF_LOSS",
+      "concept_id": "V24_D02_COMPLETE_PROOF_OF_LOSS",
+      "action_regex": "(?i)\\b(?:complete|submit|fill\\s+out|file|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|fills\\s+out|filled\\s+out|filling\\s+out|completed|completes|completing|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:proof\\s+of\\s+loss|claim\\s+form|loss|insurer|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|proof\\s+of\\s+losses|claim\\s+forms|losses|insurers|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims|claim\\s+application|claim\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D02_GET_WRITTEN_REPAIR_BIDS",
+      "concept_id": "V24_D02_GET_WRITTEN_REPAIR_BIDS",
+      "action_regex": "(?i)\\b(?:get|obtain|hire|gets|getting|got|gotten|obtained|obtaining|obtains|hired|hires|hiring)\\b",
+      "object_regex": "(?i)\\b(?:written\\s+bids|licensed\\s+contractors|repair\\s+work|structural\\s+damage|written\\s+bid|licensed\\s+contractor|repair\\s+works|structural\\s+damages)\\b"
+    },
+    {
+      "rule_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA",
+      "concept_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA",
+      "action_regex": "(?i)\\b(?:send|submit|upload|provide|submits|submitting|submitted|sending|sends|sent|uploaded|uploading|uploads|provided|provides|providing|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+settlement|denial|insurance\\s+denial\\s+letter|insurance\\s+documentation|insurance\\s+settlements|denials|insurance\\s+denial\\s+letters)\\b"
+    },
+    {
+      "rule_id": "V24_D02_FILE_CLAIM_BEFORE_FEMA_ASSISTANCE",
+      "concept_id": "V24_D02_FILE_CLAIM_BEFORE_FEMA_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:file|file\\s+a\\s+claim|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|filed\\s+a\\s+claim|files\\s+a\\s+claim|filing\\s+a\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+provider|insurance\\s+claim|homeowners|renters|flood|a\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|insurance\\s+providers|insurance\\s+claims|homeowner|renter|floods|a\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_LIST_DAMAGED_LOST_ITEMS_FOR_INSURANCE",
+      "concept_id": "V24_D02_LIST_DAMAGED_LOST_ITEMS_FOR_INSURANCE",
+      "action_regex": "(?i)\\b(?:make\\s+a\\s+list|list|made\\s+a\\s+list|makes\\s+a\\s+list|making\\s+a\\s+list|listed|listing|lists)\\b",
+      "object_regex": "(?i)\\b(?:damaged\\s+items|lost\\s+items|insurance|losses|damaged\\s+item|lost\\s+item|insurances|loss)\\b"
+    },
+    {
+      "rule_id": "V24_D02_REQUEST_ALE_WHEN_UNINHABITABLE",
+      "concept_id": "V24_D02_REQUEST_ALE_WHEN_UNINHABITABLE",
+      "action_regex": "(?i)\\b(?:request|claim|show|extend|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|requested|requesting|requests|claimed|claiming|claims|showed|showing|shown|shows|extended|extending|extends|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:additional\\s+living\\s+expense|ale|uninhabitable|smoke\\s+damage|loss\\s+of\\s+use|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|additional\\s+living\\s+expenses|ales|smoke\\s+damages|loss\\s+of\\s+uses|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_REPORT_WATER_OR_SMOKE_DAMAGE_CLAIM",
+      "concept_id": "V24_D02_REPORT_WATER_OR_SMOKE_DAMAGE_CLAIM",
+      "action_regex": "(?i)\\b(?:report|file|make\\s+a\\s+claim|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|reported|reporting|reports|made\\s+a\\s+claim|makes\\s+a\\s+claim|making\\s+a\\s+claim|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:water\\s+damage\\s+claim|smoke\\s+damage|mold\\s+damage|agent|company\\s+representative|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|water\\s+damage\\s+claims|smoke\\s+damages|mold\\s+damages|agents|company\\s+representatives|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_DISPUTE_SETTLEMENT_CONTACT_CLAIMS_MANAGER",
+      "concept_id": "V24_D02_DISPUTE_SETTLEMENT_CONTACT_CLAIMS_MANAGER",
+      "action_regex": "(?i)\\b(?:contact|explain|disagree|provide|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|contacted|contacting|contacts|explained|explaining|explains|disagreed|disagreeing|disagrees|provided|provides|providing|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:claims\\s+manager|settlement\\s+offer|claims\\s+settlement|supporting\\s+documents|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|claims\\s+managers|settlement\\s+offers|claims\\s+settlements|supporting\\s+document|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_EVALUATE_PUBLIC_ADJUSTER_OR_ATTORNEY",
+      "concept_id": "V24_D02_EVALUATE_PUBLIC_ADJUSTER_OR_ATTORNEY",
+      "action_regex": "(?i)\\b(?:evaluate|consider|verify|check|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|evaluated|evaluates|evaluating|considered|considering|considers|verified|verifies|verifying|checked|checking|checks|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:public\\s+adjuster|attorney|claim|license|claim\\s+settlement|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|public\\s+adjusters|attorneys|claims|licenses|claim\\s+settlements|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_REQUEST_ADVANCE_CONTENTS_PAYMENT",
+      "concept_id": "V24_D02_REQUEST_ADVANCE_CONTENTS_PAYMENT",
+      "action_regex": "(?i)\\b(?:request|receive|recover|file|submit|open|make|start|lodge|files|filing|filed|submits|submitting|submitted|requested|requesting|requests|received|receives|receiving|recovered|recovering|recovers|opened|opening|opens|made|makes|making|started|starting|starts|lodged|lodges|lodging|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:advance\\s+payment|contents|personal\\s+property|itemized\\s+claim|policy\\s+limits|a\\s+claim|insurance\\s+claim|claim\\s+for\\s+damages|claim\\s+for\\s+damage|your\\s+claim|the\\s+claim|homeowners\\s+claim|advance\\s+payments|content|personal\\s+properties|itemized\\s+claims|policy\\s+limit|a\\s+claims|insurance\\s+claims|your\\s+claims|the\\s+claims|homeowners\\s+claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_DO_NOT_THROW_DAMAGED_ITEMS",
+      "concept_id": "V24_D02_DO_NOT_THROW_DAMAGED_ITEMS",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+throw\\s+out|keep|retain|keeping|keeps|kept|retained|retaining|retains)\\b",
+      "object_regex": "(?i)\\b(?:damaged\\s+items|adjuster|personal\\s+property|damaged\\s+item|adjusters|personal\\s+properties)\\b"
+    },
+    {
+      "rule_id": "V24_D03_COMPLETE_SUBMIT_ROE",
+      "concept_id": "V24_D03_COMPLETE_SUBMIT_ROE",
+      "action_regex": "(?i)\\b(?:complete|submit|fill\\s+out|download\\s+and\\s+complete|fill|sign|provide|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|submits|submitting|submitted|fills|filling|filled|fills\\s+out|filled\\s+out|filling\\s+out|completed|completes|completing|downloaded\\s+and\\s+complete|downloading\\s+and\\s+complete|downloads\\s+and\\s+complete|signed|signing|signs|provided|provides|providing|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|applied|applies|apply|applying|file|filed|files|filing|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:right\\s+of\\s+entry\\s+form|roe\\s+form|right\\s+of\\s+entry|roe|right\\s+of\\s+entry\\s+form|written\\s+approval|entry\\s+form|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|right\\s+of\\s+entry\\s+forms|roe\\s+forms|right\\s+of\\s+entries|roes|written\\s+approvals|entry\\s+forms|ashes|right\\s+of\\s+entry\\s+application|right\\s+of\\s+entry\\s+template|roe\\s+application|roe\\s+template|entry\\s+application|entry\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D03_OPT_IN_FREE_DEBRIS_PROGRAM",
+      "concept_id": "V24_D03_OPT_IN_FREE_DEBRIS_PROGRAM",
+      "action_regex": "(?i)\\b(?:opt\\s+in|enroll|participate|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|opt[\\s\\-]+into|opted[\\s\\-]+into|opted\\s+in|opting\\s+in|opts\\s+in|enrolled|enrolling|enrolls|participated|participates|participating|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|opting[\\s\\-]+into|opts[\\s\\-]+into)\\b",
+      "object_regex": "(?i)\\b(?:free\\s+debris\\s+removal\\s+program|government\\s+sponsored\\s+program|government\\s+run\\s+debris\\s+removal\\s+program|debris\\s+removal\\s+program|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|free\\s+debris\\s+removal\\s+programs|government\\s+sponsored\\s+programs|government\\s+run\\s+debris\\s+removal\\s+programs|debris\\s+removal\\s+programs|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_OPT_OUT_DEBRIS_PROGRAM",
+      "concept_id": "V24_D03_OPT_OUT_DEBRIS_PROGRAM",
+      "action_regex": "(?i)\\b(?:opt\\s+out|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|opted[\\s\\-]+out|opted\\s+out|opting\\s+out|opts\\s+out|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|opt[\\s\\-]+out|opting[\\s\\-]+out|opts[\\s\\-]+out)\\b",
+      "object_regex": "(?i)\\b(?:government\\s+sponsored\\s+program|government\\s+run\\s+debris\\s+removal\\s+program|debris\\s+removal\\s+program|usace\\s+debris\\s+removal\\s+program|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|government\\s+sponsored\\s+programs|government\\s+run\\s+debris\\s+removal\\s+programs|debris\\s+removal\\s+programs|usace\\s+debris\\s+removal\\s+programs|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT",
+      "concept_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT",
+      "action_regex": "(?i)\\b(?:submit|fill|fill\\s+out|complete|sign|provide|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|submits|submitting|submitted|fills|filling|filled|fills\\s+out|filled\\s+out|filling\\s+out|completed|completes|completing|signed|signing|signs|provided|provides|providing|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|applied|applies|apply|applying|file|filed|files|filing|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:roe\\s+form|right\\s+of\\s+entry\\s+form|opt\\s+in|opt\\s+out|right\\s+of\\s+entry|roe|right\\s+of\\s+entry\\s+form|written\\s+approval|entry\\s+form|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|roe\\s+forms|right\\s+of\\s+entry\\s+forms|opt\\s+outs|right\\s+of\\s+entries|roes|written\\s+approvals|entry\\s+forms|ashes|roe\\s+application|roe\\s+template|right\\s+of\\s+entry\\s+application|right\\s+of\\s+entry\\s+template|entry\\s+application|entry\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D03_ENROLL_GOVERNMENT_CLEANUP_VIA_ROE",
+      "concept_id": "V24_D03_ENROLL_GOVERNMENT_CLEANUP_VIA_ROE",
+      "action_regex": "(?i)\\b(?:enroll|submitting|submit|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|submits|submitted|enrolled|enrolling|enrolls|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:right\\s+of\\s+entry\\s+form|government\\s+managed\\s+and\\s+funded\\s+program|government\\s+debris\\s+removal\\s+program|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|right\\s+of\\s+entry\\s+forms|government\\s+managed\\s+and\\s+funded\\s+programs|government\\s+debris\\s+removal\\s+programs|ashes|right\\s+of\\s+entry\\s+application|right\\s+of\\s+entry\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D03_HIRE_APPROVED_DEBRIS_CONTRACTOR",
+      "concept_id": "V24_D03_HIRE_APPROVED_DEBRIS_CONTRACTOR",
+      "action_regex": "(?i)\\b(?:hire|pay|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|hired|hires|hiring|paid|paying|pays|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:approved\\s+contractor|licensed\\s+contractor|private\\s+contractor|specialized\\s+contractor|specialized\\s+approved\\s+contractor|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|approved\\s+contractors|licensed\\s+contractors|private\\s+contractors|specialized\\s+contractors|specialized\\s+approved\\s+contractors|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_OBTAIN_FIRE_DEBRIS_REMOVAL_PERMIT",
+      "concept_id": "V24_D03_OBTAIN_FIRE_DEBRIS_REMOVAL_PERMIT",
+      "action_regex": "(?i)\\b(?:obtain|apply\\s+for|receive|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|obtained|obtaining|obtains|applied\\s+for|applies\\s+for|applying\\s+for|received|receives|receiving|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+debris\\s+removal\\s+permit|fdr\\s+permit|fire\\s+debris\\s+removal\\s+fdr\\s+permit|eaton\\s+palisades\\s+fire\\s+debris\\s+removal\\s+permit|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|fire\\s+debris\\s+removal\\s+permits|fdr\\s+permits|fire\\s+debris\\s+removal\\s+fdr\\s+permits|eaton\\s+palisades\\s+fire\\s+debris\\s+removal\\s+permits|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WEAR_PPE_FOR_ASH_CLEANUP",
+      "concept_id": "V24_D03_WEAR_PPE_FOR_ASH_CLEANUP",
+      "action_regex": "(?i)\\b(?:wear|use|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|wears|wearing|wore|worn|used|uses|using|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:protective\\s+equipment|personal\\s+protective\\s+equipment|ppe|gloves|safety\\s+goggles|long\\s+sleeved\\s+shirt|long\\s+pants|closed\\s+toe\\s+shoes|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|protective\\s+equipments|personal\\s+protective\\s+equipments|glove|long\\s+sleeved\\s+shirts|long\\s+pant|closed\\s+toe\\s+shoe|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WEAR_N95_RESPIRATOR_FOR_ASH",
+      "concept_id": "V24_D03_WEAR_N95_RESPIRATOR_FOR_ASH",
+      "action_regex": "(?i)\\b(?:wear|use|put\\s+on|wears|wearing|wore|worn|used|uses|using|puts\\s+on|putting\\s+on)\\b",
+      "object_regex": "(?i)\\b(?:n95|n\\s+95|p100|p\\s+100|respirator|respirator\\s+mask|niosh\\s+approved\\s+n95\\s+respirator|mask|masks|face\\s+mask|face\\s+masks|respirators|n95s|protective\\s+mask|face\\s+covering|respirator\\s+masks|niosh\\s+approved\\s+n95\\s+respirators|protective\\s+masks|face\\s+coverings)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DO_NOT_USE_LEAF_BLOWER_ON_ASH",
+      "concept_id": "V24_D03_DO_NOT_USE_LEAF_BLOWER_ON_ASH",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+use|never\\s+use|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:leaf\\s+blowers|leaf\\s+blower|ash|fire\\s+debris|harmful\\s+ash|debris|toxic\\s+debris|hazardous\\s+debris|ashes|harmful\\s+ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_AVOID_DRY_SWEEPING_ASH",
+      "concept_id": "V24_D03_AVOID_DRY_SWEEPING_ASH",
+      "action_regex": "(?i)\\b(?:avoid|do\\s+not|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:dry\\s+sweeping|dry\\s+dusting|ash|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WET_MOP_AFTER_ASH_SWEEP",
+      "concept_id": "V24_D03_WET_MOP_AFTER_ASH_SWEEP",
+      "action_regex": "(?i)\\b(?:mop|wet\\s+mopping|follow\\s+up\\s+with\\s+wet\\s+mopping|mopped|mopping|mops|wets\\s+mopping|wetted\\s+mopping|wetting\\s+mopping|followed\\s+up\\s+with\\s+wet\\s+mopping|following\\s+up\\s+with\\s+wet\\s+mopping|follows\\s+up\\s+with\\s+wet\\s+mopping)\\b",
+      "object_regex": "(?i)\\b(?:wet\\s+mopping|ash|soot|dust|surfaces|ashes|surface)\\b"
+    },
+    {
+      "rule_id": "V24_D03_GENTLE_SWEEP_ASH_INTO_BAGS",
+      "concept_id": "V24_D03_GENTLE_SWEEP_ASH_INTO_BAGS",
+      "action_regex": "(?i)\\b(?:sweep|gently\\s+sweep|place|sweeping|sweeps|swept|placed|places|placing)\\b",
+      "object_regex": "(?i)\\b(?:plastic\\s+trash\\s+bags|trash\\s+bag|ash|surfaces|contents|plastic\\s+trash\\s+bag|trash\\s+bags|ashes|surface|content)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DOUBLE_BAG_ASH_AND_SOOT",
+      "concept_id": "V24_D03_DOUBLE_BAG_ASH_AND_SOOT",
+      "action_regex": "(?i)\\b(?:double\\s+bag|tie|bag|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|doubled\\s+bag|doubles\\s+bag|doubling\\s+bag|tied|ties|tying|bagged|bagging|bags|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting)\\b",
+      "object_regex": "(?i)\\b(?:trash\\s+bag|soot|ash|plastic\\s+trash\\s+bags|debris|fire\\s+debris|toxic\\s+debris|hazardous\\s+debris|trash\\s+bags|ashes|plastic\\s+trash\\s+bag)\\b"
+    },
+    {
+      "rule_id": "V24_D03_HEPA_VACUUM_ASH",
+      "concept_id": "V24_D03_HEPA_VACUUM_ASH",
+      "action_regex": "(?i)\\b(?:use|vacuum|used|uses|using|vacuumed|vacuuming|vacuums)\\b",
+      "object_regex": "(?i)\\b(?:hepa\\s+filter\\s+vacuuming|hepa\\s+filters|vacuums|ash|small\\s+particles|hepa\\s+filter|vacuum|ashes|small\\s+particle)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WET_WIPE_ASH_SURFACES",
+      "concept_id": "V24_D03_WET_WIPE_ASH_SURFACES",
+      "action_regex": "(?i)\\b(?:wipe|wet\\s+wipe|wiped|wipes|wiping|wets\\s+wipe|wetted\\s+wipe|wetting\\s+wipe)\\b",
+      "object_regex": "(?i)\\b(?:ash|dust|soot|hard\\s+surfaces|windowsills|countertops|ashes|hard\\s+surface)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WEAR_GLOVES_LONG_CLOTHING_FOR_ASH",
+      "concept_id": "V24_D03_WEAR_GLOVES_LONG_CLOTHING_FOR_ASH",
+      "action_regex": "(?i)\\b(?:wear|wears|wearing|wore|worn)\\b",
+      "object_regex": "(?i)\\b(?:gloves|long\\s+sleeved\\s+shirts|long\\s+pants|shoes\\s+and\\s+socks|ash|glove|long\\s+sleeved\\s+shirt|long\\s+pant|shoes\\s+and\\s+sock|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_OBTAIN_PERMITS_BEFORE_PRIVATE_CLEANUP",
+      "concept_id": "V24_D03_OBTAIN_PERMITS_BEFORE_PRIVATE_CLEANUP",
+      "action_regex": "(?i)\\b(?:obtain|follow|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|obtained|obtaining|obtains|followed|following|follows|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:permits|environmental\\s+ok|environmental\\s+rules|debris\\s+cleanup\\s+standards|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|permit|environmental\\s+rule|debris\\s+cleanup\\s+standard|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_KEEP_CHILDREN_AWAY_FROM_ASH_DEBRIS",
+      "concept_id": "V24_D03_KEEP_CHILDREN_AWAY_FROM_ASH_DEBRIS",
+      "action_regex": "(?i)\\b(?:keep|do\\s+not\\s+allow|do\\s+not\\s+let|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|keeping|keeps|kept|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:children|ash|debris|outdoor\\s+areas|wildfire\\s+debris|fire\\s+debris|toxic\\s+debris|hazardous\\s+debris|child|ashes|outdoor\\s+area)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WASH_ASH_OFF_SKIN",
+      "concept_id": "V24_D03_WASH_ASH_OFF_SKIN",
+      "action_regex": "(?i)\\b(?:wash|wash\\s+it\\s+off|washed|washes|washing|washed\\s+it\\s+off|washes\\s+it\\s+off|washing\\s+it\\s+off)\\b",
+      "object_regex": "(?i)\\b(?:ash|skin|eyes|mouth|ashes|skins|eye|mouths)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DO_NOT_MOVE_DEBRIS_BEFORE_PROGRAM",
+      "concept_id": "V24_D03_DO_NOT_MOVE_DEBRIS_BEFORE_PROGRAM",
+      "action_regex": "(?i)\\b(?:do\\s+not|moving|spreading|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|move|moved|moves|spread|spreads|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:debris|burned\\s+property|program|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|burned\\s+properties|programs|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF",
+      "concept_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF",
+      "action_regex": "(?i)\\b(?:download|retain|access|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|downloaded|downloading|downloads|retained|retaining|retains|accessed|accesses|accessing|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:final\\s+sign\\s+off|fso|final\\s+debris\\s+removal\\s+documentation|final\\s+fire\\s+debris\\s+removal\\s+permit\\s+closure|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|final\\s+fire\\s+debris\\s+removal\\s+permit\\s+closures|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_GATHER_INSURANCE_OWNERSHIP_DOCS_FOR_DEBRIS",
+      "concept_id": "V24_D03_GATHER_INSURANCE_OWNERSHIP_DOCS_FOR_DEBRIS",
+      "action_regex": "(?i)\\b(?:gather|identify|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|gathered|gathering|gathers|identified|identifies|identifying|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:insurance|property\\s+ownership\\s+documents|mailing\\s+address|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|insurances|property\\s+ownership\\s+document|mailing\\s+addresses|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D03_CALL_FIRE_DEBRIS_HOTLINE",
+      "concept_id": "V24_D03_CALL_FIRE_DEBRIS_HOTLINE",
+      "action_regex": "(?i)\\b(?:call|dial|contact|phone|called|calling|calls|dialed|dialing|dialled|dials|contacted|contacting|contacts|phoned|phones|phoning)\\b",
+      "object_regex": "(?i)\\b(?:fire[\\s\\-]+debris[\\s\\-]+hotline|debris[\\s\\-]+hotline|la[\\s\\-]+county[\\s\\-]+fire[\\s\\-]+debris[\\s\\-]+hotline|844[\\s\\-]?347[\\s\\-]?3332)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_REBUILD_DISASTER_RECOVERY_PERMIT",
+      "concept_id": "V24_D04_APPLY_REBUILD_DISASTER_RECOVERY_PERMIT",
+      "action_regex": "(?i)\\b(?:apply|apply\\s+for|applies|applying|applied|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:county\\s+disaster\\s+recovery\\s+permit|rebuild\\s+project|rebuild\\s+permit|disaster\\s+recovery\\s+permit|county\\s+disaster\\s+recovery\\s+permits|rebuild\\s+projects|rebuild\\s+permits|disaster\\s+recovery\\s+permits)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_TEMPORARY_HOUSING_PERMIT",
+      "concept_id": "V24_D04_APPLY_TEMPORARY_HOUSING_PERMIT",
+      "action_regex": "(?i)\\b(?:apply|apply\\s+for|applies|applying|applied|applied\\s+for|applies\\s+for|applying\\s+for|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:county\\s+disaster\\s+recovery\\s+permit|temporary\\s+housing\\s+unit|temporary\\s+housing\\s+community|temporary\\s+housing\\s+permit|county\\s+disaster\\s+recovery\\s+permits|temporary\\s+housing\\s+units|temporary\\s+housing\\s+communities|temporary\\s+housing\\s+permits)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_REBUILD_APPLICATION_ONLINE_EPIC",
+      "concept_id": "V24_D04_SUBMIT_REBUILD_APPLICATION_ONLINE_EPIC",
+      "action_regex": "(?i)\\b(?:submit|submit\\s+online|apply\\s+online|submits|submitting|submitted|submits\\s+online|submitted\\s+online|submitting\\s+online|applied\\s+online|applies\\s+online|applying\\s+online|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:rebuild\\s+application|online\\s+applications|epic\\s+la|electronic\\s+permitting\\s+inspection\\s+portal|county\\s+recovery\\s+application|rebuild\\s+applications|online\\s+application|electronic\\s+permitting\\s+inspection\\s+portals|county\\s+recovery\\s+applications|rebuild\\s+form|rebuild\\s+template|online\\s+forms|online\\s+templates|county\\s+recovery\\s+form|county\\s+recovery\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_TEMPORARY_HOUSING_APPLICATION_ONLINE",
+      "concept_id": "V24_D04_SUBMIT_TEMPORARY_HOUSING_APPLICATION_ONLINE",
+      "action_regex": "(?i)\\b(?:submit|submitted\\s+online|submits|submitting|submitted|submit\\s+online|submits\\s+online|submitting\\s+online|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:temporary\\s+housing\\s+applications|temporary\\s+housing\\s+application|temphousingepic|temporary\\s+housing\\s+forms|temporary\\s+housing\\s+templates|temporary\\s+housing\\s+form|temporary\\s+housing\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_APPLICATION_IN_PERSON",
+      "concept_id": "V24_D04_SUBMIT_APPLICATION_IN_PERSON",
+      "action_regex": "(?i)\\b(?:submit|file|submit\\s+in\\s+person|files|filing|filed|submits|submitting|submitted|submits\\s+in\\s+person|submitted\\s+in\\s+person|submitting\\s+in\\s+person|applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:application|in\\s+person\\s+application\\s+form|field\\s+office|one\\s+stop\\s+permit\\s+center|applications|in\\s+person\\s+application\\s+forms|field\\s+offices|one\\s+stop\\s+permit\\s+centers|form|template|in\\s+person\\s+form\\s+form|in\\s+person\\s+template\\s+form|in\\s+person\\s+application\\s+application|in\\s+person\\s+application\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_VISIT_ONE_STOP_PERMIT_CENTER",
+      "concept_id": "V24_D04_VISIT_ONE_STOP_PERMIT_CENTER",
+      "action_regex": "(?i)\\b(?:visit|file|files|filing|filed|visited|visiting|visits|applied|applies|apply|applying|submit|submits|submitted|submitting)\\b",
+      "object_regex": "(?i)\\b(?:one\\s+stop\\s+permit\\s+center|one\\s+stop\\s+permit\\s+center|altadena|calabasas|one\\s+stop\\s+permit\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D04_UPLOAD_ARCHITECTURAL_PLANS",
+      "concept_id": "V24_D04_UPLOAD_ARCHITECTURAL_PLANS",
+      "action_regex": "(?i)\\b(?:upload|provide|uploaded|uploading|uploads|provided|provides|providing)\\b",
+      "object_regex": "(?i)\\b(?:architectural\\s+plans|application\\s+materials|property\\s+ownership\\s+information|supplemental\\s+application\\s+form|architectural\\s+plan|application\\s+material|property\\s+ownership\\s+informations|supplemental\\s+application\\s+forms|form\\s+materials|template\\s+materials|supplemental\\s+form\\s+form|supplemental\\s+template\\s+form|supplemental\\s+application\\s+application|supplemental\\s+application\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_REGISTER_EPIC_LA_ACCOUNT",
+      "concept_id": "V24_D04_REGISTER_EPIC_LA_ACCOUNT",
+      "action_regex": "(?i)\\b(?:register|create\\s+an\\s+account|log\\s+in|registered|registering|registers|created\\s+an\\s+account|creates\\s+an\\s+account|creating\\s+an\\s+account|logged\\s+in|logging\\s+in|logs\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:epic\\s+la|account|first\\s+time\\s+using\\s+epic\\s+la|accounts)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_SUPPLEMENTAL_REBUILD_FORM",
+      "concept_id": "V24_D04_SUBMIT_SUPPLEMENTAL_REBUILD_FORM",
+      "action_regex": "(?i)\\b(?:submit|upload|complete|submits|submitting|submitted|uploaded|uploading|uploads|completed|completes|completing|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:supplemental\\s+application\\s+form|supplemental\\s+form|rebuild\\s+projects|supplemental\\s+application\\s+forms|supplemental\\s+forms|rebuild\\s+project|supplemental\\s+form\\s+form|supplemental\\s+template\\s+form|supplemental\\s+application\\s+application|supplemental\\s+application\\s+template|supplemental\\s+application|supplemental\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SCHEDULE_REQUEST_INSPECTIONS",
+      "concept_id": "V24_D04_SCHEDULE_REQUEST_INSPECTIONS",
+      "action_regex": "(?i)\\b(?:schedule|request|requested|scheduled|schedules|scheduling|requesting|requests)\\b",
+      "object_regex": "(?i)\\b(?:inspections|periodic\\s+inspections|inspection|epicla|epic\\s+la|periodic\\s+inspection)\\b"
+    },
+    {
+      "rule_id": "V24_D04_OBTAIN_CERTIFICATE_OF_OCCUPANCY",
+      "concept_id": "V24_D04_OBTAIN_CERTIFICATE_OF_OCCUPANCY",
+      "action_regex": "(?i)\\b(?:obtain|get|obtained|obtaining|obtains|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:certificate\\s+of\\s+occupancy|certificate\\s+of\\s+occupancy|certificate\\s+of\\s+occupancies)\\b"
+    },
+    {
+      "rule_id": "V24_D04_USE_PREAPPROVED_STANDARD_PLANS",
+      "concept_id": "V24_D04_USE_PREAPPROVED_STANDARD_PLANS",
+      "action_regex": "(?i)\\b(?:use|browse|rebuild|used|uses|using|browsed|browses|browsing|rebuilding|rebuilds|rebuilt)\\b",
+      "object_regex": "(?i)\\b(?:pre\\s+approved\\s+standard\\s+plan|pre\\s+approved\\s+plans|standard\\s+plan\\s+catalog|preapproved\\s+plans|pre\\s+approved\\s+standard\\s+plans|pre\\s+approved\\s+plan|standard\\s+plan\\s+catalogs|preapproved\\s+plan)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND",
+      "concept_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND",
+      "action_regex": "(?i)\\b(?:apply|fill\\s+out|email|applies|applying|applied|fills\\s+out|filled\\s+out|filling\\s+out|emails|emailed|emailing|submit|submits|submitted|submitting|file|filed|files|filing|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in|e\\-mail|e\\-mails|e\\-mailed|e\\-mailing)\\b",
+      "object_regex": "(?i)\\b(?:fee\\s+deferral|refund|request\\s+for\\s+fire\\s+rebuild\\s+fee\\s+deferral\\s+or\\s+refund|permit\\s+fee\\s+deferral|refunds|request\\s+for\\s+fire\\s+rebuild\\s+fee\\s+deferral\\s+or\\s+refunds|fee\\s+deferrals|fee\\s+deferments?|fee\\s+postponements?|fee\\s+delays?|fee\\s+waivers?|deferrals?\\s+of\\s+(?:\\w+\\s+){0,2}?fees?|deferments?\\s+of\\s+(?:\\w+\\s+){0,2}?fees?|postponements?\\s+of\\s+(?:\\w+\\s+){0,2}?fees?|waivers?\\s+of\\s+(?:\\w+\\s+){0,2}?fees?)\\b"
+    },
+    {
+      "rule_id": "V24_D04_HIRE_DESIGN_PROFESSIONALS",
+      "concept_id": "V24_D04_HIRE_DESIGN_PROFESSIONALS",
+      "action_regex": "(?i)\\b(?:hire|prepare|hired|hires|hiring|prepared|prepares|preparing)\\b",
+      "object_regex": "(?i)\\b(?:design\\s+professionals|design\\s+plans|architect|engineer|plans|design\\s+professional|design\\s+plan|architects|engineers|plan)\\b"
+    },
+    {
+      "rule_id": "V24_D04_PREPARE_SUBMIT_DESIGN_PLANS",
+      "concept_id": "V24_D04_PREPARE_SUBMIT_DESIGN_PLANS",
+      "action_regex": "(?i)\\b(?:prepare|submit|submit\\s+plans|submits|submitting|submitted|prepared|prepares|preparing|submits\\s+plans|submitted\\s+plans|submitting\\s+plans|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:design\\s+plans|building\\s+plans|plans|rebuild\\s+applications|design\\s+plan|building\\s+plan|plan|rebuild\\s+application|rebuild\\s+forms|rebuild\\s+templates)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_BUILDING_PERMIT_PACKAGE",
+      "concept_id": "V24_D04_SUBMIT_BUILDING_PERMIT_PACKAGE",
+      "action_regex": "(?i)\\b(?:submit|submittals|submits|submitting|submitted|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:building\\s+permit\\s+package|full\\s+building\\s+permit\\s+package|building\\s+permit|building\\s+permit\\s+packages|full\\s+building\\s+permit\\s+packages|building\\s+permits)\\b"
+    },
+    {
+      "rule_id": "V24_D04_PAY_BUILDING_PLAN_REVIEW_FEES",
+      "concept_id": "V24_D04_PAY_BUILDING_PLAN_REVIEW_FEES",
+      "action_regex": "(?i)\\b(?:pay|pays|paid|paying)\\b",
+      "object_regex": "(?i)\\b(?:building\\s+plan\\s+review\\s+fees|permit\\s+fees|applicable\\s+fees|invoice|building\\s+plan\\s+review\\s+fee|permit\\s+fee|applicable\\s+fee|invoices)\\b"
+    },
+    {
+      "rule_id": "V24_D04_USE_MANUFACTURED_HOME_OR_RV_TEMP_HOUSING",
+      "concept_id": "V24_D04_USE_MANUFACTURED_HOME_OR_RV_TEMP_HOUSING",
+      "action_regex": "(?i)\\b(?:use|place|used|uses|using|placed|places|placing)\\b",
+      "object_regex": "(?i)\\b(?:manufactured\\s+home|mobilehome|recreational\\s+vehicle|rv|temporary\\s+housing\\s+unit|manufactured\\s+homes|recreational\\s+vehicles|temporary\\s+housing\\s+units)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_LIKE_FOR_LIKE_REBUILD",
+      "concept_id": "V24_D04_APPLY_LIKE_FOR_LIKE_REBUILD",
+      "action_regex": "(?i)\\b(?:apply|rebuild|submit|applies|applying|applied|submits|submitting|submitted|rebuilding|rebuilds|rebuilt|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:like\\s+for\\s+like\\s+rebuild|like\\s+for\\s+like|like\\s+for\\s+like\\s+rebuild\\s+projects|like\\s+for\\s+like|like\\s+for\\s+like\\s+rebuild\\s+project)\\b"
+    },
+    {
+      "rule_id": "V24_D04_CHECK_PLAN_REVIEW_STATUS",
+      "concept_id": "V24_D04_CHECK_PLAN_REVIEW_STATUS",
+      "action_regex": "(?i)\\b(?:check|checked|checking|checks)\\b",
+      "object_regex": "(?i)\\b(?:plan\\s+review\\s+status|epic\\s+la|status|plan\\s+review\\s+statuses|statuses)\\b"
+    },
+    {
+      "rule_id": "V24_D04_REQUEST_FIRE_DEPARTMENT_INSPECTION",
+      "concept_id": "V24_D04_REQUEST_FIRE_DEPARTMENT_INSPECTION",
+      "action_regex": "(?i)\\b(?:contact|request|contacted|contacting|contacts|requested|requesting|requests)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+prevention\\s+office|inspection|fire\\s+department\\s+inspection|fire\\s+prevention\\s+offices|inspections|fire\\s+department\\s+inspections)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_ELEVATION_CERTIFICATE",
+      "concept_id": "V24_D04_SUBMIT_ELEVATION_CERTIFICATE",
+      "action_regex": "(?i)\\b(?:submit|submits|submitting|submitted|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:elevation\\s+certificate|certificate\\s+of\\s+occupancy|floodplain|elevation\\s+certificates|certificate\\s+of\\s+occupancies)\\b"
+    },
+    {
+      "rule_id": "V24_D04_UPLOAD_PLANS_TO_ECHECK",
+      "concept_id": "V24_D04_UPLOAD_PLANS_TO_ECHECK",
+      "action_regex": "(?i)\\b(?:upload|join|uploaded|uploading|uploads|joined|joining|joins)\\b",
+      "object_regex": "(?i)\\b(?:architectural\\s+drawings|echeck|echeck\\s+ai\\s+pilot|building\\s+plan|architectural\\s+drawing|echeck\\s+ai\\s+pilots|building\\s+plans)\\b"
+    },
+    {
+      "rule_id": "V24_D04_BUILD_STANDALONE_ADU_WHILE_REBUILDING",
+      "concept_id": "V24_D04_BUILD_STANDALONE_ADU_WHILE_REBUILDING",
+      "action_regex": "(?i)\\b(?:build|submit|apply|applies|applying|applied|submits|submitting|submitted|building|builds|built|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:standalone\\s+adu|adu|accessory\\s+dwelling\\s+unit|adu\\s+applications|accessory\\s+dwelling\\s+units|adu\\s+application|adu\\s+forms|adu\\s+templates)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SELECT_FIRE_RESISTANT_MATERIALS",
+      "concept_id": "V24_D04_SELECT_FIRE_RESISTANT_MATERIALS",
+      "action_regex": "(?i)\\b(?:select|rebuild|plan|selected|selecting|selects|rebuilding|rebuilds|rebuilt|planned|planning|plans)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+resistant\\s+materials|fire\\s+resistant\\s+construction|resilient\\s+rebuild|materials|fire\\s+resistant\\s+material|fire\\s+resistant\\s+constructions|material)\\b"
+    },
+    {
+      "rule_id": "V24_D04_EVALUATE_OWTS_BEFORE_REBUILD",
+      "concept_id": "V24_D04_EVALUATE_OWTS_BEFORE_REBUILD",
+      "action_regex": "(?i)\\b(?:have\\s+an\\s+evaluation|conduct|evaluate|had\\s+an\\s+evaluation|has\\s+an\\s+evaluation|having\\s+an\\s+evaluation|conducted|conducting|conducts|evaluated|evaluates|evaluating)\\b",
+      "object_regex": "(?i)\\b(?:onsite\\s+waste\\s+treatment\\s+system|owts|septic\\s+system|onsite\\s+wastewater\\s+treatment\\s+system|onsite\\s+waste\\s+treatment\\s+systems|septic\\s+systems|onsite\\s+wastewater\\s+treatment\\s+systems)\\b"
+    },
+    {
+      "rule_id": "V24_D04_FILL_OUT_IN_PERSON_REBUILD_APPLICATION",
+      "concept_id": "V24_D04_FILL_OUT_IN_PERSON_REBUILD_APPLICATION",
+      "action_regex": "(?i)\\b(?:fill\\s+out|complete|fills\\s+out|filled\\s+out|filling\\s+out|completed|completes|completing|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:application|in\\s+person\\s+application\\s+form|disaster\\s+recovery|rebuild\\s+project|applications|in\\s+person\\s+application\\s+forms|disaster\\s+recoveries|rebuild\\s+projects|form|template|in\\s+person\\s+form\\s+form|in\\s+person\\s+template\\s+form|in\\s+person\\s+application\\s+application|in\\s+person\\s+application\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_FILL_OUT_IN_PERSON_TEMP_HOUSING_APPLICATION",
+      "concept_id": "V24_D04_FILL_OUT_IN_PERSON_TEMP_HOUSING_APPLICATION",
+      "action_regex": "(?i)\\b(?:fill\\s+out|complete|fills\\s+out|filled\\s+out|filling\\s+out|completed|completes|completing|fill\\s+in|fills\\s+in|filled\\s+in|filling\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:application|temporary\\s+housing\\s+unit|temporary\\s+housing\\s+community|temporary\\s+housing|applications|temporary\\s+housing\\s+units|temporary\\s+housing\\s+communities|temporary\\s+housings|form|template)\\b"
+    },
+    {
+      "rule_id": "V24_D04_CONTACT_SOCALGAS_SERVICE_REINSTATEMENT",
+      "concept_id": "V24_D04_CONTACT_SOCALGAS_SERVICE_REINSTATEMENT",
+      "action_regex": "(?i)\\b(?:contact|begin|contacted|contacting|contacts|began|beginning|begins|begun)\\b",
+      "object_regex": "(?i)\\b(?:socalgas|service\\s+reinstatement|gas\\s+service|fire\\s+rebuild\\s+program|service\\s+reinstatements|gas\\s+services|fire\\s+rebuild\\s+programs)\\b"
+    },
+    {
+      "rule_id": "V24_D04_OBTAIN_SCE_APPLICATION_ID",
+      "concept_id": "V24_D04_OBTAIN_SCE_APPLICATION_ID",
+      "action_regex": "(?i)\\b(?:provide|apply|obtain|applies|applying|applied|provided|provides|providing|obtained|obtaining|obtains|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:sce\\s+application\\s+identification\\s+number|electrical\\s+service|application\\s+identification\\s+number|temporary\\s+power|sce\\s+application\\s+identification\\s+numbers|electrical\\s+services|application\\s+identification\\s+numbers|temporary\\s+powers|sce\\s+form\\s+identification\\s+number|sce\\s+template\\s+identification\\s+number|form\\s+identification\\s+number|template\\s+identification\\s+number)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WEAR_N95_RESPIRATOR_ASH",
+      "concept_id": "V24_D05_WEAR_N95_RESPIRATOR_ASH",
+      "action_regex": "(?i)\\b(?:wear|use|select|put\\s+on|wears|wearing|wore|worn|used|uses|using|selected|selecting|selects|puts\\s+on|putting\\s+on)\\b",
+      "object_regex": "(?i)\\b(?:n95|n\\s+95|p100|respirator|niosh\\s+approved\\s+respirator|particulate\\s+respirator|mask|masks|face\\s+mask|face\\s+masks|respirators|n95s|protective\\s+mask|face\\s+covering|niosh\\s+approved\\s+respirators|particulate\\s+respirators|protective\\s+masks|face\\s+coverings)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WEAR_GLOVES_BOOTS_CLOTHING_ASH",
+      "concept_id": "V24_D05_WEAR_GLOVES_BOOTS_CLOTHING_ASH",
+      "action_regex": "(?i)\\b(?:wear|use|put\\s+on|wears|wearing|wore|worn|used|uses|using|puts\\s+on|putting\\s+on)\\b",
+      "object_regex": "(?i)\\b(?:gloves|work\\s+gloves|long\\s+sleeved\\s+shirts|long\\s+pants|shoes\\s+and\\s+socks|steel\\s+toe\\s+boots|protective\\s+clothing|personal\\s+protective\\s+equipment|glove|work\\s+glove|long\\s+sleeved\\s+shirt|long\\s+pant|shoes\\s+and\\s+sock|steel\\s+toe\\s+boot|personal\\s+protective\\s+equipments)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WEAR_GOGGLES_EYE_PROTECTION_ASH",
+      "concept_id": "V24_D05_WEAR_GOGGLES_EYE_PROTECTION_ASH",
+      "action_regex": "(?i)\\b(?:wear|use|wears|wearing|wore|worn|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:goggles|safety\\s+glasses|eye\\s+protection|safety\\s+glass|eye\\s+protections)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WASH_ASH_OFF_SKIN_EYES",
+      "concept_id": "V24_D05_WASH_ASH_OFF_SKIN_EYES",
+      "action_regex": "(?i)\\b(?:wash|wash\\s+off|rinse|washed|washes|washing|washed\\s+off|washes\\s+off|washing\\s+off|rinsed|rinses|rinsing)\\b",
+      "object_regex": "(?i)\\b(?:ash|skin|eyes|mouth|ashes|skins|eye|mouths)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_DRY_SWEEP_LEAF_BLOWER_ASH",
+      "concept_id": "V24_D05_AVOID_DRY_SWEEP_LEAF_BLOWER_ASH",
+      "action_regex": "(?i)\\b(?:avoid|do\\s+not\\s+use|don't\\s+use|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:leaf\\s+blowers|dry\\s+sweeping|ash|shop\\s+vacuums|leaf\\s+blower|ashes|shop\\s+vacuum)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WET_MIST_ASH_BEFORE_CLEANUP",
+      "concept_id": "V24_D05_WET_MIST_ASH_BEFORE_CLEANUP",
+      "action_regex": "(?i)\\b(?:mist|wet\\s+down|wet|dampen|misted|misting|mists|wets\\s+down|wetted\\s+down|wetting\\s+down|wets|wetted|wetting|dampened|dampening|dampens)\\b",
+      "object_regex": "(?i)\\b(?:ash|water|hard\\s+surfaces|dust|ashes|waters|hard\\s+surface)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WET_MOP_DAMP_CLOTH_ASH",
+      "concept_id": "V24_D05_WET_MOP_DAMP_CLOTH_ASH",
+      "action_regex": "(?i)\\b(?:use|mop|wipe|follow\\s+with|used|uses|using|mopped|mopping|mops|wiped|wipes|wiping|followed\\s+with|following\\s+with|follows\\s+with)\\b",
+      "object_regex": "(?i)\\b(?:wet\\s+mop|damp\\s+cloth|wet\\s+mopping|ash|lightly\\s+dusted\\s+areas|wet\\s+mops|damp\\s+cloths|ashes|lightly\\s+dusted\\s+area)\\b"
+    },
+    {
+      "rule_id": "V24_D05_HEPA_VACUUM_ASH",
+      "concept_id": "V24_D05_HEPA_VACUUM_ASH",
+      "action_regex": "(?i)\\b(?:use|vacuum|clean|used|uses|using|vacuumed|vacuuming|vacuums|cleaned|cleaning|cleans)\\b",
+      "object_regex": "(?i)\\b(?:hepa|hepa\\s+filter|hepa\\s+type\\s+vacuum|high\\s+efficiency\\s+particulate\\s+air|dusty\\s+surfaces|ash|hepa\\s+filters|hepa\\s+type\\s+vacuums|high\\s+efficiency\\s+particulate\\s+airs|dusty\\s+surface|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_SHOP_HOUSEHOLD_VACUUM_ASH",
+      "concept_id": "V24_D05_AVOID_SHOP_HOUSEHOLD_VACUUM_ASH",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+use|don't\\s+use|avoid|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:shop\\s+vacuum|household\\s+vacuum|common\\s+vacuum\\s+cleaners|ash|shop\\s+vacuums|household\\s+vacuums|common\\s+vacuum\\s+cleaner|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_KEEP_CHILDREN_AWAY_ASH_CLEANUP",
+      "concept_id": "V24_D05_KEEP_CHILDREN_AWAY_ASH_CLEANUP",
+      "action_regex": "(?i)\\b(?:keep|should\\s+not|do\\s+not\\s+allow|not\\s+do|keeping|keeps|kept)\\b",
+      "object_regex": "(?i)\\b(?:children|ash|cleanup\\s+work|cleanup|children's\\s+toys|child|ashes|cleanup\\s+works|cleanups|children's\\s+toy)\\b"
+    },
+    {
+      "rule_id": "V24_D05_CHECK_AIR_QUALITY_AIRNOW",
+      "concept_id": "V24_D05_CHECK_AIR_QUALITY_AIRNOW",
+      "action_regex": "(?i)\\b(?:check|monitor|continue\\s+to\\s+check|checked|checking|checks|monitored|monitoring|monitors|continued\\s+to\\s+check|continues\\s+to\\s+check|continuing\\s+to\\s+check)\\b",
+      "object_regex": "(?i)\\b(?:air\\s+quality|air\\s+quality\\s+reports|airnow|airnow\\s+gov|fire\\s+and\\s+smoke\\s+map|air\\s+qualities|air\\s+quality\\s+report|fire\\s+and\\s+smoke\\s+maps)\\b"
+    },
+    {
+      "rule_id": "V24_D05_REDUCE_SMOKE_EXPOSURE",
+      "concept_id": "V24_D05_REDUCE_SMOKE_EXPOSURE",
+      "action_regex": "(?i)\\b(?:reduce|limit|avoid|reduced|reduces|reducing|limited|limiting|limits|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:exposure\\s+to\\s+smoke|smoke|wildfire\\s+smoke|smoke\\s+exposure|exposure\\s+to\\s+smokes|smokes|wildfire\\s+smokes|smoke\\s+exposures)\\b"
+    },
+    {
+      "rule_id": "V24_D05_STAY_INDOORS_CLOSE_WINDOWS_SMOKE",
+      "concept_id": "V24_D05_STAY_INDOORS_CLOSE_WINDOWS_SMOKE",
+      "action_regex": "(?i)\\b(?:stay|keep|close|stayed|staying|stays|keeping|keeps|kept|closed|closes|closing)\\b",
+      "object_regex": "(?i)\\b(?:indoors|doors\\s+and\\s+windows|windows\\s+and\\s+doors|smoke|smoky\\s+conditions|doors\\s+and\\s+window|windows\\s+and\\s+door|smokes|smoky\\s+condition)\\b"
+    },
+    {
+      "rule_id": "V24_D05_USE_PORTABLE_AIR_CLEANER_HEPA",
+      "concept_id": "V24_D05_USE_PORTABLE_AIR_CLEANER_HEPA",
+      "action_regex": "(?i)\\b(?:use|run|purchase|consider\\s+purchasing|used|uses|using|ran|running|runs|purchased|purchases|purchasing|considered\\s+purchasing|considering\\s+purchasing|considers\\s+purchasing)\\b",
+      "object_regex": "(?i)\\b(?:portable\\s+air\\s+cleaner|air\\s+cleaner|hepa|high\\s+efficiency\\s+filter|merv\\s+13|hvac\\s+filter|portable\\s+air\\s+cleaners|air\\s+cleaners|high\\s+efficiency\\s+filters|hvac\\s+filters)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WASH_PRODUCE_ASH_GARDEN",
+      "concept_id": "V24_D05_WASH_PRODUCE_ASH_GARDEN",
+      "action_regex": "(?i)\\b(?:wash|washed|washes|washing)\\b",
+      "object_regex": "(?i)\\b(?:fruits|vegetables|home\\s+grown\\s+fruits\\s+or\\s+vegetables|gardens|ash|fruit|vegetable|home\\s+grown\\s+fruits\\s+or\\s+vegetable|garden|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_CHECK_DRINKING_WATER_SAFE",
+      "concept_id": "V24_D05_CHECK_DRINKING_WATER_SAFE",
+      "action_regex": "(?i)\\b(?:check|confirm|be\\s+sure|checked|checking|checks|confirmed|confirming|confirms)\\b",
+      "object_regex": "(?i)\\b(?:drinking\\s+water|water\\s+provider|safe\\s+to\\s+drink|water|drinking\\s+waters|water\\s+providers|safe\\s+to\\s+drinks|waters)\\b"
+    },
+    {
+      "rule_id": "V24_D05_PRIVATE_WELL_TEST_BEFORE_DRINK",
+      "concept_id": "V24_D05_PRIVATE_WELL_TEST_BEFORE_DRINK",
+      "action_regex": "(?i)\\b(?:test|do\\s+not\\s+drink|disinfect|flush|tested|testing|tests|disinfected|disinfecting|disinfects|flushed|flushes|flushing)\\b",
+      "object_regex": "(?i)\\b(?:private\\s+wells|well\\s+water|drinking\\s+water|bacterial\\s+contamination|well|private\\s+well|well\\s+waters|drinking\\s+waters|bacterial\\s+contaminations|wells)\\b"
+    },
+    {
+      "rule_id": "V24_D05_CHANGE_CLOTHES_SHOES_LEAVE_CLEANUP",
+      "concept_id": "V24_D05_CHANGE_CLOTHES_SHOES_LEAVE_CLEANUP",
+      "action_regex": "(?i)\\b(?:change|remove|avoid\\s+tracking|changed|changes|changing|removed|removes|removing|avoided\\s+tracking|avoiding\\s+tracking|avoids\\s+tracking)\\b",
+      "object_regex": "(?i)\\b(?:shoes|clothing|cleanup\\s+site|ash|car|shoe|cleanup\\s+sites|ashes|cars)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_STIR_SIFT_ASH",
+      "concept_id": "V24_D05_AVOID_STIR_SIFT_ASH",
+      "action_regex": "(?i)\\b(?:avoid|do\\s+not\\s+sift|minimize|avoided|avoiding|avoids|minimized|minimizes|minimizing)\\b",
+      "object_regex": "(?i)\\b(?:ash|stirring\\s+up|sifting\\s+through\\s+ash|ashes|stirring\\s+ups|sifting\\s+through\\s+ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_BAG_DISPOSE_ASH_TRASH",
+      "concept_id": "V24_D05_BAG_DISPOSE_ASH_TRASH",
+      "action_regex": "(?i)\\b(?:store|dispose|seal|bag|stored|stores|storing|disposed|disposes|disposing|sealed|sealing|seals|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:ash|plastic\\s+bags|containers|regular\\s+trash|hazardous\\s+waste|ashes|plastic\\s+bag|container|hazardous\\s+wastes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_CARBON_MONOXIDE_GENERATORS",
+      "concept_id": "V24_D05_AVOID_CARBON_MONOXIDE_GENERATORS",
+      "action_regex": "(?i)\\b(?:never\\s+bring|operate|avoid|shut\\s+off|operated|operates|operating|avoided|avoiding|avoids|shuts\\s+off|shutting\\s+off)\\b",
+      "object_regex": "(?i)\\b(?:generators|carbon\\s+monoxide|gas\\s+or\\s+diesel\\s+powered\\s+machines|exhaust|indoors|generator|gas\\s+or\\s+diesel\\s+powered\\s+machine|exhausts)\\b"
+    },
+    {
+      "rule_id": "V24_D05_SEEK_MEDICAL_HELP_SYMPTOMS",
+      "concept_id": "V24_D05_SEEK_MEDICAL_HELP_SYMPTOMS",
+      "action_regex": "(?i)\\b(?:get|seek|pay\\s+attention|gets|getting|got|gotten|seeking|seeks|sought|paid\\s+attention|paying\\s+attention|pays\\s+attention)\\b",
+      "object_regex": "(?i)\\b(?:medical\\s+help|health\\s+symptoms|asthma|copd|heart\\s+disease|medical\\s+helps|health\\s+symptom|asthmas|heart\\s+diseases)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WAIT_AUTHORITIES_SAFE_RETURN",
+      "concept_id": "V24_D05_WAIT_AUTHORITIES_SAFE_RETURN",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+return|wait|return|waited|waiting|waits|returned|returning|returns)\\b",
+      "object_regex": "(?i)\\b(?:home|authorities|safe|homes|authority|safes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_PROFESSIONAL_HAZMAT_ASBESTOS_LEAD",
+      "concept_id": "V24_D05_PROFESSIONAL_HAZMAT_ASBESTOS_LEAD",
+      "action_regex": "(?i)\\b(?:contact|hire|do\\s+not\\s+disturb|test|contacted|contacting|contacts|hired|hires|hiring|tested|testing|tests)\\b",
+      "object_regex": "(?i)\\b(?:hazardous\\s+materials|asbestos|lead|professional|trained\\s+professionals|hazardous\\s+material|leads|professionals|trained\\s+professional)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_STRENUOUS_ACTIVITY_SMOKE",
+      "concept_id": "V24_D05_AVOID_STRENUOUS_ACTIVITY_SMOKE",
+      "action_regex": "(?i)\\b(?:avoid|reduce|take\\s+it\\s+easier|avoided|avoiding|avoids|reduced|reduces|reducing|taken\\s+it\\s+easier|takes\\s+it\\s+easier|taking\\s+it\\s+easier|took\\s+it\\s+easier)\\b",
+      "object_regex": "(?i)\\b(?:strenuous\\s+activities|strenuous\\s+activity|smoke|smoky\\s+times|outdoors|smokes|smoky\\s+time)\\b"
+    },
+    {
+      "rule_id": "V24_D05_CLEAN_ASH_OFF_TOYS_PETS",
+      "concept_id": "V24_D05_CLEAN_ASH_OFF_TOYS_PETS",
+      "action_regex": "(?i)\\b(?:clean|keep|wash|cleaned|cleaning|cleans|keeping|keeps|kept|washed|washes|washing)\\b",
+      "object_regex": "(?i)\\b(?:children's\\s+toys|pets|ash|contaminated\\s+sites|children's\\s+toy|pet|ashes|contaminated\\s+site)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WASH_HANDS_BEFORE_EATING_ASH_SITE",
+      "concept_id": "V24_D05_WASH_HANDS_BEFORE_EATING_ASH_SITE",
+      "action_regex": "(?i)\\b(?:wash|washed|washes|washing)\\b",
+      "object_regex": "(?i)\\b(?:hands|eating|food|hand|foods)\\b"
+    },
+    {
+      "rule_id": "V24_D05_CREATE_CLEAN_ROOM_SMOKE",
+      "concept_id": "V24_D05_CREATE_CLEAN_ROOM_SMOKE",
+      "action_regex": "(?i)\\b(?:create|set\\s+up|choose|created|creates|creating|sets\\s+up|setting\\s+up|chooses|choosing|chose|chosen)\\b",
+      "object_regex": "(?i)\\b(?:clean\\s+room|portable\\s+air\\s+cleaner|bedroom|smoke|clean\\s+rooms|portable\\s+air\\s+cleaners|bedrooms|smokes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_AVOID_CCA_TREATED_WOOD_ASH",
+      "concept_id": "V24_D05_AVOID_CCA_TREATED_WOOD_ASH",
+      "action_regex": "(?i)\\b(?:avoid|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:ash|chromated\\s+copper\\s+arsenate|cca|pressure\\s+treated|arsenic|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_EVACUATE_WHEN_ORDERED",
+      "concept_id": "V24_D06_EVACUATE_WHEN_ORDERED",
+      "action_regex": "(?i)\\b(?:evacuate|leave|depart|leave\\s+now|get\\s+out|flee|evacuates|evacuating|evacuated|leaves|leaving|left|departed|departing|departs|leaves\\s+now|leaving\\s+now|left\\s+now|gets\\s+out|getting\\s+out|got\\s+out|gotten\\s+out|fled|fleeing|flees)\\b",
+      "object_regex": "(?i)\\b(?:evacuation\\s+order|flooded\\s+areas|evacuation|order|area|home|zone|evacuation\\s+zone|burn\\s+area|evacuation\\s+route|evacuation\\s+routes|evacuation\\s+orders|flooded\\s+area|evacuations|orders|areas|homes|zones|evacuation\\s+zones|burn\\s+areas)\\b"
+    },
+    {
+      "rule_id": "V24_D06_LEAVE_IF_TOLD_TO_EVACUATE_DEBRIS_FLOW",
+      "concept_id": "V24_D06_LEAVE_IF_TOLD_TO_EVACUATE_DEBRIS_FLOW",
+      "action_regex": "(?i)\\b(?:leave|evacuate|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|leave\\s+now|get\\s+out|flee|evacuates|evacuating|evacuated|leaves|leaving|left|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|leaves\\s+now|leaving\\s+now|left\\s+now|gets\\s+out|getting\\s+out|got\\s+out|gotten\\s+out|fled|fleeing|flees)\\b",
+      "object_regex": "(?i)\\b(?:evacuate|debris\\s+flow|home|evacuation|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|area|zone|evacuation\\s+zone|burn\\s+area|evacuation\\s+route|evacuation\\s+routes|debris\\s+flows|homes|evacuations|ashes|areas|zones|evacuation\\s+zones|burn\\s+areas)\\b"
+    },
+    {
+      "rule_id": "V24_D06_MOVE_TO_HIGHER_GROUND",
+      "concept_id": "V24_D06_MOVE_TO_HIGHER_GROUND",
+      "action_regex": "(?i)\\b(?:move|go|get\\s+to|moved|moves|moving|goes|going|gone|went|gets\\s+to|getting\\s+to|got\\s+to|gotten\\s+to)\\b",
+      "object_regex": "(?i)\\b(?:higher\\s+ground|higher\\s+floor|highest\\s+level|rising\\s+floodwaters|higher\\s+grounds|higher\\s+floors|highest\\s+levels)\\b"
+    },
+    {
+      "rule_id": "V24_D06_DO_NOT_DRIVE_THROUGH_FLOODWATERS",
+      "concept_id": "V24_D06_DO_NOT_DRIVE_THROUGH_FLOODWATERS",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+drive|do\\s+not\\s+walk|turn\\s+around|avoid|turned\\s+around|turning\\s+around|turns\\s+around|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:floodwaters|flood\\s+waters|flooded\\s+road|flooded\\s+areas|flood\\s+water|flooded\\s+roads|flooded\\s+area)\\b"
+    },
+    {
+      "rule_id": "V24_D06_NEVER_DRIVE_AROUND_BARRIERS",
+      "concept_id": "V24_D06_NEVER_DRIVE_AROUND_BARRIERS",
+      "action_regex": "(?i)\\b(?:never\\s+drive|do\\s+not\\s+drive|do\\s+not\\s+go\\s+around)\\b",
+      "object_regex": "(?i)\\b(?:barriers|barricades|flooded\\s+road|flooded\\s+areas|barrier|barricade|flooded\\s+roads|flooded\\s+area)\\b"
+    },
+    {
+      "rule_id": "V24_D06_STAY_OFF_BRIDGES_FAST_WATER",
+      "concept_id": "V24_D06_STAY_OFF_BRIDGES_FAST_WATER",
+      "action_regex": "(?i)\\b(?:stay\\s+off|avoid|stayed\\s+off|staying\\s+off|stays\\s+off|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:bridges|fast\\s+moving\\s+water|fast\\s+moving\\s+water|bridge|fast\\s+moving\\s+waters)\\b"
+    },
+    {
+      "rule_id": "V24_D06_SIGN_UP_EMERGENCY_ALERTS",
+      "concept_id": "V24_D06_SIGN_UP_EMERGENCY_ALERTS",
+      "action_regex": "(?i)\\b(?:sign\\s+up|register|subscribe|enroll|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|subscribed|subscribes|subscribing|enrolled|enrolling|enrolls)\\b",
+      "object_regex": "(?i)\\b(?:emergency\\s+alerts|warning\\s+system|alerts|notifications|notifyla|warning\\s+alerts|community\\s+alerts|emergency\\s+alert|warning\\s+systems|alert|notification|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D06_REGISTER_NOTIFYLA",
+      "concept_id": "V24_D06_REGISTER_NOTIFYLA",
+      "action_regex": "(?i)\\b(?:register|sign\\s+up|subscribe|enroll|registered|registering|registers|signed\\s+up|signing\\s+up|signs\\s+up|subscribed|subscribes|subscribing|enrolled|enrolling|enrolls)\\b",
+      "object_regex": "(?i)\\b(?:notifyla|emergency\\s+alerts|alerts|warning\\s+alerts|community\\s+alerts|emergency\\s+alert|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D06_SIGN_UP_LA_COUNTY_ALERTS",
+      "concept_id": "V24_D06_SIGN_UP_LA_COUNTY_ALERTS",
+      "action_regex": "(?i)\\b(?:sign\\s+up|download|view|register|enroll|subscribe|signed\\s+up|signing\\s+up|signs\\s+up|downloaded|downloading|downloads|viewed|viewing|views|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:emergency\\s+alerts|genasys\\s+alert|evacuation\\s+status|alerts|notifyla|warning\\s+alerts|community\\s+alerts|emergency\\s+alert|genasys\\s+alerts|evacuation\\s+statuses|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D06_USE_SANDBAGS_FLOOD_BARRIER",
+      "concept_id": "V24_D06_USE_SANDBAGS_FLOOD_BARRIER",
+      "action_regex": "(?i)\\b(?:use|place|create|protect|get|pick\\s+up|obtain|install|fill|fills|filling|filled|used|uses|using|placed|places|placing|created|creates|creating|protected|protecting|protects|gets|getting|got|gotten|picked\\s+up|picking\\s+up|picks\\s+up|obtained|obtaining|obtains|installed|installing|installs)\\b",
+      "object_regex": "(?i)\\b(?:sandbags|flood\\s+barrier|floodwaters|mud|sandbag|sand\\s+bags|sand\\s+bag|flood\\s+barriers)\\b"
+    },
+    {
+      "rule_id": "V24_D06_GET_FREE_SANDBAGS",
+      "concept_id": "V24_D06_GET_FREE_SANDBAGS",
+      "action_regex": "(?i)\\b(?:get|pick\\s+up|find|obtain|use|place|install|fill|fills|filling|filled|gets|getting|got|gotten|picked\\s+up|picking\\s+up|picks\\s+up|finding|finds|found|obtained|obtaining|obtains|used|uses|using|placed|places|placing|installed|installing|installs)\\b",
+      "object_regex": "(?i)\\b(?:sandbags|sand|sandbag\\s+distribution\\s+site|free\\s+sandbags|sandbag|sand\\s+bags|sand\\s+bag|sandbag\\s+distribution\\s+sites|free\\s+sandbag)\\b"
+    },
+    {
+      "rule_id": "V24_D06_CLEAR_DRAINS_AND_GUTTERS",
+      "concept_id": "V24_D06_CLEAR_DRAINS_AND_GUTTERS",
+      "action_regex": "(?i)\\b(?:clear|declutter|clean|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|cleared|clearing|clears|cleaned|cleaning|cleans|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:drains|gutters|downspouts|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|drain|gutter|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_SECURE_ITEMS_BLOCKING_STORM_DRAINS",
+      "concept_id": "V24_D06_SECURE_ITEMS_BLOCKING_STORM_DRAINS",
+      "action_regex": "(?i)\\b(?:secure|remove|clear|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|secured|secures|securing|removed|removes|removing|cleared|clearing|clears|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:storm\\s+drains|loose\\s+items|yard|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|storm\\s+drain|loose\\s+item|yards|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_REPORT_DEBRIS_FOR_DRAIN_CLEARANCE",
+      "concept_id": "V24_D06_REPORT_DEBRIS_FOR_DRAIN_CLEARANCE",
+      "action_regex": "(?i)\\b(?:call|report|notify|use|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|called|calling|calls|reported|reporting|reports|notified|notifies|notifying|used|uses|using|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:3\\s+1\\s+1|my311|debris|storm\\s+drains|flooding|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|storm\\s+drain|floodings|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_AVOID_BURN_AREA_TRAVEL_IN_RAIN",
+      "concept_id": "V24_D06_AVOID_BURN_AREA_TRAVEL_IN_RAIN",
+      "action_regex": "(?i)\\b(?:avoid|stay\\s+away\\s+from|limit|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|limited|limiting|limits|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:burn\\s+areas|burn\\s+scar|unnecessary\\s+travel|mudflow|debris\\s+flows|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|burn\\s+area|burn\\s+scars|debris\\s+flow|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_STAY_AWAY_CHANNELS_CANYONS_IN_RAIN",
+      "concept_id": "V24_D06_STAY_AWAY_CHANNELS_CANYONS_IN_RAIN",
+      "action_regex": "(?i)\\b(?:stay\\s+away\\s+from|avoid|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:flood\\s+control\\s+channels|catch\\s+basins|canyons|natural\\s+waterways|waterways|flood\\s+control\\s+channel|catch\\s+basin|canyon|natural\\s+waterway|waterway)\\b"
+    },
+    {
+      "rule_id": "V24_D06_NEVER_CROSS_ROAD_WITH_MUD_OR_WATER",
+      "concept_id": "V24_D06_NEVER_CROSS_ROAD_WITH_MUD_OR_WATER",
+      "action_regex": "(?i)\\b(?:never\\s+cross|do\\s+not\\s+cross|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:road|bridge|water|mud|debris\\s+flow|flow|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|roads|bridges|waters|debris\\s+flows|flows|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_PLAN_EVACUATION_ROUTES",
+      "concept_id": "V24_D06_PLAN_EVACUATION_ROUTES",
+      "action_regex": "(?i)\\b(?:plan|practice|develop|know|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|planned|planning|plans|practiced|practices|practicing|developed|developing|develops|knew|knowing|known|knows|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:evacuation\\s+routes|evacuation\\s+plan|escape\\s+route|higher\\s+ground|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|evacuation\\s+route|evacuation\\s+plans|escape\\s+routes|higher\\s+grounds|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_MONITOR_NWS_WATCHES_WARNINGS",
+      "concept_id": "V24_D06_MONITOR_NWS_WATCHES_WARNINGS",
+      "action_regex": "(?i)\\b(?:monitor|listen\\s+to|pay\\s+attention\\s+to|stay\\s+informed|monitored|monitoring|monitors|listened\\s+to|listening\\s+to|listens\\s+to|paid\\s+attention\\s+to|paying\\s+attention\\s+to|pays\\s+attention\\s+to|stayed\\s+informed|staying\\s+informed|stays\\s+informed)\\b",
+      "object_regex": "(?i)\\b(?:watches|warnings|noaa\\s+weather\\s+radio|weather\\s+reports|flash\\s+flood\\s+warning|watch|warning|noaa\\s+weather\\s+radios|weather\\s+report|flash\\s+flood\\s+warnings)\\b"
+    },
+    {
+      "rule_id": "V24_D06_FOLLOW_LOCAL_OFFICIAL_INSTRUCTIONS",
+      "concept_id": "V24_D06_FOLLOW_LOCAL_OFFICIAL_INSTRUCTIONS",
+      "action_regex": "(?i)\\b(?:follow|pay\\s+attention\\s+to|obey|sign\\s+up|register|enroll|subscribe|followed|following|follows|paid\\s+attention\\s+to|paying\\s+attention\\s+to|pays\\s+attention\\s+to|obeyed|obeying|obeys|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:local\\s+officials|instructions|emergency\\s+alert\\s+notifications|guidance|emergency\\s+alerts|alerts|notifyla|warning\\s+alerts|community\\s+alerts|local\\s+official|instruction|emergency\\s+alert\\s+notification|guidances|emergency\\s+alert|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D06_DO_NOT_WAIT_FOR_WARNING_NEAR_BURN_SCAR",
+      "concept_id": "V24_D06_DO_NOT_WAIT_FOR_WARNING_NEAR_BURN_SCAR",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+wait|evacuate|take\\s+steps|be\\s+alert|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|sign\\s+up|register|enroll|subscribe|evacuates|evacuating|evacuated|taken\\s+steps|takes\\s+steps|taking\\s+steps|took\\s+steps|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:flash\\s+flood\\s+warning|heavy\\s+rain|burned\\s+area|burn\\s+scar|debris\\s+flows|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|emergency\\s+alerts|alerts|notifyla|warning\\s+alerts|community\\s+alerts|area|home|zone|flash\\s+flood\\s+warnings|heavy\\s+rains|burned\\s+areas|burn\\s+scars|debris\\s+flow|ashes|emergency\\s+alert|alert|warning\\s+alert|community\\s+alert|areas|homes|zones)\\b"
+    },
+    {
+      "rule_id": "V24_D06_HEED_DEBRIS_FLOW_WARNING_SIGNS",
+      "concept_id": "V24_D06_HEED_DEBRIS_FLOW_WARNING_SIGNS",
+      "action_regex": "(?i)\\b(?:listen|watch|recognize|be\\s+alert|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|sign\\s+up|register|enroll|subscribe|listened|listening|listens|watched|watches|watching|recognized|recognizes|recognizing|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:rushing\\s+water|mud|unusual\\s+sounds|debris\\s+flow|warning\\s+signs|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|emergency\\s+alerts|alerts|notifyla|warning\\s+alerts|community\\s+alerts|rushing\\s+waters|unusual\\s+sound|debris\\s+flows|warning\\s+sign|ashes|emergency\\s+alert|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D06_MOVE_UPHILL_FROM_LANDSLIDE_PATH",
+      "concept_id": "V24_D06_MOVE_UPHILL_FROM_LANDSLIDE_PATH",
+      "action_regex": "(?i)\\b(?:move|get|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|moved|moves|moving|gets|getting|got|gotten|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:uphill|path|landslide|debris\\s+flow|higher|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|uphills|paths|landslides|debris\\s+flows|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_RETURN_ONLY_WHEN_OFFICIALS_SAY_SAFE",
+      "concept_id": "V24_D06_RETURN_ONLY_WHEN_OFFICIALS_SAY_SAFE",
+      "action_regex": "(?i)\\b(?:return|re\\s+enter|go\\s+back|returned|returning|returns|goes\\s+back|going\\s+back|gone\\s+back|went\\s+back)\\b",
+      "object_regex": "(?i)\\b(?:home|evacuation|local\\s+officials|safe|homes|evacuations|local\\s+official|safes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_STAY_AWAY_FROM_FLOODWATER_AFTER",
+      "concept_id": "V24_D06_STAY_AWAY_FROM_FLOODWATER_AFTER",
+      "action_regex": "(?i)\\b(?:stay\\s+away\\s+from|avoid|do\\s+not\\s+wade|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:floodwater|floodwaters|flood\\s+water|flood\\s+waters)\\b"
+    },
+    {
+      "rule_id": "V24_D06_CHECK_MUD_DEBRIS_FLOW_FORECAST",
+      "concept_id": "V24_D06_CHECK_MUD_DEBRIS_FLOW_FORECAST",
+      "action_regex": "(?i)\\b(?:view|check|monitor|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|viewed|viewing|views|checked|checking|checks|monitored|monitoring|monitors|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:mud\\s+and\\s+debris\\s+flow\\s+forecast|debris\\s+flow\\s+forecast|forecast|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|mud\\s+and\\s+debris\\s+flow\\s+forecasts|debris\\s+flow\\s+forecasts|forecasts|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_PREPARE_EMERGENCY_SUPPLIES_FOR_FLOOD",
+      "concept_id": "V24_D06_PREPARE_EMERGENCY_SUPPLIES_FOR_FLOOD",
+      "action_regex": "(?i)\\b(?:gather|build|pack|assemble|prepare|have|ready|gathered|gathering|gathers|building|builds|built|packed|packing|packs|assembled|assembles|assembling|prepared|prepares|preparing|had|has|having|readied|readies|readying)\\b",
+      "object_regex": "(?i)\\b(?:emergency[\\s\\-]+supplies|emergency[\\s\\-]+kit|disaster[\\s\\-]+supply[\\s\\-]+kits?|go[\\s\\-]?bags?|gobag|supply[\\s\\-]+kit|bug[\\s\\-]?out[\\s\\-]+bag|emergency[\\s\\-]+bag|emergency[\\s\\-]+supply|emergency[\\s\\-]+kits|supply[\\s\\-]+kits|bug[\\s\\-]?out[\\s\\-]+bags|emergency[\\s\\-]+bags)\\b"
+    },
+    {
+      "rule_id": "V24_D06_MOVE_VALUABLES_TO_HIGHER_LEVELS",
+      "concept_id": "V24_D06_MOVE_VALUABLES_TO_HIGHER_LEVELS",
+      "action_regex": "(?i)\\b(?:move|raise|elevate|moved|moves|moving|raised|raises|raising|elevated|elevates|elevating)\\b",
+      "object_regex": "(?i)\\b(?:valuables|valued\\s+items|furniture|important\\s+documents|higher\\s+levels|valuable|valued\\s+item|important\\s+document|higher\\s+level)\\b"
+    },
+    {
+      "rule_id": "V24_D06_CALL_911_IF_CAUGHT_IN_FLOOD_OR_DEBRIS_FLOW",
+      "concept_id": "V24_D06_CALL_911_IF_CAUGHT_IN_FLOOD_OR_DEBRIS_FLOW",
+      "action_regex": "(?i)\\b(?:call|dial|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|called|calling|calls|dialed|dialing|dialled|dials|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:911|9\\s+1\\s+1|flash\\s+flood|debris\\s+flow|moving\\s+water|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|flash\\s+floods|debris\\s+flows|moving\\s+waters|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D06_SIGN_UP_ALERTS_NEAR_BURN_AREA",
+      "concept_id": "V24_D06_SIGN_UP_ALERTS_NEAR_BURN_AREA",
+      "action_regex": "(?i)\\b(?:sign\\s+up|pay\\s+attention|monitor|register|enroll|subscribe|signed\\s+up|signing\\s+up|signs\\s+up|paid\\s+attention|paying\\s+attention|pays\\s+attention|monitored|monitoring|monitors|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:emergency\\s+alerts|burn\\s+area|weather\\s+forecasts|wildfire\\s+burn\\s+area|alerts|notifyla|warning\\s+alerts|community\\s+alerts|emergency\\s+alert|burn\\s+areas|weather\\s+forecast|wildfire\\s+burn\\s+areas|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D07_TEST_SOIL_LEAD",
+      "concept_id": "V24_D07_TEST_SOIL_LEAD",
+      "action_regex": "(?i)\\b(?:test|submit|collect|submits|submitting|submitted|tested|testing|tests|collected|collecting|collects|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:soil|soil\\s+sample|lead|soil\\s+testing|soils|soil\\s+samples|leads|soil\\s+testings)\\b"
+    },
+    {
+      "rule_id": "V24_D07_COLLECT_COMPOSITE_SOIL_SAMPLE",
+      "concept_id": "V24_D07_COLLECT_COMPOSITE_SOIL_SAMPLE",
+      "action_regex": "(?i)\\b(?:collect|dig|mix|sample|collected|collecting|collects|digging|digs|dug|mixed|mixes|mixing|sampled|samples|sampling)\\b",
+      "object_regex": "(?i)\\b(?:soil\\s+sample|composite\\s+soil\\s+sample|yard|sampling\\s+locations|soil\\s+samples|composite\\s+soil\\s+samples|yards|sampling\\s+location)\\b"
+    },
+    {
+      "rule_id": "V24_D07_DROP_OFF_SOIL_SAMPLE",
+      "concept_id": "V24_D07_DROP_OFF_SOIL_SAMPLE",
+      "action_regex": "(?i)\\b(?:drop\\s+off|submit|submits|submitting|submitted|dropped\\s+off|dropping\\s+off|drops\\s+off|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:soil\\s+sample|drop\\s+off|sample|soil\\s+samples|samples)\\b"
+    },
+    {
+      "rule_id": "V24_D07_RECEIVE_SOIL_TEST_RESULTS",
+      "concept_id": "V24_D07_RECEIVE_SOIL_TEST_RESULTS",
+      "action_regex": "(?i)\\b(?:receive|wait|received|receives|receiving|waited|waiting|waits)\\b",
+      "object_regex": "(?i)\\b(?:soil\\s+test\\s+results|results|email|soil\\s+test\\s+result|result|emails)\\b"
+    },
+    {
+      "rule_id": "V24_D07_INTERPRET_SOIL_SCREENING_RESULTS",
+      "concept_id": "V24_D07_INTERPRET_SOIL_SCREENING_RESULTS",
+      "action_regex": "(?i)\\b(?:interpret|evaluate|understand|interpreted|interpreting|interprets|evaluated|evaluates|evaluating|understanding|understands|understood)\\b",
+      "object_regex": "(?i)\\b(?:soil\\s+results|soil\\s+screening\\s+results|lead\\s+levels|soil\\s+result|soil\\s+screening\\s+result|lead\\s+level)\\b"
+    },
+    {
+      "rule_id": "V24_D07_COMPARE_LEAD_TO_80_PPM_SCREENING",
+      "concept_id": "V24_D07_COMPARE_LEAD_TO_80_PPM_SCREENING",
+      "action_regex": "(?i)\\b(?:compare|exceed|screen|compared|compares|comparing|exceeded|exceeding|exceeds|screened|screening|screens)\\b",
+      "object_regex": "(?i)\\b(?:lead|screening\\s+level|80\\s+ppm|soil|leads|screening\\s+levels|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_COMPARE_LEAD_TO_EPA_200_PPM",
+      "concept_id": "V24_D07_COMPARE_LEAD_TO_EPA_200_PPM",
+      "action_regex": "(?i)\\b(?:compare|exceed|compared|compares|comparing|exceeded|exceeding|exceeds)\\b",
+      "object_regex": "(?i)\\b(?:lead|200\\s+ppm|screening\\s+level|soil|leads|screening\\s+levels|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_SEEK_ADDITIONAL_TESTING_HIGH_LEAD",
+      "concept_id": "V24_D07_SEEK_ADDITIONAL_TESTING_HIGH_LEAD",
+      "action_regex": "(?i)\\b(?:seek|test|remove|cover|seeking|seeks|sought|tested|testing|tests|removed|removes|removing|covered|covering|covers)\\b",
+      "object_regex": "(?i)\\b(?:additional\\s+testing|lead\\s+levels|soil|hazardous\\s+waste|additional\\s+testings|lead\\s+level|soils|hazardous\\s+wastes)\\b"
+    },
+    {
+      "rule_id": "V24_D07_CONSULT_ENVIRONMENTAL_PROFESSIONAL",
+      "concept_id": "V24_D07_CONSULT_ENVIRONMENTAL_PROFESSIONAL",
+      "action_regex": "(?i)\\b(?:consult|hire|evaluate|consulted|consulting|consults|hired|hires|hiring|evaluated|evaluates|evaluating)\\b",
+      "object_regex": "(?i)\\b(?:environmental\\s+professional|property|soil|contaminated\\s+soil|environmental\\s+professionals|properties|soils|contaminated\\s+soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_USE_CERTIFIED_LAB_NOT_GARDEN_KIT",
+      "concept_id": "V24_D07_USE_CERTIFIED_LAB_NOT_GARDEN_KIT",
+      "action_regex": "(?i)\\b(?:use|test|select|used|uses|using|tested|testing|tests|selected|selecting|selects)\\b",
+      "object_regex": "(?i)\\b(?:lab|soil\\s+testing|soil\\s+test\\s+kits|heavy\\s+metals|soil\\s+testings|soil\\s+test\\s+kit|heavy\\s+metal)\\b"
+    },
+    {
+      "rule_id": "V24_D07_TEST_GARDEN_SOIL_AFTER_WILDFIRE",
+      "concept_id": "V24_D07_TEST_GARDEN_SOIL_AFTER_WILDFIRE",
+      "action_regex": "(?i)\\b(?:test|collect|check|tested|testing|tests|collected|collecting|collects|checked|checking|checks)\\b",
+      "object_regex": "(?i)\\b(?:soil|garden|soil\\s+contamination|soil\\s+samples|soils|gardens|soil\\s+contaminations|soil\\s+sample)\\b"
+    },
+    {
+      "rule_id": "V24_D07_REQUEST_HEAVY_METALS_PANEL",
+      "concept_id": "V24_D07_REQUEST_HEAVY_METALS_PANEL",
+      "action_regex": "(?i)\\b(?:ask|request|test|asked|asking|asks|requested|requesting|requests|tested|testing|tests)\\b",
+      "object_regex": "(?i)\\b(?:heavy\\s+metals\\s+panel|lead|lab|soil|heavy\\s+metals\\s+panels|leads|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_MAP_SOIL_SAMPLE_LOCATIONS",
+      "concept_id": "V24_D07_MAP_SOIL_SAMPLE_LOCATIONS",
+      "action_regex": "(?i)\\b(?:map|label|draw|mapped|mapping|maps|labeled|labeling|labels|drawing|drawn|draws|drew)\\b",
+      "object_regex": "(?i)\\b(?:sample\\s+spots|food\\s+growing\\s+area|soil\\s+sample|map|sample\\s+spot|food\\s+growing\\s+areas|soil\\s+samples|maps)\\b"
+    },
+    {
+      "rule_id": "V24_D07_COVER_BARE_SOIL",
+      "concept_id": "V24_D07_COVER_BARE_SOIL",
+      "action_regex": "(?i)\\b(?:cover|mulch|covered|covering|covers|mulched|mulches|mulching)\\b",
+      "object_regex": "(?i)\\b(?:bare\\s+soil|mulch|wood\\s+chips|grass|soil|bare\\s+soils|wood\\s+chip|grasses|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_USE_RAISED_BEDS_CLEAN_SOIL",
+      "concept_id": "V24_D07_USE_RAISED_BEDS_CLEAN_SOIL",
+      "action_regex": "(?i)\\b(?:use|build|install|garden|used|uses|using|building|builds|built|installed|installing|installs|gardened|gardening|gardens)\\b",
+      "object_regex": "(?i)\\b(?:raised\\s+beds|containers|clean\\s+soil|garden|raised\\s+bed|container|clean\\s+soils|gardens)\\b"
+    },
+    {
+      "rule_id": "V24_D07_KEEP_CHILDREN_PETS_OFF_BARE_DIRT",
+      "concept_id": "V24_D07_KEEP_CHILDREN_PETS_OFF_BARE_DIRT",
+      "action_regex": "(?i)\\b(?:keep|limit|prevent|keeping|keeps|kept|limited|limiting|limits|prevented|preventing|prevents)\\b",
+      "object_regex": "(?i)\\b(?:children|pets|bare\\s+dirt|soil|child|pet|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_WASH_HANDS_AFTER_SOIL",
+      "concept_id": "V24_D07_WASH_HANDS_AFTER_SOIL",
+      "action_regex": "(?i)\\b(?:wash|washed|washes|washing)\\b",
+      "object_regex": "(?i)\\b(?:hands|soil|gardening|hand|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_REDUCE_SOIL_TRACK_IN",
+      "concept_id": "V24_D07_REDUCE_SOIL_TRACK_IN",
+      "action_regex": "(?i)\\b(?:remove|wash|vacuum|mop|removed|removes|removing|washed|washes|washing|vacuumed|vacuuming|vacuums|mopped|mopping|mops)\\b",
+      "object_regex": "(?i)\\b(?:shoes|soil|dust|doormats|pet\\s+paws|shoe|soils|pet\\s+paw)\\b"
+    },
+    {
+      "rule_id": "V24_D07_WASH_PRODUCE_AFTER_ASH",
+      "concept_id": "V24_D07_WASH_PRODUCE_AFTER_ASH",
+      "action_regex": "(?i)\\b(?:wash|rinse|peel|remove|washed|washes|washing|rinsed|rinses|rinsing|peeled|peeling|peels|removed|removes|removing)\\b",
+      "object_regex": "(?i)\\b(?:produce|vegetables|outer\\s+leaves|ash|soil|vegetable|outer\\s+leave|ashes|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_AVOID_ASH_AS_FERTILIZER",
+      "concept_id": "V24_D07_AVOID_ASH_AS_FERTILIZER",
+      "action_regex": "(?i)\\b(?:avoid|do\\s+not\\s+use|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:ash|fertilizer|soil|ashes|fertilizers|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_WEAR_PPE_WHEN_HANDLING_SOIL_ASH",
+      "concept_id": "V24_D07_WEAR_PPE_WHEN_HANDLING_SOIL_ASH",
+      "action_regex": "(?i)\\b(?:wear|handle|put\\s+on|use|wears|wearing|wore|worn|handled|handles|handling|puts\\s+on|putting\\s+on|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:gloves|n95|protective\\s+gear|soil|ash|mask|masks|face\\s+mask|face\\s+masks|respirator|respirators|n95s|protective\\s+mask|glove|protective\\s+gears|soils|ashes|protective\\s+masks)\\b"
+    },
+    {
+      "rule_id": "V24_D07_AVOID_INHALE_INGEST_ASH_DEBRIS",
+      "concept_id": "V24_D07_AVOID_INHALE_INGEST_ASH_DEBRIS",
+      "action_regex": "(?i)\\b(?:avoid|take\\s+precautions|protect|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|avoided|avoiding|avoids|taken\\s+precautions|takes\\s+precautions|taking\\s+precautions|took\\s+precautions|protected|protecting|protects|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:ash|soot|fire\\s+debris|personal\\s+protective\\s+equipment|debris|toxic\\s+debris|hazardous\\s+debris|ashes|personal\\s+protective\\s+equipments)\\b"
+    },
+    {
+      "rule_id": "V24_D07_GET_BLOOD_LEAD_TEST",
+      "concept_id": "V24_D07_GET_BLOOD_LEAD_TEST",
+      "action_regex": "(?i)\\b(?:obtain|request|get|schedule|obtained|obtaining|obtains|requested|requesting|requests|gets|getting|got|gotten|scheduled|schedules|scheduling)\\b",
+      "object_regex": "(?i)\\b(?:blood\\s+lead\\s+testing|blood\\s+lead\\s+test|lead\\s+exposure|blood\\s+lead\\s+testings|blood\\s+lead\\s+tests|lead\\s+exposures)\\b"
+    },
+    {
+      "rule_id": "V24_D07_CALL_LA4LEAD_FOR_FREE_TEST",
+      "concept_id": "V24_D07_CALL_LA4LEAD_FOR_FREE_TEST",
+      "action_regex": "(?i)\\b(?:call|dial|schedule|request|called|calling|calls|dialed|dialing|dialled|dials|scheduled|schedules|scheduling|requested|requesting|requests)\\b",
+      "object_regex": "(?i)\\b(?:1\\s+800\\s+la\\s+4\\s+lead|blood\\s+lead\\s+test|quest\\s+labs|appointment|1\\s+800\\s+la\\s+4\\s+leads|blood\\s+lead\\s+tests|appointments)\\b"
+    },
+    {
+      "rule_id": "V24_D07_HIRE_LEAD_ABATEMENT_COVER_SOIL",
+      "concept_id": "V24_D07_HIRE_LEAD_ABATEMENT_COVER_SOIL",
+      "action_regex": "(?i)\\b(?:hire|remove|cover|hired|hires|hiring|removed|removes|removing|covered|covering|covers)\\b",
+      "object_regex": "(?i)\\b(?:lead\\s+abatement\\s+contractors|soil|lead|lead\\s+abatement\\s+contractor|soils|leads)\\b"
+    },
+    {
+      "rule_id": "V24_D07_REDUCE_CONTACT_ABOVE_SCREENING",
+      "concept_id": "V24_D07_REDUCE_CONTACT_ABOVE_SCREENING",
+      "action_regex": "(?i)\\b(?:reduce|limit|avoid|reduced|reduces|reducing|limited|limiting|limits|avoided|avoiding|avoids)\\b",
+      "object_regex": "(?i)\\b(?:contact|contaminated\\s+soil|soil|screening\\s+thresholds|contacts|contaminated\\s+soils|soils|screening\\s+threshold)\\b"
+    },
+    {
+      "rule_id": "V24_D07_SAMPLE_AFTER_USACE_DEBRIS_REMOVAL",
+      "concept_id": "V24_D07_SAMPLE_AFTER_USACE_DEBRIS_REMOVAL",
+      "action_regex": "(?i)\\b(?:collect|sample|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|collected|collecting|collects|sampled|samples|sampling|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:soil|usace|debris\\s+removal|property|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|soils|debris\\s+removals|properties|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D07_HIRE_CERTIFIED_LEAD_PROFESSIONALS",
+      "concept_id": "V24_D07_HIRE_CERTIFIED_LEAD_PROFESSIONALS",
+      "action_regex": "(?i)\\b(?:hire|conduct|request|hired|hires|hiring|conducted|conducting|conducts|requested|requesting|requests)\\b",
+      "object_regex": "(?i)\\b(?:certified\\s+professionals|lead|contaminants|testing|certified\\s+professional|leads|contaminant|testings)\\b"
+    },
+    {
+      "rule_id": "V24_D07_PRIORITIZE_PLAY_GARDEN_SAMPLE_SPOTS",
+      "concept_id": "V24_D07_PRIORITIZE_PLAY_GARDEN_SAMPLE_SPOTS",
+      "action_regex": "(?i)\\b(?:choose|select|sample|chooses|choosing|chose|chosen|selected|selecting|selects|sampled|samples|sampling)\\b",
+      "object_regex": "(?i)\\b(?:play\\s+areas|gardens|outdoor\\s+eating\\s+areas|soil|sample\\s+locations|play\\s+area|garden|outdoor\\s+eating\\s+area|soils|sample\\s+location)\\b"
+    },
+    {
+      "rule_id": "V24_D08_HIRE_LICENSED_CONTRACTOR",
+      "concept_id": "V24_D08_HIRE_LICENSED_CONTRACTOR",
+      "action_regex": "(?i)\\b(?:hire|use|work\\s+with|hired|hires|hiring|used|uses|using|worked\\s+with|working\\s+with|works\\s+with)\\b",
+      "object_regex": "(?i)\\b(?:licensed\\s+contractor|california\\s+licensed\\s+contractors|state\\s+licensed\\s+contractors|licensed\\s+contractors|california\\s+licensed\\s+contractor|state\\s+licensed\\s+contractor)\\b"
+    },
+    {
+      "rule_id": "V24_D08_VERIFY_CONTRACTOR_LICENSE",
+      "concept_id": "V24_D08_VERIFY_CONTRACTOR_LICENSE",
+      "action_regex": "(?i)\\b(?:verify|check|confirm|look\\s+up|verified|verifies|verifying|checked|checking|checks|confirmed|confirming|confirms|looked\\s+up|looking\\s+up|looks\\s+up)\\b",
+      "object_regex": "(?i)\\b(?:contractor\\s+license|license\\s+number|license\\s+status|license|contractor\\s+licenses|license\\s+numbers|license\\s+statuses|licenses)\\b"
+    },
+    {
+      "rule_id": "V24_D08_FIND_LICENSED_CONTRACTOR",
+      "concept_id": "V24_D08_FIND_LICENSED_CONTRACTOR",
+      "action_regex": "(?i)\\b(?:find|locate|search\\s+for|use|finding|finds|found|located|locates|locating|searched\\s+for|searches\\s+for|searching\\s+for|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:licensed\\s+contractor|find\\s+my\\s+licensed\\s+contractor|licensed\\s+professionals|licensed\\s+contractors|find\\s+my\\s+licensed\\s+contractors|licensed\\s+professional)\\b"
+    },
+    {
+      "rule_id": "V24_D08_AVOID_UNLICENSED_CONTRACTOR",
+      "concept_id": "V24_D08_AVOID_UNLICENSED_CONTRACTOR",
+      "action_regex": "(?i)\\b(?:avoid|beware\\s+of|protect\\s+yourself\\s+from|do\\s+not\\s+hire|avoided|avoiding|avoids|protected\\s+yourself\\s+from|protecting\\s+yourself\\s+from|protects\\s+yourself\\s+from)\\b",
+      "object_regex": "(?i)\\b(?:unlicensed\\s+contractors|scams|unscrupulous\\s+contractors|con\\s+artists|unlicensed\\s+contractor|scam|unscrupulous\\s+contractor|con\\s+artist)\\b"
+    },
+    {
+      "rule_id": "V24_D08_GET_THREE_BIDS",
+      "concept_id": "V24_D08_GET_THREE_BIDS",
+      "action_regex": "(?i)\\b(?:get|compare|obtain|gets|getting|got|gotten|compared|compares|comparing|obtained|obtaining|obtains)\\b",
+      "object_regex": "(?i)\\b(?:three\\s+bids|bids|estimates|quotes|three\\s+bid|bid|estimate|quote)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CHECK_REFERENCES",
+      "concept_id": "V24_D08_CHECK_REFERENCES",
+      "action_regex": "(?i)\\b(?:check|ask\\s+for|request|call|checked|checking|checks|asked\\s+for|asking\\s+for|asks\\s+for|requested|requesting|requests|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:references|past\\s+clients|previous\\s+clients|reference|past\\s+client|previous\\s+client)\\b"
+    },
+    {
+      "rule_id": "V24_D08_GET_WRITTEN_CONTRACT",
+      "concept_id": "V24_D08_GET_WRITTEN_CONTRACT",
+      "action_regex": "(?i)\\b(?:get|sign|require|obtain|requires|requiring|required|gets|getting|got|gotten|signed|signing|signs|obtained|obtaining|obtains)\\b",
+      "object_regex": "(?i)\\b(?:written\\s+contract|contract|home\\s+improvement\\s+contract|written\\s+contracts|contracts|home\\s+improvement\\s+contracts)\\b"
+    },
+    {
+      "rule_id": "V24_D08_READ_CONTRACT_CAREFULLY",
+      "concept_id": "V24_D08_READ_CONTRACT_CAREFULLY",
+      "action_regex": "(?i)\\b(?:read|review|understand|reading|reads|reviewed|reviewing|reviews|understanding|understands|understood)\\b",
+      "object_regex": "(?i)\\b(?:contract|terms|contract\\s+terms|contracts|term|contract\\s+term)\\b"
+    },
+    {
+      "rule_id": "V24_D08_LIMIT_DOWN_PAYMENT",
+      "concept_id": "V24_D08_LIMIT_DOWN_PAYMENT",
+      "action_regex": "(?i)\\b(?:avoid\\s+paying|limit|do\\s+not\\s+pay|don't\\s+pay|avoided\\s+paying|avoiding\\s+paying|avoids\\s+paying|limited|limiting|limits)\\b",
+      "object_regex": "(?i)\\b(?:down\\s+payment|10\\s+percent|1\\s+000|deposit|down\\s+payments|deposits)\\b"
+    },
+    {
+      "rule_id": "V24_D08_AVOID_CASH_PAYMENT",
+      "concept_id": "V24_D08_AVOID_CASH_PAYMENT",
+      "action_regex": "(?i)\\b(?:avoid\\s+paying|don't\\s+pay|never\\s+pay|pay\\s+by|avoided\\s+paying|avoiding\\s+paying|avoids\\s+paying|paid\\s+by|paying\\s+by|pays\\s+by)\\b",
+      "object_regex": "(?i)\\b(?:cash|check|credit\\s+card|payment|checks|credit\\s+cards|payments)\\b"
+    },
+    {
+      "rule_id": "V24_D08_PAY_AS_WORK_COMPLETED",
+      "concept_id": "V24_D08_PAY_AS_WORK_COMPLETED",
+      "action_regex": "(?i)\\b(?:avoid|don't\\s+let|pay|only\\s+pay|avoided|avoiding|avoids|paid|paying|pays)\\b",
+      "object_regex": "(?i)\\b(?:payments|work|progress\\s+payments|value\\s+of\\s+work|payment|works|progress\\s+payment|value\\s+of\\s+works)\\b"
+    },
+    {
+      "rule_id": "V24_D08_FINAL_PAYMENT_WHEN_SATISFIED",
+      "concept_id": "V24_D08_FINAL_PAYMENT_WHEN_SATISFIED",
+      "action_regex": "(?i)\\b(?:avoid\\s+making|never\\s+make|withhold|avoided\\s+making|avoiding\\s+making|avoids\\s+making|withheld|withholding|withholds)\\b",
+      "object_regex": "(?i)\\b(?:final\\s+payment|job|work|final\\s+payments|jobs|works)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CONFIRM_WORKERS_COMP",
+      "concept_id": "V24_D08_CONFIRM_WORKERS_COMP",
+      "action_regex": "(?i)\\b(?:confirm|check|verify|confirmed|confirming|confirms|checked|checking|checks|verified|verifies|verifying)\\b",
+      "object_regex": "(?i)\\b(?:workers\\s+compensation|workers\\s+compensation\\s+insurance|workers\\s+compensation\\s+insurance|workers\\s+compensations|workers\\s+compensation\\s+insurances)\\b"
+    },
+    {
+      "rule_id": "V24_D08_ASK_SEE_LICENSE",
+      "concept_id": "V24_D08_ASK_SEE_LICENSE",
+      "action_regex": "(?i)\\b(?:ask\\s+to\\s+see|ask|require|requires|requiring|required|asked\\s+to\\s+see|asking\\s+to\\s+see|asks\\s+to\\s+see|asked|asking|asks)\\b",
+      "object_regex": "(?i)\\b(?:license|license\\s+number|pocket\\s+license|licenses|license\\s+numbers|pocket\\s+licenses)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REVIEW_COMPLAINT_DISCLOSURE",
+      "concept_id": "V24_D08_REVIEW_COMPLAINT_DISCLOSURE",
+      "action_regex": "(?i)\\b(?:review|check|look\\s+up|reviewed|reviewing|reviews|checked|checking|checks|looked\\s+up|looking\\s+up|looks\\s+up)\\b",
+      "object_regex": "(?i)\\b(?:complaint\\s+disclosure|complaints|legal\\s+actions|license\\s+history|complaint\\s+disclosures|complaint|legal\\s+action|license\\s+histories)\\b"
+    },
+    {
+      "rule_id": "V24_D08_KEEP_JOB_FILE",
+      "concept_id": "V24_D08_KEEP_JOB_FILE",
+      "action_regex": "(?i)\\b(?:keep|maintain|save|keeping|keeps|kept|maintained|maintaining|maintains|saved|saves|saving)\\b",
+      "object_regex": "(?i)\\b(?:job\\s+file|project\\s+papers|payments|receipts|invoices|job\\s+files|project\\s+paper|payment|receipt|invoice)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REPORT_UNLICENSED_OR_COMPLAINT",
+      "concept_id": "V24_D08_REPORT_UNLICENSED_OR_COMPLAINT",
+      "action_regex": "(?i)\\b(?:contact|report|file\\s+a\\s+complaint|call|contacted|contacting|contacts|reported|reporting|reports|filed\\s+a\\s+complaint|files\\s+a\\s+complaint|filing\\s+a\\s+complaint|called|calling|calls|applied|applies|apply|applying|submit|submits|submitted|submitting)\\b",
+      "object_regex": "(?i)\\b(?:cslb|complaint|unlicensed\\s+contractors|disaster\\s+hotline|complaints|unlicensed\\s+contractor)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REPORT_PRICE_GOUGING",
+      "concept_id": "V24_D08_REPORT_PRICE_GOUGING",
+      "action_regex": "(?i)\\b(?:report|protect\\s+yourself\\s+from|reported|reporting|reports|protected\\s+yourself\\s+from|protecting\\s+yourself\\s+from|protects\\s+yourself\\s+from)\\b",
+      "object_regex": "(?i)\\b(?:price\\s+gouging|overcharge|prices|overcharges|price)\\b"
+    },
+    {
+      "rule_id": "V24_D08_DO_NOT_SIGN_OVER_INSURANCE_CHECK",
+      "concept_id": "V24_D08_DO_NOT_SIGN_OVER_INSURANCE_CHECK",
+      "action_regex": "(?i)\\b(?:don't\\s+sign\\s+over|never\\s+sign|do\\s+not\\s+sign\\s+over)\\b",
+      "object_regex": "(?i)\\b(?:insurance\\s+check|payment\\s+checks|insurance\\s+company|insurance\\s+checks|payment\\s+check|insurance\\s+companies)\\b"
+    },
+    {
+      "rule_id": "V24_D08_RIGHT_TO_CANCEL_DISASTER",
+      "concept_id": "V24_D08_RIGHT_TO_CANCEL_DISASTER",
+      "action_regex": "(?i)\\b(?:cancel|rescind|canceled|canceling|cancels|rescinded|rescinding|rescinds)\\b",
+      "object_regex": "(?i)\\b(?:contract|right\\s+to\\s+cancel|seven\\s+business\\s+days|contracts|seven\\s+business\\s+day)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CONFIRM_LICENSE_AND_INSURANCE",
+      "concept_id": "V24_D08_CONFIRM_LICENSE_AND_INSURANCE",
+      "action_regex": "(?i)\\b(?:confirm|check|ask\\s+for|hire\\s+only|confirmed|confirming|confirms|checked|checking|checks|asked\\s+for|asking\\s+for|asks\\s+for|hired\\s+only|hires\\s+only|hiring\\s+only)\\b",
+      "object_regex": "(?i)\\b(?:license\\s+and\\s+insurance|proof\\s+of\\s+insurance|licensed\\s+and\\s+insured|license\\s+and\\s+insurances|proof\\s+of\\s+insurances|licensed\\s+and\\s+insureds)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CHANGE_ORDERS_IN_WRITING",
+      "concept_id": "V24_D08_CHANGE_ORDERS_IN_WRITING",
+      "action_regex": "(?i)\\b(?:require|get|put|requires|requiring|required|gets|getting|got|gotten|puts|putting)\\b",
+      "object_regex": "(?i)\\b(?:change\\s+order|change\\s+orders|contract\\s+changes|contract\\s+change)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CHECK_BUILDING_PERMITS",
+      "concept_id": "V24_D08_CHECK_BUILDING_PERMITS",
+      "action_regex": "(?i)\\b(?:check|get|obtain|work\\s+with|checked|checking|checks|gets|getting|got|gotten|obtained|obtaining|obtains|worked\\s+with|working\\s+with|works\\s+with)\\b",
+      "object_regex": "(?i)\\b(?:permits|building\\s+department|building\\s+permits|local\\s+building\\s+department|permit|building\\s+departments|building\\s+permit|local\\s+building\\s+departments)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REPORT_FRAUD_FTC",
+      "concept_id": "V24_D08_REPORT_FRAUD_FTC",
+      "action_regex": "(?i)\\b(?:report|tell|reported|reporting|reports|telling|tells|told)\\b",
+      "object_regex": "(?i)\\b(?:fraud|scam|ftc|reportfraud\\s+ftc\\s+gov|frauds|scams)\\b"
+    },
+    {
+      "rule_id": "V24_D08_DO_NOT_RUSH_FIRST_CONTRACTOR",
+      "concept_id": "V24_D08_DO_NOT_RUSH_FIRST_CONTRACTOR",
+      "action_regex": "(?i)\\b(?:don't\\s+rush|do\\s+not\\s+rush|take\\s+your\\s+time|taken\\s+your\\s+time|takes\\s+your\\s+time|taking\\s+your\\s+time|took\\s+your\\s+time)\\b",
+      "object_regex": "(?i)\\b(?:first\\s+contractor|decisions|repairs|cleanup|first\\s+contractors|decision|repair|cleanups)\\b"
+    },
+    {
+      "rule_id": "V24_D08_VERIFY_POCKET_LICENSE_PERSONNEL",
+      "concept_id": "V24_D08_VERIFY_POCKET_LICENSE_PERSONNEL",
+      "action_regex": "(?i)\\b(?:confirm|check|verify|confirmed|confirming|confirms|checked|checking|checks|verified|verifies|verifying)\\b",
+      "object_regex": "(?i)\\b(?:pocket\\s+license|personnel|license|pocket\\s+licenses|licenses)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REQUIRE_HOME_IMPROVEMENT_CONTRACT_DEBRIS",
+      "concept_id": "V24_D08_REQUIRE_HOME_IMPROVEMENT_CONTRACT_DEBRIS",
+      "action_regex": "(?i)\\b(?:require|provide|get|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|requires|requiring|required|provided|provides|providing|gets|getting|got|gotten|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags)\\b",
+      "object_regex": "(?i)\\b(?:home\\s+improvement\\s+contract|debris\\s+removal|contract|debris|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|home\\s+improvement\\s+contracts|debris\\s+removals|contracts|ashes)\\b"
+    },
+    {
+      "rule_id": "V24_D08_HIRE_LICENSED_GENERAL_CONTRACTOR_REBUILD",
+      "concept_id": "V24_D08_HIRE_LICENSED_GENERAL_CONTRACTOR_REBUILD",
+      "action_regex": "(?i)\\b(?:hire|work\\s+with|hired|hires|hiring|worked\\s+with|working\\s+with|works\\s+with)\\b",
+      "object_regex": "(?i)\\b(?:licensed\\s+general\\s+contractor|general\\s+contractor|general\\s+building\\s+contractor|licensed\\s+general\\s+contractors|general\\s+contractors|general\\s+building\\s+contractors)\\b"
+    },
+    {
+      "rule_id": "V24_D08_BEWARE_LOW_BID",
+      "concept_id": "V24_D08_BEWARE_LOW_BID",
+      "action_regex": "(?i)\\b(?:don't\\s+take|beware\\s+of|do\\s+not\\s+automatically\\s+choose)\\b",
+      "object_regex": "(?i)\\b(?:lowest\\s+bid|low\\s+bids|lowest\\s+bidder|lowest\\s+bids|low\\s+bid|lowest\\s+bidders)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CALL_CSLB_DISASTER_HOTLINE",
+      "concept_id": "V24_D08_CALL_CSLB_DISASTER_HOTLINE",
+      "action_regex": "(?i)\\b(?:call|contact|called|calling|calls|contacted|contacting|contacts)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+hotline|cslb\\s+disaster\\s+hotline|800\\s+962\\s+1125)\\b"
+    },
+    {
+      "rule_id": "V24_D09_VISIT_DRC",
+      "concept_id": "V24_D09_VISIT_DRC",
+      "action_regex": "(?i)\\b(?:visit|go\\s+to|visited|visiting|visits|goes\\s+to|going\\s+to|gone\\s+to|went\\s+to)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+recovery\\s+center|drc|recovery\\s+center|disaster\\s+recovery\\s+centers|recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_LOCATE_NEAREST_DRC",
+      "concept_id": "V24_D09_LOCATE_NEAREST_DRC",
+      "action_regex": "(?i)\\b(?:find|look\\s+up|locate|use|finding|finds|found|looked\\s+up|looking\\s+up|looks\\s+up|located|locates|locating|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:drc\\s+locator|disaster\\s+recovery\\s+center|center\\s+near\\s+you|drc|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_TEXT_DRC_ZIP",
+      "concept_id": "V24_D09_TEXT_DRC_ZIP",
+      "action_regex": "(?i)\\b(?:text)\\b",
+      "object_regex": "(?i)\\b(?:drc|zip\\s+code|43362|zip\\s+codes)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_FEMA_HELPLINE",
+      "concept_id": "V24_D09_CALL_FEMA_HELPLINE",
+      "action_regex": "(?i)\\b(?:call|calling|called|calls)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+helpline|helpline|1\\s+800\\s+621\\s+3362|800\\s+621\\s+3362|fema\\s+helplines|helplines)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_VIA_HELPLINE",
+      "concept_id": "V24_D09_APPLY_VIA_HELPLINE",
+      "action_regex": "(?i)\\b(?:apply|call|applies|applying|applied|called|calling|calls|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+helpline|disaster\\s+assistance|fema\\s+assistance|800\\s+621\\s+3362|fema\\s+helplines)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_AT_DRC",
+      "concept_id": "V24_D09_APPLY_AT_DRC",
+      "action_regex": "(?i)\\b(?:apply|visit|applies|applying|applied|visited|visiting|visits|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+recovery\\s+center|drc|assistance|fema\\s+assistance|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CHECK_STATUS_BY_PHONE",
+      "concept_id": "V24_D09_CHECK_STATUS_BY_PHONE",
+      "action_regex": "(?i)\\b(?:check|learn|ask|checked|checking|checks|learned|learning|learns|asked|asking|asks)\\b",
+      "object_regex": "(?i)\\b(?:status|application|fema\\s+application|case|statuses|applications|fema\\s+applications|cases|form|template|fema\\s+form|fema\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D09_UPDATE_CONTACT_FEMA",
+      "concept_id": "V24_D09_UPDATE_CONTACT_FEMA",
+      "action_regex": "(?i)\\b(?:update|let\\s+fema\\s+know|call|visit|updated|updates|updating|lets\\s+fema\\s+know|letting\\s+fema\\s+know|called|calling|calls|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:address|phone\\s+number|contact\\s+information|fema\\s+helpline|disasterassistance\\s+gov|addresses|phone\\s+numbers|contact\\s+informations|fema\\s+helplines)\\b"
+    },
+    {
+      "rule_id": "V24_D09_GIVE_RELAY_NUMBER",
+      "concept_id": "V24_D09_GIVE_RELAY_NUMBER",
+      "action_regex": "(?i)\\b(?:give|provide|gave|given|gives|giving|provided|provides|providing)\\b",
+      "object_regex": "(?i)\\b(?:relay\\s+service|video\\s+relay|vrs|captioned\\s+telephone|number|relay\\s+services|video\\s+relays|captioned\\s+telephones|numbers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_REQUEST_ASL_AT_DRC",
+      "concept_id": "V24_D09_REQUEST_ASL_AT_DRC",
+      "action_regex": "(?i)\\b(?:call|request|make\\s+your\\s+request|called|calling|calls|requested|requesting|requests|made\\s+your\\s+request|makes\\s+your\\s+request|making\\s+your\\s+request)\\b",
+      "object_regex": "(?i)\\b(?:american\\s+sign\\s+language|asl|interpreting|disaster\\s+recovery\\s+center|american\\s+sign\\s+languages|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_SCHEDULE_HOME_INSPECTION",
+      "concept_id": "V24_D09_SCHEDULE_HOME_INSPECTION",
+      "action_regex": "(?i)\\b(?:schedule|prepare\\s+for|scheduled|schedules|scheduling|prepared\\s+for|prepares\\s+for|preparing\\s+for)\\b",
+      "object_regex": "(?i)\\b(?:appointment|home\\s+inspection|inspector|visit|appointments|home\\s+inspections|inspectors|visits)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_HELPLINE_FOR_REFERRALS",
+      "concept_id": "V24_D09_CALL_HELPLINE_FOR_REFERRALS",
+      "action_regex": "(?i)\\b(?:call|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+helpline|referrals|disaster\\s+specific\\s+resources|unmet\\s+needs|fema\\s+helplines|referral|disaster\\s+specific\\s+resource|unmet\\s+need)\\b"
+    },
+    {
+      "rule_id": "V24_D09_EMAIL_ASKIA",
+      "concept_id": "V24_D09_EMAIL_ASKIA",
+      "action_regex": "(?i)\\b(?:email|emailing|emails|emailed|e\\-mail|e\\-mails|e\\-mailed|e\\-mailing)\\b",
+      "object_regex": "(?i)\\b(?:askia\\s+fema\\s+dhs\\s+gov|case|disaster\\s+assistance|cases)\\b"
+    },
+    {
+      "rule_id": "V24_D09_USE_DISASTERASSISTANCE_GOV",
+      "concept_id": "V24_D09_USE_DISASTERASSISTANCE_GOV",
+      "action_regex": "(?i)\\b(?:go\\s+to|apply|update|track|visit|applies|applying|applied|goes\\s+to|going\\s+to|gone\\s+to|went\\s+to|updated|updates|updating|tracked|tracking|tracks|visited|visiting|visits|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:disasterassistance\\s+gov|application|assistance|status|applications|statuses|form|template)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_INTERNET_HELP_DESK",
+      "concept_id": "V24_D09_CALL_INTERNET_HELP_DESK",
+      "action_regex": "(?i)\\b(?:call|contact|called|calling|calls|contacted|contacting|contacts)\\b",
+      "object_regex": "(?i)\\b(?:internet\\s+help\\s+desk|technical\\s+problems|1\\s+800\\s+745\\s+0243|internet\\s+help\\s+desks|technical\\s+problem)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_211",
+      "concept_id": "V24_D09_CALL_211",
+      "action_regex": "(?i)\\b(?:call|dial|called|calling|calls|dialed|dialing|dialled|dials)\\b",
+      "object_regex": "(?i)\\b(?:211|2\\s+1\\s+1|live\\s+operator|referrals|live\\s+operators|referral)\\b"
+    },
+    {
+      "rule_id": "V24_D09_SEARCH_211_RESOURCES",
+      "concept_id": "V24_D09_SEARCH_211_RESOURCES",
+      "action_regex": "(?i)\\b(?:search|visit|searched|searches|searching|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:211|website|resources|211la\\s+org|resource)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_211_DISASTER_RECOVERY",
+      "concept_id": "V24_D09_CALL_211_DISASTER_RECOVERY",
+      "action_regex": "(?i)\\b(?:call|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:211|disaster\\s+recovery|local\\s+specialist|disaster\\s+recoveries|local\\s+specialists)\\b"
+    },
+    {
+      "rule_id": "V24_D09_OBTAIN_211_REFERRALS",
+      "concept_id": "V24_D09_OBTAIN_211_REFERRALS",
+      "action_regex": "(?i)\\b(?:dial|obtain|access|connect|dialed|dialing|dialled|dials|obtained|obtaining|obtains|accessed|accesses|accessing|connected|connecting|connects)\\b",
+      "object_regex": "(?i)\\b(?:2\\s+1\\s+1|referrals|community\\s+services|disaster\\s+recovery|referral|community\\s+service|disaster\\s+recoveries)\\b"
+    },
+    {
+      "rule_id": "V24_D09_VISIT_LA_COUNTY_DRC",
+      "concept_id": "V24_D09_VISIT_LA_COUNTY_DRC",
+      "action_regex": "(?i)\\b(?:visit|speak\\s+with|visited|visiting|visits|speaking\\s+with|speaks\\s+with|spoke\\s+with|spoken\\s+with)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+recovery\\s+center|representatives|federal\\s+assistance|resources|disaster\\s+recovery\\s+centers|representative|resource)\\b"
+    },
+    {
+      "rule_id": "V24_D09_GET_FEMA_UPDATES_AT_DRC",
+      "concept_id": "V24_D09_GET_FEMA_UPDATES_AT_DRC",
+      "action_regex": "(?i)\\b(?:get|receive|learn|gets|getting|got|gotten|received|receives|receiving|learned|learning|learns)\\b",
+      "object_regex": "(?i)\\b(?:updates|fema\\s+application|appeals\\s+process|disaster\\s+recovery\\s+center|update|fema\\s+applications|appeals\\s+processes|disaster\\s+recovery\\s+centers|fema\\s+form|fema\\s+template)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_ONLINE_OR_HELPLINE_WITHOUT_DRC",
+      "concept_id": "V24_D09_APPLY_ONLINE_OR_HELPLINE_WITHOUT_DRC",
+      "action_regex": "(?i)\\b(?:apply|calling|applies|applying|applied|call|called|calls|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:disasterassistance\\s+gov|1\\s+800\\s+621\\s+3362|fema\\s+assistance|center|centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_REQUEST_RENTAL_ASSISTANCE_VIA_DRC_OR_HELPLINE",
+      "concept_id": "V24_D09_REQUEST_RENTAL_ASSISTANCE_VIA_DRC_OR_HELPLINE",
+      "action_regex": "(?i)\\b(?:request|visiting|calling|requested|requesting|requests|visit|visited|visits|call|called|calls)\\b",
+      "object_regex": "(?i)\\b(?:rental\\s+assistance|disaster\\s+recovery|drc\\s+locator|fema\\s+helpline|disaster\\s+recoveries|fema\\s+helplines)\\b"
+    },
+    {
+      "rule_id": "V24_D09_VISIT_RECOVERY_LACOUNTY",
+      "concept_id": "V24_D09_VISIT_RECOVERY_LACOUNTY",
+      "action_regex": "(?i)\\b(?:visit|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:recovery\\s+lacounty\\s+gov|recovery\\s+programs|disaster\\s+recovery\\s+centers|fema\\s+assistance|recovery\\s+program|disaster\\s+recovery\\s+center)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_211_LA_HOUSING",
+      "concept_id": "V24_D09_APPLY_211_LA_HOUSING",
+      "action_regex": "(?i)\\b(?:apply|dial|applies|applying|applied|dialed|dialing|dialled|dials|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:211\\s+la|housing\\s+assistance|2\\s+1\\s+1|hotel\\s+vouchers|hotel\\s+voucher)\\b"
+    },
+    {
+      "rule_id": "V24_D09_SUBMIT_DOCUMENTS_AT_DRC",
+      "concept_id": "V24_D09_SUBMIT_DOCUMENTS_AT_DRC",
+      "action_regex": "(?i)\\b(?:submit|scan|copy|submits|submitting|submitted|scanned|scanning|scans|copied|copies|copying|applied|applies|apply|applying|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:documents|case\\s+files|disaster\\s+recovery\\s+center|fema|document|case\\s+file|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_GET_REFERRALS_AT_DRC",
+      "concept_id": "V24_D09_GET_REFERRALS_AT_DRC",
+      "action_regex": "(?i)\\b(?:get|find|visit|gets|getting|got|gotten|finding|finds|found|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:referrals|agencies|other\\s+assistance|disaster\\s+recovery\\s+center|referral|agency|disaster\\s+recovery\\s+centers)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CALL_211_OR_VISIT_PORTAL",
+      "concept_id": "V24_D09_CALL_211_OR_VISIT_PORTAL",
+      "action_regex": "(?i)\\b(?:call|visit|called|calling|calls|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:211|recovery\\s+lacounty\\s+gov|assistance)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_CASH_TRUSTED_ORG",
+      "concept_id": "V24_D10_DONATE_CASH_TRUSTED_ORG",
+      "action_regex": "(?i)\\b(?:donate|give|making\\s+a\\s+financial\\s+donation|make\\s+a\\s+financial\\s+donation|donated|donates|donating|gave|given|gives|giving|made\\s+a\\s+financial\\s+donation|makes\\s+a\\s+financial\\s+donation)\\b",
+      "object_regex": "(?i)\\b(?:cash|money|financial\\s+donation|financial\\s+contributions|disaster\\s+relief\\s+organization|moneys|financial\\s+donations|financial\\s+contribution|disaster\\s+relief\\s+organizations)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_TO_RECOGNIZED_RELIEF_ORG",
+      "concept_id": "V24_D10_DONATE_TO_RECOGNIZED_RELIEF_ORG",
+      "action_regex": "(?i)\\b(?:donate|donating|donated|donates)\\b",
+      "object_regex": "(?i)\\b(?:recognized\\s+disaster\\s+relief\\s+organization|reputable\\s+organization|disaster\\s+relief\\s+organization|recognized\\s+disaster\\s+relief\\s+organizations|reputable\\s+organizations|disaster\\s+relief\\s+organizations)\\b"
+    },
+    {
+      "rule_id": "V24_D10_CONFIRM_NEED_BEFORE_INKIND",
+      "concept_id": "V24_D10_CONFIRM_NEED_BEFORE_INKIND",
+      "action_regex": "(?i)\\b(?:confirm|check|verify|plan|confirmed|confirming|confirms|checked|checking|checks|verified|verifies|verifying|planned|planning|plans)\\b",
+      "object_regex": "(?i)\\b(?:need|in\\s+kind\\s+donations|donated\\s+items|local\\s+sources|needs|in\\s+kind\\s+donation|donated\\s+item|local\\s+source)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_ONLY_REQUESTED_ITEMS",
+      "concept_id": "V24_D10_DONATE_ONLY_REQUESTED_ITEMS",
+      "action_regex": "(?i)\\b(?:donate|send|donated|donates|donating|sending|sends|sent)\\b",
+      "object_regex": "(?i)\\b(?:items\\s+requested|requested\\s+items|donated\\s+items|relief\\s+organizations|requested\\s+item|donated\\s+item|relief\\s+organization)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DO_NOT_SEND_UNSOLICITED_DONATIONS",
+      "concept_id": "V24_D10_DO_NOT_SEND_UNSOLICITED_DONATIONS",
+      "action_regex": "(?i)\\b(?:send|bring|do\\s+not\\s+send|do\\s+not\\s+bring|sending|sends|sent|bringing|brings|brought)\\b",
+      "object_regex": "(?i)\\b(?:unsolicited\\s+donations|material\\s+supplies|used\\s+clothing|unsolicited\\s+donation|material\\s+supply)\\b"
+    },
+    {
+      "rule_id": "V24_D10_SORT_AND_LABEL_DONATIONS",
+      "concept_id": "V24_D10_SORT_AND_LABEL_DONATIONS",
+      "action_regex": "(?i)\\b(?:sort|label|sorted|sorting|sorts|labeled|labeling|labels)\\b",
+      "object_regex": "(?i)\\b(?:donations|donated\\s+items|donation|donated\\s+item)\\b"
+    },
+    {
+      "rule_id": "V24_D10_COORDINATE_DONATION_DELIVERY",
+      "concept_id": "V24_D10_COORDINATE_DONATION_DELIVERY",
+      "action_regex": "(?i)\\b(?:coordinate|contact|verify|coordinated|coordinates|coordinating|contacted|contacting|contacts|verified|verifies|verifying)\\b",
+      "object_regex": "(?i)\\b(?:delivery|recipient|donation|organization|handoff|deliveries|recipients|donations|organizations)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_NEW_CLEAN_ITEMS",
+      "concept_id": "V24_D10_DONATE_NEW_CLEAN_ITEMS",
+      "action_regex": "(?i)\\b(?:donate|give|donated|donates|donating|gave|given|gives|giving)\\b",
+      "object_regex": "(?i)\\b(?:new\\s+and\\s+clean\\s+items|donated\\s+items|good\\s+condition|new\\s+and\\s+clean\\s+item|donated\\s+item|good\\s+conditions)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DO_NOT_SELF_DEPLOY",
+      "concept_id": "V24_D10_DO_NOT_SELF_DEPLOY",
+      "action_regex": "(?i)\\b(?:self\\s+deploy|do\\s+not\\s+self\\s+deploy|don\\s+t\\s+go|should\\s+not\\s+enter|donned\\s+t\\s+go|donning\\s+t\\s+go|dons\\s+t\\s+go)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+areas|disaster\\s+area|impacted\\s+area|volunteer\\s+sites|impacted\\s+areas|volunteer\\s+site)\\b"
+    },
+    {
+      "rule_id": "V24_D10_VOLUNTEER_WITH_TRUSTED_ORG",
+      "concept_id": "V24_D10_VOLUNTEER_WITH_TRUSTED_ORG",
+      "action_regex": "(?i)\\b(?:volunteer|affiliate|work\\s+with|connect|volunteered|volunteering|volunteers|affiliated|affiliates|affiliating|worked\\s+with|working\\s+with|works\\s+with|connected|connecting|connects)\\b",
+      "object_regex": "(?i)\\b(?:trusted\\s+organization|established\\s+organization|voluntary\\s+organization|reputable\\s+organization|trusted\\s+organizations|established\\s+organizations|voluntary\\s+organizations|reputable\\s+organizations)\\b"
+    },
+    {
+      "rule_id": "V24_D10_REGISTER_WITH_VOAD_MEMBER",
+      "concept_id": "V24_D10_REGISTER_WITH_VOAD_MEMBER",
+      "action_regex": "(?i)\\b(?:register|volunteer|find|registered|registering|registers|volunteered|volunteering|volunteers|finding|finds|found)\\b",
+      "object_regex": "(?i)\\b(?:national\\s+voad\\s+member|voad|trusted\\s+organizations|volunteer|national\\s+voad\\s+members|trusted\\s+organization|volunteers)\\b"
+    },
+    {
+      "rule_id": "V24_D10_WAIT_FOR_IDENTIFIED_VOLUNTEER_NEED",
+      "concept_id": "V24_D10_WAIT_FOR_IDENTIFIED_VOLUNTEER_NEED",
+      "action_regex": "(?i)\\b(?:wait|be\\s+patient|waited|waiting|waits)\\b",
+      "object_regex": "(?i)\\b(?:volunteer\\s+needs|opportunities|unmet\\s+needs|assignment|volunteer\\s+need|opportunity|unmet\\s+need|assignments)\\b"
+    },
+    {
+      "rule_id": "V24_D10_JOIN_CERT_PROGRAM",
+      "concept_id": "V24_D10_JOIN_CERT_PROGRAM",
+      "action_regex": "(?i)\\b(?:join|get\\s+trained|train|joined|joining|joins|gets\\s+trained|getting\\s+trained|got\\s+trained|gotten\\s+trained|trained|training|trains)\\b",
+      "object_regex": "(?i)\\b(?:cert|community\\s+emergency\\s+response\\s+team|disaster\\s+response\\s+skills|cert\\s+program|community\\s+emergency\\s+response\\s+teams|disaster\\s+response\\s+skill|cert\\s+programs)\\b"
+    },
+    {
+      "rule_id": "V24_D10_CONTACT_FEMA_VAL_FOR_DONATIONS_HELP",
+      "concept_id": "V24_D10_CONTACT_FEMA_VAL_FOR_DONATIONS_HELP",
+      "action_regex": "(?i)\\b(?:email|contact|donate|volunteer|emails|emailed|emailing|contacted|contacting|contacts|donated|donates|donating|volunteered|volunteering|volunteers|e\\-mail|e\\-mails|e\\-mailed|e\\-mailing)\\b",
+      "object_regex": "(?i)\\b(?:fema\\s+voluntary\\s+agency\\s+liaisons|donations\\s+fema\\s+dhs\\s+gov|volunteers\\s+or\\s+donations|fema\\s+voluntary\\s+agency\\s+liaison|volunteers\\s+or\\s+donation)\\b"
+    },
+    {
+      "rule_id": "V24_D10_USE_STATE_EMA_OR_VOAD_LIST",
+      "concept_id": "V24_D10_USE_STATE_EMA_OR_VOAD_LIST",
+      "action_regex": "(?i)\\b(?:visit|find|use|visited|visiting|visits|finding|finds|found|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:emergency\\s+management\\s+agency|voad\\s+website|trusted\\s+organizations|list\\s+of\\s+trusted\\s+organizations|emergency\\s+management\\s+agencies|trusted\\s+organization|list\\s+of\\s+trusted\\s+organization)\\b"
+    },
+    {
+      "rule_id": "V24_D10_CASH_DONATION_HELPS_SURVIVORS_RECOVER",
+      "concept_id": "V24_D10_CASH_DONATION_HELPS_SURVIVORS_RECOVER",
+      "action_regex": "(?i)\\b(?:donate|purchase|buy|donated|donates|donating|purchased|purchases|purchasing|bought|buying|buys)\\b",
+      "object_regex": "(?i)\\b(?:cash|donation|food\\s+water\\s+medicine|local\\s+economy|resources|donations|food\\s+water\\s+medicines|local\\s+economies|resource)\\b"
+    },
+    {
+      "rule_id": "V24_D10_WEAR_PROPER_SAFETY_GEAR_WHEN_ASSIGNED",
+      "concept_id": "V24_D10_WEAR_PROPER_SAFETY_GEAR_WHEN_ASSIGNED",
+      "action_regex": "(?i)\\b(?:wear|make\\s+sure|assigned|wears|wearing|wore|worn|made\\s+sure|makes\\s+sure|making\\s+sure|assign|assigning|assigns)\\b",
+      "object_regex": "(?i)\\b(?:safety\\s+gear|assignment|position|task|safety\\s+gears|assignments|positions|tasks)\\b"
+    },
+    {
+      "rule_id": "V24_D10_MONEY_BEST_HELP_DISASTER_SURVIVORS",
+      "concept_id": "V24_D10_MONEY_BEST_HELP_DISASTER_SURVIVORS",
+      "action_regex": "(?i)\\b(?:help|give|donate|helped|helping|helps|gave|given|gives|giving|donated|donates|donating)\\b",
+      "object_regex": "(?i)\\b(?:money|cash\\s+donations|disaster\\s+survivors|urgent\\s+needs|moneys|cash\\s+donation|urgent\\s+need)\\b"
+    },
+    {
+      "rule_id": "V24_D11_WAIT_UNTIL_AUTHORITIES_SAY_SAFE",
+      "concept_id": "V24_D11_WAIT_UNTIL_AUTHORITIES_SAY_SAFE",
+      "action_regex": "(?i)\\b(?:return|do\\s+not\\s+return|wait|returned|returning|returns|waited|waiting|waits)\\b",
+      "object_regex": "(?i)\\b(?:home|authorities|safe|property|homes|authority|safes|properties)\\b"
+    },
+    {
+      "rule_id": "V24_D11_CONFIRM_PROPERTY_SAFE_TO_ENTER",
+      "concept_id": "V24_D11_CONFIRM_PROPERTY_SAFE_TO_ENTER",
+      "action_regex": "(?i)\\b(?:confirm|declare|enter|confirmed|confirming|confirms|declared|declares|declaring|entered|entering|enters)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+officials|property|safe\\s+to\\s+enter|fire\\s+official|properties)\\b"
+    },
+    {
+      "rule_id": "V24_D11_CHECK_IN_FOR_ACCESS_PASS",
+      "concept_id": "V24_D11_CHECK_IN_FOR_ACCESS_PASS",
+      "action_regex": "(?i)\\b(?:check\\s+in|obtain|get|show|bring|present|required|checked\\s+in|checking\\s+in|checks\\s+in|obtained|obtaining|obtains|gets|getting|got|gotten|showed|showing|shown|shows|bringing|brings|brought|presented|presenting|presents|require|requires|requiring)\\b",
+      "object_regex": "(?i)\\b(?:access\\s+pass|access\\s+passes|law\\s+enforcement|check\\s+in|resident\\s+only\\s+zones|entry\\s+pass|entry\\s+passes|proof\\s+of\\s+residence|proof\\s+of\\s+residency|photo\\s+id|id|resident\\s+only\\s+zone|proof\\s+of\\s+residences|proof\\s+of\\s+residencies|photo\\s+ids|ids)\\b"
+    },
+    {
+      "rule_id": "V24_D11_PROVIDE_PROOF_OF_RESIDENCY",
+      "concept_id": "V24_D11_PROVIDE_PROOF_OF_RESIDENCY",
+      "action_regex": "(?i)\\b(?:provide|verify|have\\s+ready|provided|provides|providing|verified|verifies|verifying|had\\s+ready|has\\s+ready|having\\s+ready)\\b",
+      "object_regex": "(?i)\\b(?:proof\\s+of\\s+residency|roadblock|address\\s+verification|residency|proof[\\s\\-]+of[\\s\\-]+residence|proof\\s+of\\s+residencies|roadblocks|address\\s+verifications|residencies|proof[\\s\\-]+of[\\s\\-]+residences)\\b"
+    },
+    {
+      "rule_id": "V24_D11_PRESENT_PHOTO_ID_WITH_ADDRESS",
+      "concept_id": "V24_D11_PRESENT_PHOTO_ID_WITH_ADDRESS",
+      "action_regex": "(?i)\\b(?:provide|present|display|have\\s+ready|provided|provides|providing|presented|presenting|presents|displayed|displaying|displays|had\\s+ready|has\\s+ready|having\\s+ready)\\b",
+      "object_regex": "(?i)\\b(?:photo\\s+id|physical\\s+address|identification|name\\s+photo\\s+and\\s+physical\\s+address|photo\\s+ids|physical\\s+addresses|identifications|name\\s+photo\\s+and\\s+physical\\s+addresses)\\b"
+    },
+    {
+      "rule_id": "V24_D11_RESIDENT_ONLY_ACCESS",
+      "concept_id": "V24_D11_RESIDENT_ONLY_ACCESS",
+      "action_regex": "(?i)\\b(?:access|enter|repopulate|accessed|accesses|accessing|entered|entering|enters)\\b",
+      "object_regex": "(?i)\\b(?:resident\\s+only\\s+access|resident\\s+only\\s+zones|residents\\s+only|evacuation\\s+orders|resident\\s+only\\s+accesses|resident\\s+only\\s+zone|evacuation\\s+order)\\b"
+    },
+    {
+      "rule_id": "V24_D11_ESSENTIAL_TRAFFIC_ONLY",
+      "concept_id": "V24_D11_ESSENTIAL_TRAFFIC_ONLY",
+      "action_regex": "(?i)\\b(?:expect|follow|limit|travel|encouraged|expected|expecting|expects|followed|following|follows|limited|limiting|limits|traveled|traveling|travels|encourage|encourages|encouraging)\\b",
+      "object_regex": "(?i)\\b(?:essential\\s+traffic|traffic\\s+control\\s+point|delays|residents|traffic\\s+control\\s+points|delay|resident)\\b"
+    },
+    {
+      "rule_id": "V24_D11_ADHERE_TO_ROAD_CLOSURES",
+      "concept_id": "V24_D11_ADHERE_TO_ROAD_CLOSURES",
+      "action_regex": "(?i)\\b(?:adhere|check|obey|continue|adhered|adheres|adhering|checked|checking|checks|obeyed|obeying|obeys|continued|continues|continuing)\\b",
+      "object_regex": "(?i)\\b(?:road\\s+closures|evacuation\\s+orders|evacuation\\s+warnings|traffic\\s+control\\s+signs|road\\s+closure|evacuation\\s+order|evacuation\\s+warning|traffic\\s+control\\s+sign)\\b"
+    },
+    {
+      "rule_id": "V24_D11_CHECK_UPDATED_ROAD_CLOSURES",
+      "concept_id": "V24_D11_CHECK_UPDATED_ROAD_CLOSURES",
+      "action_regex": "(?i)\\b(?:check|visit|checked|checking|checks|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:road\\s+closures|updated\\s+road\\s+closures|fire\\s+perimeter|road\\s+closure|updated\\s+road\\s+closure|fire\\s+perimeters)\\b"
+    },
+    {
+      "rule_id": "V24_D11_KNOW_YOUR_ZONE",
+      "concept_id": "V24_D11_KNOW_YOUR_ZONE",
+      "action_regex": "(?i)\\b(?:know|visit|type|search|knew|knowing|known|knows|visited|visiting|visits|typed|types|typing|searched|searches|searching)\\b",
+      "object_regex": "(?i)\\b(?:zone|evacuation\\s+zone|address|protect\\s+genasys\\s+com|zones|evacuation\\s+zones|addresses)\\b"
+    },
+    {
+      "rule_id": "V24_D11_CONTRACTOR_CHECK_IN_WITH_PROOF",
+      "concept_id": "V24_D11_CONTRACTOR_CHECK_IN_WITH_PROOF",
+      "action_regex": "(?i)\\b(?:report|provide|check\\s+in|be\\s+granted\\s+access|obtain|get|show|bring|present|reported|reporting|reports|provided|provides|providing|checked\\s+in|checking\\s+in|checks\\s+in|obtained|obtaining|obtains|gets|getting|got|gotten|showed|showing|shown|shows|bringing|brings|brought|presented|presenting|presents)\\b",
+      "object_regex": "(?i)\\b(?:contractors|identification|proof|check\\s+in\\s+area|pass|hired\\s+by\\s+specific\\s+residents|access\\s+pass|entry\\s+pass|entry\\s+passes|proof\\s+of\\s+residence|proof\\s+of\\s+residency|photo\\s+id|id|contractor|identifications|proofs|check\\s+in\\s+areas|passes|hired\\s+by\\s+specific\\s+resident|access\\s+passes|proof\\s+of\\s+residences|proof\\s+of\\s+residencies|photo\\s+ids|ids)\\b"
+    },
+    {
+      "rule_id": "V24_D11_VISIT_LOCAL_ASSISTANCE_CENTER",
+      "concept_id": "V24_D11_VISIT_LOCAL_ASSISTANCE_CENTER",
+      "action_regex": "(?i)\\b(?:visit|open|go|access|visited|visiting|visits|opened|opening|opens|goes|going|gone|went|accessed|accesses|accessing)\\b",
+      "object_regex": "(?i)\\b(?:local\\s+assistance\\s+centers|disaster\\s+recovery\\s+centers|in\\s+person\\s+help|impacted\\s+residents|local\\s+assistance\\s+center|disaster\\s+recovery\\s+center|in\\s+person\\s+helps|impacted\\s+resident)\\b"
+    },
+    {
+      "rule_id": "V24_D11_DRIVE_CAUTIOUSLY_ON_RETURN",
+      "concept_id": "V24_D11_DRIVE_CAUTIOUSLY_ON_RETURN",
+      "action_regex": "(?i)\\b(?:drive|look\\s+for|watch\\s+out|be\\s+alert|avoid|stay\\s+away\\s+from|do\\s+not\\s+sift|do\\s+not\\s+touch|wet|bag|sign\\s+up|register|enroll|subscribe|driven|drives|driving|drove|looked\\s+for|looking\\s+for|looks\\s+for|watched\\s+out|watches\\s+out|watching\\s+out|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|wets|wetted|wetting|bagged|bagging|bags|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:debris|fallen\\s+trees|blocked\\s+roads|trash|broken\\s+traffic\\s+lights|fire\\s+debris|toxic\\s+debris|ash|hazardous\\s+debris|emergency\\s+alerts|alerts|notifyla|warning\\s+alerts|community\\s+alerts|fallen\\s+tree|blocked\\s+road|broken\\s+traffic\\s+light|ashes|emergency\\s+alert|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D11_RETURN_DURING_DAYLIGHT",
+      "concept_id": "V24_D11_RETURN_DURING_DAYLIGHT",
+      "action_regex": "(?i)\\b(?:wait|return|waited|waiting|waits|returned|returning|returns)\\b",
+      "object_regex": "(?i)\\b(?:daylight\\s+hours|buildings|hazards|electricity|daylight\\s+hour|building|hazard)\\b"
+    },
+    {
+      "rule_id": "V24_D11_AVOID_REENTERing_UNTIL_CLEANED",
+      "concept_id": "V24_D11_AVOID_REENTERing_UNTIL_CLEANED",
+      "action_regex": "(?i)\\b(?:avoid\\s+reentering|reoccupy|return|wear|use|wears|wearing|wore|worn|avoided\\s+reentering|avoiding\\s+reentering|avoids\\s+reentering|reoccupied|reoccupies|reoccupying|returned|returning|returns|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:home|cleaned|children|elderly|respiratory\\s+conditions|mask|masks|n95|face\\s+covering|homes|child|elderlies|respiratory\\s+condition|face\\s+coverings)\\b"
+    },
+    {
+      "rule_id": "V24_D11_STAY_CLEAR_DOWNED_WIRES",
+      "concept_id": "V24_D11_STAY_CLEAR_DOWNED_WIRES",
+      "action_regex": "(?i)\\b(?:stay\\s+clear|call|avoid|report|stayed\\s+clear|staying\\s+clear|stays\\s+clear|called|calling|calls|avoided|avoiding|avoids|reported|reporting|reports)\\b",
+      "object_regex": "(?i)\\b(?:electrical\\s+wires|downed\\s+power\\s+lines|9\\s+1\\s+1|utility\\s+hazards|electrical\\s+wire|downed\\s+power\\s+line|utility\\s+hazard)\\b"
+    },
+    {
+      "rule_id": "V24_D11_FOLLOW_RETURNING_HOME_CHECKLIST",
+      "concept_id": "V24_D11_FOLLOW_RETURNING_HOME_CHECKLIST",
+      "action_regex": "(?i)\\b(?:follow|navigate|use|followed|following|follows|navigated|navigates|navigating|used|uses|using)\\b",
+      "object_regex": "(?i)\\b(?:returning\\s+home\\s+checklist|aftermath|hazards|post\\s+wildfire|returning\\s+home\\s+checklists|hazard|post\\s+wildfires)\\b"
+    },
+    {
+      "rule_id": "V24_D11_INSPECT_BEFORE_ENTERING_BUILDING",
+      "concept_id": "V24_D11_INSPECT_BEFORE_ENTERING_BUILDING",
+      "action_regex": "(?i)\\b(?:inspect|check|ensure|enter|inspected|inspecting|inspects|checked|checking|checks|ensured|ensures|ensuring|entered|entering|enters)\\b",
+      "object_regex": "(?i)\\b(?:exterior|structure|entry\\s+path|gas|power\\s+lines|building|exteriors|structures|entry\\s+paths|gases|power\\s+line|buildings)\\b"
+    },
+    {
+      "rule_id": "V24_D11_DOCUMENT_DAMAGE_ON_RETURN",
+      "concept_id": "V24_D11_DOCUMENT_DAMAGE_ON_RETURN",
+      "action_regex": "(?i)\\b(?:document|photograph|take\\s+photos|documented|documenting|documents|photographed|photographing|photographs|taken\\s+photos|takes\\s+photos|taking\\s+photos|took\\s+photos)\\b",
+      "object_regex": "(?i)\\b(?:damage|photos|insurance|damages|photo|insurances)\\b"
+    },
+    {
+      "rule_id": "V24_D11_PREPARE_TO_LEAVE_AGAIN",
+      "concept_id": "V24_D11_PREPARE_TO_LEAVE_AGAIN",
+      "action_regex": "(?i)\\b(?:review|be\\s+prepared|leave|sign\\s+up|register|enroll|subscribe|reviewed|reviewing|reviews|leaves|leaving|left|signed\\s+up|signing\\s+up|signs\\s+up|registered|registering|registers|enrolled|enrolling|enrolls|subscribed|subscribes|subscribing)\\b",
+      "object_regex": "(?i)\\b(?:evacuation\\s+plan|emergency\\s+alert|weather\\s+and\\s+evacuation\\s+updates|emergency\\s+alerts|alerts|notifyla|warning\\s+alerts|community\\s+alerts|evacuation\\s+plans|weather\\s+and\\s+evacuation\\s+update|alert|warning\\s+alert|community\\s+alert)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_TEXT_DISASTER_DISTRESS_HELPLINE",
+      "concept_id": "V24_D12_CALL_TEXT_DISASTER_DISTRESS_HELPLINE",
+      "action_regex": "(?i)\\b(?:call|text|contact|called|calling|calls|contacted|contacting|contacts)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+distress\\s+helpline|1\\s+800\\s+985\\s+5990|800\\s+985\\s+5990|crisis\\s+support|disaster\\s+distress\\s+helplines|crisis\\s+supports)\\b"
+    },
+    {
+      "rule_id": "V24_D12_GET_DISASTER_CRISIS_COUNSELING",
+      "concept_id": "V24_D12_GET_DISASTER_CRISIS_COUNSELING",
+      "action_regex": "(?i)\\b(?:get|receive|access|connect|gets|getting|got|gotten|received|receives|receiving|accessed|accesses|accessing|connected|connecting|connects)\\b",
+      "object_regex": "(?i)\\b(?:crisis\\s+counseling|emotional\\s+distress|trained\\s+counselors|counseling\\s+services|trained\\s+counselor|counseling\\s+service)\\b"
+    },
+    {
+      "rule_id": "V24_D12_SEEK_HELP_FOR_DISASTER_DISTRESS",
+      "concept_id": "V24_D12_SEEK_HELP_FOR_DISASTER_DISTRESS",
+      "action_regex": "(?i)\\b(?:ask\\s+for\\s+help|reach\\s+out|get\\s+help|do\\s+not\\s+hesitate|asked\\s+for\\s+help|asking\\s+for\\s+help|asks\\s+for\\s+help|reached\\s+out|reaches\\s+out|reaching\\s+out|gets\\s+help|getting\\s+help|got\\s+help|gotten\\s+help)\\b",
+      "object_regex": "(?i)\\b(?:mental\\s+health\\s+distress|help|wildfires|emotional\\s+distress|helps|wildfire)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_LACDMH_HELP_LINE",
+      "concept_id": "V24_D12_CALL_LACDMH_HELP_LINE",
+      "action_regex": "(?i)\\b(?:call|contact|dial|called|calling|calls|contacted|contacting|contacts|dialed|dialing|dialled|dials)\\b",
+      "object_regex": "(?i)\\b(?:help\\s+line|800\\s+854\\s+7771|800\\s+854\\s+7771|mental\\s+health\\s+support|referrals|help\\s+lines|mental\\s+health\\s+supports|referral)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_TEXT_CHAT_988",
+      "concept_id": "V24_D12_CALL_TEXT_CHAT_988",
+      "action_regex": "(?i)\\b(?:call|text|chat|called|calling|calls|chats|chatted|chatting)\\b",
+      "object_regex": "(?i)\\b(?:988|988\\s+suicide\\s+crisis\\s+lifeline|988\\s+lifeline|988\\s+suicide\\s+crisis\\s+lifelines|988\\s+lifelines)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_CALHOPE_WARMLINE",
+      "concept_id": "V24_D12_CALL_CALHOPE_WARMLINE",
+      "action_regex": "(?i)\\b(?:call|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:calhope\\s+warmline|833\\s+317\\s+4673|calhope)\\b"
+    },
+    {
+      "rule_id": "V24_D12_TEXT_CRISIS_TEXT_LINE",
+      "concept_id": "V24_D12_TEXT_CRISIS_TEXT_LINE",
+      "action_regex": "(?i)\\b(?:text)\\b",
+      "object_regex": "(?i)\\b(?:crisis\\s+text\\s+line|741741|la\\s+to\\s+741741|crisis\\s+text\\s+lines)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_LACDMH_FIRE_SUPPORT_LINE",
+      "concept_id": "V24_D12_CALL_LACDMH_FIRE_SUPPORT_LINE",
+      "action_regex": "(?i)\\b(?:call|reach|called|calling|calls|reached|reaches|reaching)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+support\\s+line|833\\s+659\\s+0600|833\\s+659\\s+0600|fire\\s+support\\s+lines)\\b"
+    },
+    {
+      "rule_id": "V24_D12_ACCESS_CRISIS_COUNSELING_AT_NO_COST",
+      "concept_id": "V24_D12_ACCESS_CRISIS_COUNSELING_AT_NO_COST",
+      "action_regex": "(?i)\\b(?:access|receive|visit|get|accessed|accesses|accessing|received|receives|receiving|visited|visiting|visits|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:crisis\\s+counseling|mental\\s+health\\s+support|no\\s+cost|free\\s+and\\s+confidential|mental\\s+health\\s+supports|no\\s+costs)\\b"
+    },
+    {
+      "rule_id": "V24_D12_COPE_WITH_STRESS_AFTER_DISASTER",
+      "concept_id": "V24_D12_COPE_WITH_STRESS_AFTER_DISASTER",
+      "action_regex": "(?i)\\b(?:cope|manage|process|take\\s+care|coped|copes|coping|managed|manages|managing|processed|processes|processing|taken\\s+care|takes\\s+care|taking\\s+care|took\\s+care)\\b",
+      "object_regex": "(?i)\\b(?:stress|emotions|trauma|emotional\\s+well\\s+being|emotional\\s+health|stresses|emotion|traumas|emotional\\s+well\\s+beings)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CONTACT_SAMHSA_DDH_AFTER_WILDFIRE",
+      "concept_id": "V24_D12_CONTACT_SAMHSA_DDH_AFTER_WILDFIRE",
+      "action_regex": "(?i)\\b(?:contact|call|text|contacted|contacting|contacts|called|calling|calls)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+distress\\s+helpline|samhsa|1\\s+800\\s+985\\s+5990|emotional\\s+well\\s+being|disaster\\s+distress\\s+helplines|emotional\\s+well\\s+beings)\\b"
+    },
+    {
+      "rule_id": "V24_D12_ACCESS_COUNSELING_CRISIS_INTERVENTION",
+      "concept_id": "V24_D12_ACCESS_COUNSELING_CRISIS_INTERVENTION",
+      "action_regex": "(?i)\\b(?:access|receive|get|accessed|accesses|accessing|received|receives|receiving|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:counseling\\s+services|crisis\\s+intervention|emotional\\s+support|spiritual\\s+care|mental\\s+health\\s+emotional\\s+support|counseling\\s+service|crisis\\s+interventions|emotional\\s+supports|spiritual\\s+cares|mental\\s+health\\s+emotional\\s+supports)\\b"
+    },
+    {
+      "rule_id": "V24_D12_GET_REFERRALS_FOR_MH_COUNSELING",
+      "concept_id": "V24_D12_GET_REFERRALS_FOR_MH_COUNSELING",
+      "action_regex": "(?i)\\b(?:get|call|obtain|gets|getting|got|gotten|called|calling|calls|obtained|obtaining|obtains)\\b",
+      "object_regex": "(?i)\\b(?:referrals|mental\\s+health\\s+counseling|grieving|coping|crisis\\s+intervention|triage|referral|copings|crisis\\s+interventions|triages)\\b"
+    },
+    {
+      "rule_id": "V24_D12_RECOGNIZE_WARNING_SIGNS_DISTRESS",
+      "concept_id": "V24_D12_RECOGNIZE_WARNING_SIGNS_DISTRESS",
+      "action_regex": "(?i)\\b(?:recognize|identify|recognized|recognizes|recognizing|identified|identifies|identifying)\\b",
+      "object_regex": "(?i)\\b(?:warning\\s+signs|risk\\s+factors|emotional\\s+distress|distress|warning\\s+sign|risk\\s+factor)\\b"
+    },
+    {
+      "rule_id": "V24_D12_GET_REFERRALS_TO_LOCAL_CRISIS_CARE",
+      "concept_id": "V24_D12_GET_REFERRALS_TO_LOCAL_CRISIS_CARE",
+      "action_regex": "(?i)\\b(?:get|receive|connect|gets|getting|got|gotten|received|receives|receiving|connected|connecting|connects)\\b",
+      "object_regex": "(?i)\\b(?:referrals|local\\s+crisis\\s+call\\s+centers|follow\\s+up\\s+care|support|referral|local\\s+crisis\\s+call\\s+center|follow\\s+up\\s+cares|supports)\\b"
+    },
+    {
+      "rule_id": "V24_D12_USE_HEALTHY_COPING_TIPS",
+      "concept_id": "V24_D12_USE_HEALTHY_COPING_TIPS",
+      "action_regex": "(?i)\\b(?:use|apply|practice|applies|applying|applied|used|uses|using|practiced|practices|practicing|submit|submits|submitted|submitting|file|filed|files|filing)\\b",
+      "object_regex": "(?i)\\b(?:healthy\\s+coping\\s+tips|coping\\s+strategies|coping|healthy\\s+coping\\s+tip|coping\\s+strategy|copings)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CONNECT_WITH_FAMILY_COMMUNITY",
+      "concept_id": "V24_D12_CONNECT_WITH_FAMILY_COMMUNITY",
+      "action_regex": "(?i)\\b(?:connect|take\\s+care|connected|connecting|connects|taken\\s+care|takes\\s+care|taking\\s+care|took\\s+care)\\b",
+      "object_regex": "(?i)\\b(?:family|friends|community|each\\s+other|families|friend|communities|each\\s+others)\\b"
+    },
+    {
+      "rule_id": "V24_D12_HELP_CHILDREN_COPE_AFTER_WILDFIRE",
+      "concept_id": "V24_D12_HELP_CHILDREN_COPE_AFTER_WILDFIRE",
+      "action_regex": "(?i)\\b(?:help|support|talk|helped|helping|helps|supported|supporting|supports|talked|talking|talks)\\b",
+      "object_regex": "(?i)\\b(?:children|kids|cope|wildfire|disaster|child\\s+s\\s+stress|child|kid|copes|wildfires|disasters|child\\s+s\\s+stresses)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CARE_FOR_OWN_MENTAL_HEALTH",
+      "concept_id": "V24_D12_CARE_FOR_OWN_MENTAL_HEALTH",
+      "action_regex": "(?i)\\b(?:care\\s+for|take\\s+the\\s+time|reach\\s+out|obtain|get|show|bring|present|check\\s+in|cared\\s+for|cares\\s+for|caring\\s+for|taken\\s+the\\s+time|takes\\s+the\\s+time|taking\\s+the\\s+time|took\\s+the\\s+time|reached\\s+out|reaches\\s+out|reaching\\s+out|obtained|obtaining|obtains|gets|getting|got|gotten|showed|showing|shown|shows|bringing|brings|brought|presented|presenting|presents|checked\\s+in|checking\\s+in|checks\\s+in)\\b",
+      "object_regex": "(?i)\\b(?:mental\\s+health|wellbeing|kindness|compassion|access\\s+pass|entry\\s+pass|entry\\s+passes|proof\\s+of\\s+residence|proof\\s+of\\s+residency|photo\\s+id|id|kindnesses|access\\s+passes|proof\\s+of\\s+residences|proof\\s+of\\s+residencies|photo\\s+ids|ids)\\b"
+    },
+    {
+      "rule_id": "V24_D12_CALL_211_FOR_VOLUNTEER_AND_SUPPORT_REFERRALS",
+      "concept_id": "V24_D12_CALL_211_FOR_VOLUNTEER_AND_SUPPORT_REFERRALS",
+      "action_regex": "(?i)\\b(?:call|dial|visit|called|calling|calls|dialed|dialing|dialled|dials|visited|visiting|visits)\\b",
+      "object_regex": "(?i)\\b(?:211|resources\\s+and\\s+referrals|disaster\\s+related|shelters|volunteer\\s+opportunities|resources\\s+and\\s+referral|shelter|volunteer\\s+opportunity)\\b"
+    },
+    {
+      "rule_id": "V25_WL_EVACUATE_AREA",
+      "concept_id": "V25_WL_EVACUATE_AREA",
+      "action_regex": "(?i)\\b(?:evacuate|leave|get\\s+out\\s+of|evacuates|evacuating|evacuated|leaves|leaving|left|gets\\s+out\\s+of|getting\\s+out\\s+of|got\\s+out\\s+of|gotten\\s+out\\s+of)\\b",
+      "object_regex": "(?i)\\b(?:area|the\\s+area|zone|neighborhood|burn\\s+area|areas|the\\s+areas|zones|neighborhoods|burn\\s+areas)\\b"
+    },
+    {
+      "rule_id": "V25_WL_AVOID_AREA",
+      "concept_id": "V25_WL_AVOID_AREA",
+      "action_regex": "(?i)\\b(?:avoid|stay\\s+away\\s+from|keep\\s+away\\s+from|avoided|avoiding|avoids|stayed\\s+away\\s+from|staying\\s+away\\s+from|stays\\s+away\\s+from|keeping\\s+away\\s+from|keeps\\s+away\\s+from|kept\\s+away\\s+from)\\b",
+      "object_regex": "(?i)\\b(?:area|burn\\s+area|affected\\s+area|closed\\s+roads|debris\\s+flow|areas|burn\\s+areas|affected\\s+areas|closed\\s+road|debris\\s+flows)\\b"
+    },
+    {
+      "rule_id": "V25_WL_STAY_INDOORS",
+      "concept_id": "V25_WL_STAY_INDOORS",
+      "action_regex": "(?i)\\b(?:stay|remain|shelter|stayed|staying|stays|remained|remaining|remains|sheltered|sheltering|shelters)\\b",
+      "object_regex": "(?i)\\b(?:indoors|inside|home|indoors\\s+if\\s+possible|insides|homes|indoors\\s+if\\s+possibles)\\b"
+    },
+    {
+      "rule_id": "V25_WL_CLOSE_WINDOWS",
+      "concept_id": "V25_WL_CLOSE_WINDOWS",
+      "action_regex": "(?i)\\b(?:close|shut|closed|closes|closing|shuts|shutting)\\b",
+      "object_regex": "(?i)\\b(?:windows|doors|window|door)\\b"
+    },
+    {
+      "rule_id": "V25_WL_AVOID_SMOKE",
+      "concept_id": "V25_WL_AVOID_SMOKE",
+      "action_regex": "(?i)\\b(?:avoid|limit|reduce|avoided|avoiding|avoids|limited|limiting|limits|reduced|reduces|reducing)\\b",
+      "object_regex": "(?i)\\b(?:smoke|smoke\\s+exposure|outdoor\\s+air|wildfire\\s+smoke|smokes|smoke\\s+exposures|outdoor\\s+airs|wildfire\\s+smokes)\\b"
+    },
+    {
+      "rule_id": "V25_WL_CHECK_UPDATES",
+      "concept_id": "V25_WL_CHECK_UPDATES",
+      "action_regex": "(?i)\\b(?:check|monitor|watch|checked|checking|checks|monitored|monitoring|monitors|watched|watches|watching)\\b",
+      "object_regex": "(?i)\\b(?:updates|information|alerts|official\\s+sources|local\\s+news|update|informations|alert|official\\s+source)\\b"
+    },
+    {
+      "rule_id": "V25_WL_PREPARE_GO_BAG",
+      "concept_id": "V25_WL_PREPARE_GO_BAG",
+      "action_regex": "(?i)\\b(?:have|pack|prepare|ready|assemble|had|has|having|packed|packing|packs|prepared|prepares|preparing|readied|readies|readying|assembled|assembles|assembling)\\b",
+      "object_regex": "(?i)\\b(?:go[\\s\\-]?bags?|gobags?|emergency\\s+kits?|emergency\\s+bags?)\\b"
+    },
+    {
+      "rule_id": "V25_WL_AVOID_TRAVEL",
+      "concept_id": "V25_WL_AVOID_TRAVEL",
+      "action_regex": "(?i)\\b(?:avoid|limit|postpone|avoided|avoiding|avoids|limited|limiting|limits|postponed|postpones|postponing)\\b",
+      "object_regex": "(?i)\\b(?:travel|driving|unnecessary\\s+travel|roads|road)\\b"
+    },
+    {
+      "rule_id": "V25_WL_MOVE_HIGHER_GROUND",
+      "concept_id": "V25_WL_MOVE_HIGHER_GROUND",
+      "action_regex": "(?i)\\b(?:move|go|get|moved|moves|moving|goes|going|gone|went|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:higher\\s+ground|high\\s+ground|elevated\\s+area|higher\\s+grounds|high\\s+grounds|elevated\\s+areas)\\b"
+    },
+    {
+      "rule_id": "V25_WL_DO_NOT_DRIVE_FLOOD",
+      "concept_id": "V25_WL_DO_NOT_DRIVE_FLOOD",
+      "action_regex": "(?i)\\b(?:do\\s+not\\s+drive|never\\s+drive|avoid\\s+driving|avoided\\s+driving|avoiding\\s+driving|avoids\\s+driving)\\b",
+      "object_regex": "(?i)\\b(?:floodwaters|flooded\\s+roads|flood\\s+water|standing\\s+water|flooded\\s+road|flood\\s+waters|standing\\s+waters)\\b"
+    },
+    {
+      "rule_id": "V25_WL_SEEK_MEDICAL",
+      "concept_id": "V25_WL_SEEK_MEDICAL",
+      "action_regex": "(?i)\\b(?:seek|get|obtain|seeking|seeks|sought|gets|getting|got|gotten|obtained|obtaining|obtains)\\b",
+      "object_regex": "(?i)\\b(?:medical\\s+care|medical\\s+attention|medical\\s+help|a\\s+doctor|medical\\s+cares|medical\\s+attentions|medical\\s+helps|a\\s+doctors)\\b"
+    },
+    {
+      "rule_id": "V25_WL_TURN_OFF_UTILITIES",
+      "concept_id": "V25_WL_TURN_OFF_UTILITIES",
+      "action_regex": "(?i)\\b(?:turn\\s+off|shut\\s+off|turned\\s+off|turning\\s+off|turns\\s+off|shuts\\s+off|shutting\\s+off)\\b",
+      "object_regex": "(?i)\\b(?:utilities|gas|electricity|power|water|utility|gases|powers|waters)\\b"
+    },
+    {
+      "rule_id": "V25_WL_FOLLOW_OFFICIALS",
+      "concept_id": "V25_WL_FOLLOW_OFFICIALS",
+      "action_regex": "(?i)\\b(?:follow|obey|heed|followed|following|follows|obeyed|obeying|obeys|heeded|heeding|heeds)\\b",
+      "object_regex": "(?i)\\b(?:instructions|orders|evacuation[\\s\\-]+orders|evacuation[\\s\\-]+notices|official[\\s\\-]+instructions|instruction|order|evacuation[\\s\\-]+order|evacuation[\\s\\-]+notice|official[\\s\\-]+instruction)\\b"
+    },
+    {
+      "rule_id": "V25_WL_WEAR_MASK_SMOKE",
+      "concept_id": "V25_WL_WEAR_MASK_SMOKE",
+      "action_regex": "(?i)\\b(?:wear|use|put\\s+on|wears|wearing|wore|worn|used|uses|using|puts\\s+on|putting\\s+on)\\b",
+      "object_regex": "(?i)\\b(?:mask|masks|n95|respirator|face\\s+mask|respirators|face\\s+masks)\\b"
+    },
+    {
+      "rule_id": "V25_WL_STAY_INFORMED",
+      "concept_id": "V25_WL_STAY_INFORMED",
+      "action_regex": "(?i)\\b(?:stay|keep|stayed|staying|stays|keeping|keeps|kept)\\b",
+      "object_regex": "(?i)\\b(?:informed|updated)\\b"
+    },
+    {
+      "rule_id": "V25_REENTRY_PROOF_OF_RESIDENCE",
+      "concept_id": "V25_REENTRY_PROOF_OF_RESIDENCE",
+      "action_regex": "(?i)\\b(?:show|bring|present|carry|obtain|get|require|requires|requiring|required|showed|showing|shown|shows|bringing|brings|brought|presented|presenting|presents|carried|carries|carrying|obtained|obtaining|obtains|gets|getting|got|gotten)\\b",
+      "object_regex": "(?i)\\b(?:proof\\s+of\\s+residence|proof\\s+of\\s+residency|entry\\s+pass|entry\\s+passes|access\\s+pass|access\\s+passes|photo\\s+id|proof\\s+of\\s+residences|proof\\s+of\\s+residencies|photo\\s+ids)\\b"
+    },
+    {
+      "rule_id": "V25_SANDBAGS_AVAILABLE_GET",
+      "concept_id": "V25_SANDBAGS_AVAILABLE_GET",
+      "action_regex": "(?i)\\b(?:get|pick\\s+up|obtain|use|collect|available|are\\s+available|remain\\s+available|gets|getting|got|gotten|picked\\s+up|picking\\s+up|picks\\s+up|obtained|obtaining|obtains|used|uses|using|collected|collecting|collects|remained\\s+available|remaining\\s+available|remains\\s+available)\\b",
+      "object_regex": "(?i)\\b(?:sandbags|free\\s+sandbags|sand\\s+bags|sandbag|free\\s+sandbag|sand\\s+bag)\\b"
+    },
+    {
+      "rule_id": "V25_SANDBAGS_AVAILABLE_TO_RESIDENTS",
+      "concept_id": "V25_SANDBAGS_AVAILABLE_TO_RESIDENTS",
+      "action_regex": "(?i)\\b(?:available|remain\\s+available|are\\s+available|distributed|provided|offered|remained\\s+available|remaining\\s+available|remains\\s+available|distribute|distributes|distributing|provide|provides|providing|offer|offering|offers)\\b",
+      "object_regex": "(?i)\\b(?:sandbags|free\\s+sandbags|sand\\s+bags|sandbag|free\\s+sandbag|sand\\s+bag)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND__A6_VERB_DEFER_FEE",
+      "concept_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND",
+      "action_regex": "(?i)\\b(?:defer|defers|deferred|deferring|postpone|postpones|postponed|postponing|delay|delays|delayed|delaying)\\b",
+      "object_regex": "(?i)\\b(?:fees?)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_FEMA_DISASTER_ASSISTANCE_ONLINE__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_FEMA_DISASTER_ASSISTANCE_ONLINE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters|fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_VIA_FEMA_APP__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_VIA_FEMA_APP",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters|fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D01_VISIT_DRC_APPLY_FEDERAL_ASSISTANCE__T3_L_ASSIST",
+      "concept_id": "V24_D01_VISIT_DRC_APPLY_FEDERAL_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:federal|federals)\\b"
+    },
+    {
+      "rule_id": "V24_D01_RECEIVE_FEMA_APPLICATION_UPDATES_AT_DRC__T3_L_APPLY",
+      "concept_id": "V24_D01_RECEIVE_FEMA_APPLICATION_UPDATES_AT_DRC",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_FEDERAL_DISASTER_AID_HOUSING_REPAIR__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_FEDERAL_DISASTER_AID_HOUSING_REPAIR",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas|home\\s+repair|home\\s+repairs)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DISASTER_ASSISTANCE_GOV_CA__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_DISASTER_ASSISTANCE_GOV_CA",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_SBA_EIDL__T3_L_CAPITALISE",
+      "concept_id": "V24_D01_APPLY_SBA_EIDL",
+      "action_regex": "(?i)\\b(?:capitalise|capitalised|capitalises|capitalising)\\b",
+      "object_regex": "(?i)\\b(?:working|workings)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_SBA_EIDL__T3_L_CAPITALIZE",
+      "concept_id": "V24_D01_APPLY_SBA_EIDL",
+      "action_regex": "(?i)\\b(?:capitalize|capitalized|capitalizes|capitalizing)\\b",
+      "object_regex": "(?i)\\b(?:working|workings)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DISASTER_UNEMPLOYMENT_ASSISTANCE__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_DISASTER_UNEMPLOYMENT_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+unemployment)\\b"
+    },
+    {
+      "rule_id": "V24_D01_REQUEST_MORTGAGE_FORBEARANCE__T3_L_FORBEAR",
+      "concept_id": "V24_D01_REQUEST_MORTGAGE_FORBEARANCE",
+      "action_regex": "(?i)\\b(?:forbear|forbearing|forbears|forbore|forborne)\\b",
+      "object_regex": "(?i)\\b(?:mortgage\\s+payment|mortgage\\s+payments)\\b"
+    },
+    {
+      "rule_id": "V24_D01_FILE_MC_PROPERTY_REASSESSMENT__T3_L_REASSESS",
+      "concept_id": "V24_D01_FILE_MC_PROPERTY_REASSESSMENT",
+      "action_regex": "(?i)\\b(?:reassess|reassessed|reassesses|reassessing)\\b",
+      "object_regex": "(?i)\\b(?:application\\s+for|application\\s+fors)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_211_HOUSING_ASSISTANCE_VOUCHERS__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_211_HOUSING_ASSISTANCE_VOUCHERS",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:housing|housings)\\b"
+    },
+    {
+      "rule_id": "V24_D01_SEEK_STAYHOUSED_RENTAL_ASSISTANCE__T3_L_ASSIST",
+      "concept_id": "V24_D01_SEEK_STAYHOUSED_RENTAL_ASSISTANCE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:rental|rentals)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_COUNTY_RELIEF_FUND_HOUSING_COSTS__T3_L_APPLY",
+      "concept_id": "V24_D01_APPLY_COUNTY_RELIEF_FUND_HOUSING_COSTS",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:online|onlines)\\b"
+    },
+    {
+      "rule_id": "V24_D01_APPLY_DPSS_DISASTER_ASSISTANCE_PROGRAMS__T3_L_ASSIST",
+      "concept_id": "V24_D01_APPLY_DPSS_DISASTER_ASSISTANCE_PROGRAMS",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters)\\b"
+    },
+    {
+      "rule_id": "V24_D02_CONTACT_INSURER_FILE_CLAIM__T3_L_SETTLE",
+      "concept_id": "V24_D02_CONTACT_INSURER_FILE_CLAIM",
+      "action_regex": "(?i)\\b(?:settle|settled|settles|settling)\\b",
+      "object_regex": "(?i)\\b(?:insurance|insurances)\\b"
+    },
+    {
+      "rule_id": "V24_D02_FILE_COMPLAINT_CDI__T3_L_ASSIST",
+      "concept_id": "V24_D02_FILE_COMPLAINT_CDI",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:request\\s+for|request\\s+fors)\\b"
+    },
+    {
+      "rule_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA__T3_L_DOCUMENT",
+      "concept_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA",
+      "action_regex": "(?i)\\b(?:document|documented|documenting|documents)\\b",
+      "object_regex": "(?i)\\b(?:insurance|insurances)\\b"
+    },
+    {
+      "rule_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA__T3_L_SETTLE",
+      "concept_id": "V24_D02_SUBMIT_SETTLEMENT_OR_DENIAL_TO_FEMA",
+      "action_regex": "(?i)\\b(?:settle|settled|settles|settling)\\b",
+      "object_regex": "(?i)\\b(?:insurance|insurances)\\b"
+    },
+    {
+      "rule_id": "V24_D02_DISPUTE_SETTLEMENT_CONTACT_CLAIMS_MANAGER__T3_L_SETTLE",
+      "concept_id": "V24_D02_DISPUTE_SETTLEMENT_CONTACT_CLAIMS_MANAGER",
+      "action_regex": "(?i)\\b(?:settle|settled|settles|settling)\\b",
+      "object_regex": "(?i)\\b(?:claim|claims|claimses)\\b"
+    },
+    {
+      "rule_id": "V24_D02_EVALUATE_PUBLIC_ADJUSTER_OR_ATTORNEY__T3_L_SETTLE",
+      "concept_id": "V24_D02_EVALUATE_PUBLIC_ADJUSTER_OR_ATTORNEY",
+      "action_regex": "(?i)\\b(?:settle|settled|settles|settling)\\b",
+      "object_regex": "(?i)\\b(?:claim|claims)\\b"
+    },
+    {
+      "rule_id": "V24_D02_REQUEST_ADVANCE_CONTENTS_PAYMENT__T3_L_PAY",
+      "concept_id": "V24_D02_REQUEST_ADVANCE_CONTENTS_PAYMENT",
+      "action_regex": "(?i)\\b(?:paid|pay|payed|paying|pays)\\b",
+      "object_regex": "(?i)\\b(?:advance|advances)\\b"
+    },
+    {
+      "rule_id": "V24_D03_COMPLETE_SUBMIT_ROE__T3_L_APPROBATE",
+      "concept_id": "V24_D03_COMPLETE_SUBMIT_ROE",
+      "action_regex": "(?i)\\b(?:approbate|approbated|approbates|approbating)\\b",
+      "object_regex": "(?i)\\b(?:written|writtens)\\b"
+    },
+    {
+      "rule_id": "V24_D03_COMPLETE_SUBMIT_ROE__T3_L_APPROVE",
+      "concept_id": "V24_D03_COMPLETE_SUBMIT_ROE",
+      "action_regex": "(?i)\\b(?:approve|approved|approves|approving)\\b",
+      "object_regex": "(?i)\\b(?:written|writtens)\\b"
+    },
+    {
+      "rule_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT__T3_L_APPROBATE",
+      "concept_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT",
+      "action_regex": "(?i)\\b(?:approbate|approbated|approbates|approbating)\\b",
+      "object_regex": "(?i)\\b(?:written|writtens)\\b"
+    },
+    {
+      "rule_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT__T3_L_APPROVE",
+      "concept_id": "V24_D03_SUBMIT_ROE_OPT_IN_OR_OUT",
+      "action_regex": "(?i)\\b(?:approve|approved|approves|approving)\\b",
+      "object_regex": "(?i)\\b(?:written|writtens)\\b"
+    },
+    {
+      "rule_id": "V24_D03_WEAR_PPE_FOR_ASH_CLEANUP__T3_L_EQUIP",
+      "concept_id": "V24_D03_WEAR_PPE_FOR_ASH_CLEANUP",
+      "action_regex": "(?i)\\b(?:equip|equipped|equipping|equips)\\b",
+      "object_regex": "(?i)\\b(?:personal\\s+protective|personal\\s+protectives|protective|protectives)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF__T3_L_CLOSE",
+      "concept_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF",
+      "action_regex": "(?i)\\b(?:close|closed|closes|closing)\\b",
+      "object_regex": "(?i)\\b(?:final\\s+fire\\s+debris\\s+removal\\s+permit|final\\s+fire\\s+debris\\s+removal\\s+permits)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF__T3_L_CLOSURE",
+      "concept_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF",
+      "action_regex": "(?i)\\b(?:closure|closured|closures|closuring)\\b",
+      "object_regex": "(?i)\\b(?:final\\s+fire\\s+debris\\s+removal\\s+permit|final\\s+fire\\s+debris\\s+removal\\s+permits)\\b"
+    },
+    {
+      "rule_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF__T3_L_DOCUMENT",
+      "concept_id": "V24_D03_DOWNLOAD_FINAL_SIGN_OFF",
+      "action_regex": "(?i)\\b(?:document|documented|documenting|documents)\\b",
+      "object_regex": "(?i)\\b(?:final\\s+debris\\s+removal|final\\s+debris\\s+removals)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_REBUILD_APPLICATION_ONLINE_EPIC__T3_L_APPLY",
+      "concept_id": "V24_D04_SUBMIT_REBUILD_APPLICATION_ONLINE_EPIC",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:county\\s+recoveries|county\\s+recovery|rebuild|rebuilds)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SUBMIT_TEMPORARY_HOUSING_APPLICATION_ONLINE__T3_L_APPLY",
+      "concept_id": "V24_D04_SUBMIT_TEMPORARY_HOUSING_APPLICATION_ONLINE",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:temporary\\s+housing|temporary\\s+housings)\\b"
+    },
+    {
+      "rule_id": "V24_D04_UPLOAD_ARCHITECTURAL_PLANS__T3_L_INFORM",
+      "concept_id": "V24_D04_UPLOAD_ARCHITECTURAL_PLANS",
+      "action_regex": "(?i)\\b(?:inform|informed|informing|informs)\\b",
+      "object_regex": "(?i)\\b(?:property\\s+ownership)\\b"
+    },
+    {
+      "rule_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND__T3_L_DEFER",
+      "concept_id": "V24_D04_APPLY_FEE_DEFERRAL_OR_REFUND",
+      "action_regex": "(?i)\\b(?:defer|deferred|deferring|defers)\\b",
+      "object_regex": "(?i)\\b(?:fee|fees|permit\\s+fee|permit\\s+fees)\\b"
+    },
+    {
+      "rule_id": "V24_D04_REQUEST_FIRE_DEPARTMENT_INSPECTION__T3_L_INSPECT",
+      "concept_id": "V24_D04_REQUEST_FIRE_DEPARTMENT_INSPECTION",
+      "action_regex": "(?i)\\b(?:inspect|inspected|inspecting|inspects)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+department|fire\\s+departments)\\b"
+    },
+    {
+      "rule_id": "V24_D04_SELECT_FIRE_RESISTANT_MATERIALS__T3_L_CONSTRUCT",
+      "concept_id": "V24_D04_SELECT_FIRE_RESISTANT_MATERIALS",
+      "action_regex": "(?i)\\b(?:construct|constructed|constructing|constructs)\\b",
+      "object_regex": "(?i)\\b(?:fire\\s+resistant|fire\\s+resistants)\\b"
+    },
+    {
+      "rule_id": "V24_D04_CONTACT_SOCALGAS_SERVICE_REINSTATEMENT__T3_L_REINSTATE",
+      "concept_id": "V24_D04_CONTACT_SOCALGAS_SERVICE_REINSTATEMENT",
+      "action_regex": "(?i)\\b(?:reinstate|reinstated|reinstates|reinstating)\\b",
+      "object_regex": "(?i)\\b(?:service|services)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WEAR_GLOVES_BOOTS_CLOTHING_ASH__T3_L_EQUIP",
+      "concept_id": "V24_D05_WEAR_GLOVES_BOOTS_CLOTHING_ASH",
+      "action_regex": "(?i)\\b(?:equip|equipped|equipping|equips)\\b",
+      "object_regex": "(?i)\\b(?:personal\\s+protective|personal\\s+protectives)\\b"
+    },
+    {
+      "rule_id": "V24_D05_WEAR_GOGGLES_EYE_PROTECTION_ASH__T3_L_PROTECT",
+      "concept_id": "V24_D05_WEAR_GOGGLES_EYE_PROTECTION_ASH",
+      "action_regex": "(?i)\\b(?:protect|protected|protecting|protects)\\b",
+      "object_regex": "(?i)\\b(?:eye|eyes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_REDUCE_SMOKE_EXPOSURE__T3_L_EXPOSE",
+      "concept_id": "V24_D05_REDUCE_SMOKE_EXPOSURE",
+      "action_regex": "(?i)\\b(?:expose|exposed|exposes|exposing)\\b",
+      "object_regex": "(?i)\\b(?:smoke|smokes)\\b"
+    },
+    {
+      "rule_id": "V24_D05_PRIVATE_WELL_TEST_BEFORE_DRINK__T3_L_CONTAMINATE",
+      "concept_id": "V24_D05_PRIVATE_WELL_TEST_BEFORE_DRINK",
+      "action_regex": "(?i)\\b(?:contaminate|contaminated|contaminates|contaminating)\\b",
+      "object_regex": "(?i)\\b(?:bacterial|bacterials)\\b"
+    },
+    {
+      "rule_id": "V24_D07_TEST_GARDEN_SOIL_AFTER_WILDFIRE__T3_L_CONTAMINATE",
+      "concept_id": "V24_D07_TEST_GARDEN_SOIL_AFTER_WILDFIRE",
+      "action_regex": "(?i)\\b(?:contaminate|contaminated|contaminates|contaminating)\\b",
+      "object_regex": "(?i)\\b(?:soil|soils)\\b"
+    },
+    {
+      "rule_id": "V24_D07_AVOID_INHALE_INGEST_ASH_DEBRIS__T3_L_EQUIP",
+      "concept_id": "V24_D07_AVOID_INHALE_INGEST_ASH_DEBRIS",
+      "action_regex": "(?i)\\b(?:equip|equipped|equipping|equips)\\b",
+      "object_regex": "(?i)\\b(?:personal\\s+protective|personal\\s+protectives)\\b"
+    },
+    {
+      "rule_id": "V24_D07_GET_BLOOD_LEAD_TEST__T3_L_EXPOSE",
+      "concept_id": "V24_D07_GET_BLOOD_LEAD_TEST",
+      "action_regex": "(?i)\\b(?:expose|exposed|exposes|exposing)\\b",
+      "object_regex": "(?i)\\b(?:lead|leads)\\b"
+    },
+    {
+      "rule_id": "V24_D07_SAMPLE_AFTER_USACE_DEBRIS_REMOVAL__T3_L_REMOVE",
+      "concept_id": "V24_D07_SAMPLE_AFTER_USACE_DEBRIS_REMOVAL",
+      "action_regex": "(?i)\\b(?:remove|removed|removes|removing)\\b",
+      "object_regex": "(?i)\\b(?:debris)\\b"
+    },
+    {
+      "rule_id": "V24_D08_LIMIT_DOWN_PAYMENT__T3_L_PAY",
+      "concept_id": "V24_D08_LIMIT_DOWN_PAYMENT",
+      "action_regex": "(?i)\\b(?:paid|pay|payed|paying|pays)\\b",
+      "object_regex": "(?i)\\b(?:down|downs)\\b"
+    },
+    {
+      "rule_id": "V24_D08_FINAL_PAYMENT_WHEN_SATISFIED__T3_L_PAY",
+      "concept_id": "V24_D08_FINAL_PAYMENT_WHEN_SATISFIED",
+      "action_regex": "(?i)\\b(?:paid|pay|payed|paying|pays)\\b",
+      "object_regex": "(?i)\\b(?:final|finals)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CONFIRM_WORKERS_COMP__T3_L_COMPENSATE",
+      "concept_id": "V24_D08_CONFIRM_WORKERS_COMP",
+      "action_regex": "(?i)\\b(?:compensate|compensated|compensates|compensating)\\b",
+      "object_regex": "(?i)\\b(?:worker|workers|workerses)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CONFIRM_WORKERS_COMP__T3_L_INSURE",
+      "concept_id": "V24_D08_CONFIRM_WORKERS_COMP",
+      "action_regex": "(?i)\\b(?:insure|insured|insures|insuring)\\b",
+      "object_regex": "(?i)\\b(?:workers\\s+compensation|workers\\s+compensations)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REVIEW_COMPLAINT_DISCLOSURE__T3_L_DISCLOSE",
+      "concept_id": "V24_D08_REVIEW_COMPLAINT_DISCLOSURE",
+      "action_regex": "(?i)\\b(?:disclose|disclosed|discloses|disclosing)\\b",
+      "object_regex": "(?i)\\b(?:complaint|complaints)\\b"
+    },
+    {
+      "rule_id": "V24_D08_CONFIRM_LICENSE_AND_INSURANCE__T3_L_INSURE",
+      "concept_id": "V24_D08_CONFIRM_LICENSE_AND_INSURANCE",
+      "action_regex": "(?i)\\b(?:insure|insured|insures|insuring)\\b",
+      "object_regex": "(?i)\\b(?:license\\s+and|license\\s+ands)\\b"
+    },
+    {
+      "rule_id": "V24_D08_REQUIRE_HOME_IMPROVEMENT_CONTRACT_DEBRIS__T3_L_REMOVE",
+      "concept_id": "V24_D08_REQUIRE_HOME_IMPROVEMENT_CONTRACT_DEBRIS",
+      "action_regex": "(?i)\\b(?:remove|removed|removes|removing)\\b",
+      "object_regex": "(?i)\\b(?:debris)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_VIA_HELPLINE__T3_L_ASSIST",
+      "concept_id": "V24_D09_APPLY_VIA_HELPLINE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters|fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_AT_DRC__T3_L_ASSIST",
+      "concept_id": "V24_D09_APPLY_AT_DRC",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_CHECK_STATUS_BY_PHONE__T3_L_APPLY",
+      "concept_id": "V24_D09_CHECK_STATUS_BY_PHONE",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_UPDATE_CONTACT_FEMA__T3_L_INFORM",
+      "concept_id": "V24_D09_UPDATE_CONTACT_FEMA",
+      "action_regex": "(?i)\\b(?:inform|informed|informing|informs)\\b",
+      "object_regex": "(?i)\\b(?:contact|contacts)\\b"
+    },
+    {
+      "rule_id": "V24_D09_SCHEDULE_HOME_INSPECTION__T3_L_INSPECT",
+      "concept_id": "V24_D09_SCHEDULE_HOME_INSPECTION",
+      "action_regex": "(?i)\\b(?:inspect|inspected|inspecting|inspects)\\b",
+      "object_regex": "(?i)\\b(?:home|homes)\\b"
+    },
+    {
+      "rule_id": "V24_D09_EMAIL_ASKIA__T3_L_ASSIST",
+      "concept_id": "V24_D09_EMAIL_ASKIA",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:disaster|disasters)\\b"
+    },
+    {
+      "rule_id": "V24_D09_VISIT_LA_COUNTY_DRC__T3_L_ASSIST",
+      "concept_id": "V24_D09_VISIT_LA_COUNTY_DRC",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:federal|federals)\\b"
+    },
+    {
+      "rule_id": "V24_D09_GET_FEMA_UPDATES_AT_DRC__T3_L_APPLY",
+      "concept_id": "V24_D09_GET_FEMA_UPDATES_AT_DRC",
+      "action_regex": "(?i)\\b(?:applied|applies|apply|applying)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_ONLINE_OR_HELPLINE_WITHOUT_DRC__T3_L_ASSIST",
+      "concept_id": "V24_D09_APPLY_ONLINE_OR_HELPLINE_WITHOUT_DRC",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_REQUEST_RENTAL_ASSISTANCE_VIA_DRC_OR_HELPLINE__T3_L_ASSIST",
+      "concept_id": "V24_D09_REQUEST_RENTAL_ASSISTANCE_VIA_DRC_OR_HELPLINE",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:rental|rentals)\\b"
+    },
+    {
+      "rule_id": "V24_D09_VISIT_RECOVERY_LACOUNTY__T3_L_ASSIST",
+      "concept_id": "V24_D09_VISIT_RECOVERY_LACOUNTY",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:fema|femas)\\b"
+    },
+    {
+      "rule_id": "V24_D09_APPLY_211_LA_HOUSING__T3_L_ASSIST",
+      "concept_id": "V24_D09_APPLY_211_LA_HOUSING",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:housing|housings)\\b"
+    },
+    {
+      "rule_id": "V24_D09_GET_REFERRALS_AT_DRC__T3_L_ASSIST",
+      "concept_id": "V24_D09_GET_REFERRALS_AT_DRC",
+      "action_regex": "(?i)\\b(?:assist|assisted|assisting|assists)\\b",
+      "object_regex": "(?i)\\b(?:other|others)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_CASH_TRUSTED_ORG__T3_L_DONATE",
+      "concept_id": "V24_D10_DONATE_CASH_TRUSTED_ORG",
+      "action_regex": "(?i)\\b(?:donate|donated|donates|donating)\\b",
+      "object_regex": "(?i)\\b(?:financial|financials)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_CASH_TRUSTED_ORG__T3_L_ORGANIZE",
+      "concept_id": "V24_D10_DONATE_CASH_TRUSTED_ORG",
+      "action_regex": "(?i)\\b(?:organize|organized|organizes|organizing)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+relief|disaster\\s+reliefs)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_TO_RECOGNIZED_RELIEF_ORG__T3_L_ORGANIZE",
+      "concept_id": "V24_D10_DONATE_TO_RECOGNIZED_RELIEF_ORG",
+      "action_regex": "(?i)\\b(?:organize|organized|organizes|organizing)\\b",
+      "object_regex": "(?i)\\b(?:disaster\\s+relief|disaster\\s+reliefs|recognized\\s+disaster\\s+relief|recognized\\s+disaster\\s+reliefs|reputable|reputables)\\b"
+    },
+    {
+      "rule_id": "V24_D10_DONATE_NEW_CLEAN_ITEMS__T3_L_CONDITION",
+      "concept_id": "V24_D10_DONATE_NEW_CLEAN_ITEMS",
+      "action_regex": "(?i)\\b(?:condition|conditioned|conditioning|conditions)\\b",
+      "object_regex": "(?i)\\b(?:good|goods)\\b"
+    },
+    {
+      "rule_id": "V24_D10_VOLUNTEER_WITH_TRUSTED_ORG__T3_L_ORGANIZE",
+      "concept_id": "V24_D10_VOLUNTEER_WITH_TRUSTED_ORG",
+      "action_regex": "(?i)\\b(?:organize|organized|organizes|organizing)\\b",
+      "object_regex": "(?i)\\b(?:established|establisheds|reputable|reputables|trusted|trusteds|voluntaries|voluntary)\\b"
+    },
+    {
+      "rule_id": "V24_D11_CHECK_IN_FOR_ACCESS_PASS__T3_L_ENFORCE",
+      "concept_id": "V24_D11_CHECK_IN_FOR_ACCESS_PASS",
+      "action_regex": "(?i)\\b(?:enforce|enforced|enforces|enforcing)\\b",
+      "object_regex": "(?i)\\b(?:law|laws)\\b"
+    },
+    {
+      "rule_id": "V24_D11_PROVIDE_PROOF_OF_RESIDENCY__T3_L_VERIFY",
+      "concept_id": "V24_D11_PROVIDE_PROOF_OF_RESIDENCY",
+      "action_regex": "(?i)\\b(?:verified|verifies|verify|verifying)\\b",
+      "object_regex": "(?i)\\b(?:address|addresses)\\b"
+    },
+    {
+      "rule_id": "V24_D12_ACCESS_COUNSELING_CRISIS_INTERVENTION__T3_L_INTERVENE",
+      "concept_id": "V24_D12_ACCESS_COUNSELING_CRISIS_INTERVENTION",
+      "action_regex": "(?i)\\b(?:intervene|intervened|intervenes|intervening)\\b",
+      "object_regex": "(?i)\\b(?:crises|crisis)\\b"
+    },
+    {
+      "rule_id": "V24_D12_GET_REFERRALS_FOR_MH_COUNSELING__T3_L_INTERVENE",
+      "concept_id": "V24_D12_GET_REFERRALS_FOR_MH_COUNSELING",
+      "action_regex": "(?i)\\b(?:intervene|intervened|intervenes|intervening)\\b",
+      "object_regex": "(?i)\\b(?:crises|crisis)\\b"
+    },
+    {
+      "rule_id": "V25_WL_AVOID_SMOKE__T3_L_EXPOSE",
+      "concept_id": "V25_WL_AVOID_SMOKE",
+      "action_regex": "(?i)\\b(?:expose|exposed|exposes|exposing)\\b",
+      "object_regex": "(?i)\\b(?:smoke|smokes)\\b"
+    },
+    {
+      "rule_id": "V25_WL_SEEK_MEDICAL__T3_L_ATTEND",
+      "concept_id": "V25_WL_SEEK_MEDICAL",
+      "action_regex": "(?i)\\b(?:attend|attended|attending|attends)\\b",
+      "object_regex": "(?i)\\b(?:medical|medicals)\\b"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "RX-A008": {"objects": ["official clearance", "official permission", "permission to return", "clearance to return", "official approval", "officials to authorize reentry"]},
+    "RX-A010": {"verbs": ["show", "present", "provide", "produce", "bring"]},
+    "RX-A013": {"action": "report", "object": "downed power lines", "verbs": ["report", "call 911 about", "call 911 to report", "call 9-1-1 about", "call 9-1-1 to report"], "objects": ["downed power lines", "fallen power lines", "downed wires", "fallen electrical wires", "power lines on the ground"]},
+    "RX-A015": {"action": "confirm", "object": "utility inspection", "verbs": ["confirm", "verify", "check on", "ask about"], "objects": ["utility inspection", "utility safety inspection", "utility safety check", "inspection of their utilities", "inspection of the utilities"]},
+    "RX-A017": {"objects": ["n95 respirator", "n95 mask", "p100 respirator", "p100 mask", "n-95 respirator", "n-95 mask"]},
+    "RX-A027": {"action": "air out", "object": "home", "verbs": ["air out", "ventilate", "open windows to air out"], "objects": ["home", "house", "indoor spaces", "living spaces", "rooms"]},
+    "RX-A043": {"action": "ask about", "object": "temporary pet boarding", "verbs": ["ask about", "inquire about", "call about", "check for"], "objects": ["temporary pet boarding", "pet boarding", "pet shelter space", "space at a pet shelter", "temporary shelter for pets"]},
+    "RX-D001": {"pairs": [{"verbs": ["call", "contact", "reach out to"], "objects": ["disaster distress helpline", "samhsa disaster distress helpline", "calhope warm line", "fire support line", "mental health helpline"]}, {"verbs": ["text"], "objects": ["disaster distress helpline", "samhsa disaster distress helpline", "calhope warm line"]}]},
+    "RX-D015": {"verbs": ["request", "arrange", "set up", "submit", "file", "complete"], "pairs": [{"verbs": ["request", "arrange", "set up"], "objects": ["mail forwarding", "change of address", "temporary mail forwarding"]}, {"verbs": ["submit", "file", "complete"], "objects": ["change of address", "change of address order", "mail forwarding order", "ps form 3575"]}]},
+    "RX-D017": {"pairs": [{"verbs": ["request", "ask for"], "objects": ["power restoration", "restoration of electrical service", "electric service restoration", "electricity reconnection"]}, {"verbs": ["contact ladwp about", "email ladwp about"], "objects": ["power restoration", "restoring electrical service", "restoration of electrical service", "electricity reconnection"]}]},
+    "RX-D019": {"object": "local assistance center", "objects": ["local assistance center", "nearby local assistance center", "local assistance site"]},
+    "RX-D030": {"verbs": ["donate", "contribute", "give", "make", "donate to", "contribute to"], "pairs": [{"verbs": ["donate", "contribute", "give"], "objects": ["money", "cash", "funds"]}, {"verbs": ["make"], "objects": ["financial contribution"]}, {"verbs": ["donate to", "contribute to"], "objects": ["la county household relief grant program", "disaster relief fund"]}]}
+  }
+}
