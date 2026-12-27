@@ -2,7 +2,7 @@
 from . import legacy, modern
 from .comparison import compare_outputs, positive_spans
 
-VERSIONS = ("V2", "V3-A", "V3-B", "R10", "R11", "R11-E.1")
+VERSIONS = ("V2", "V3-A", "V3-B", "R10", "R11", "R11-E.1", "R11-E.2")
 DEFAULT = "R11-E.1"
 
 
@@ -12,6 +12,9 @@ def analyze(text, version=DEFAULT):
         raise ValueError("正文须为非空字符串")
     if version not in VERSIONS:
         raise ValueError("未知版本")
+    if version == "R11-E.2":
+        from . import boundaries
+        return {"version": version, **boundaries.analyze(text)}
     engine = legacy if version in {"V2", "V3-A", "V3-B"} else modern
     return {"version": version, **engine.analyze(text, version)}
 

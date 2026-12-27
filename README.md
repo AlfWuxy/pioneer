@@ -2,7 +2,7 @@
 
 What can readers do after a wildfire, according to a news article? This project tracks two separate questions. **Does the article offer any guidance to affected residents? Which actions does it describe, and where?**
 
-This checkpoint reproduces six exploratory matchers. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
+This checkpoint reproduces seven exploratory matchers. Machine nominations require independent human review before use as research estimates. The public files contain rules and provenance. Article text, identifying metadata, human judgments, original workbooks and document-level traces stay outside the repository.
 
 ## Run locally
 
@@ -27,6 +27,7 @@ Use `--details` only in an authorized local workspace. It returns positions and 
 | [R10](actiondict/modern/_r10.py) | Final R10.4 development snapshot, including 170 action–object frames |
 | [R11](actiondict/modern/_r11.py) | Additional context checks and 16 supplemental rules |
 | [R11-E.1](actiondict/modern/__init__.py) | Rechecks service access. Supplemental matches go to a separate review queue. |
+| [R11-E.2](docs/boundaries.md) | Separates complaint recipients from actions and uncertain dates from otherwise usable service locations. |
 | [Earlier states](history/README.md) | 24 reconstructable dictionary states and [five September rule iterations](actiondict/legacy/archive/README.md). Availability of an old rule table does not imply that its full matcher has been reconstructed. |
 
 The [searchable rule table](dictionary/rules.csv) is generated from 91 core concepts, 1,310 templates, 170 frames and 16 review rules. Read [the measurement notes](docs/measurement.md) for definitions, source limits and interpretation.

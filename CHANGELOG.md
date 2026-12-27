@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.2 · 2026-12-27
+
+- A clearly directed complaint about wildfire loss can count while the recipient and precise topic remain pending.
+- Retain a usable service location when only the date linkage is unclear. Possible expiry puts the service under review.
+- Preserve the E.1 decision trace. See [the recorded boundaries](docs/boundaries.md).
+
 ## review-2026-12-27 · 2026-12-27
 
 - Separate the six-token queue from the net seven-to-nine-token locations. Flag exclusions in other clauses of the same sentence. Article decisions remain unchanged.
