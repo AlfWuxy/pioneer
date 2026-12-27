@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.7 · 2026-12-28
+
+- Preserve beneficiary-specific time limits and concrete schedules. Keep qualifying dates and provider response times separate.
+- Recheck places, service identity, organization-only offerings and duplicate headings. Retain earlier versions and the default.
+- [Examples, sources and unresolved cases](docs/access.md)
+
 ## r11-e.3.6 · 2026-12-28
 
 - Distinguish isolated headings and form names from invitations, including common list formatting.

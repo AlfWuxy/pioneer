@@ -5,6 +5,7 @@ PUBLIC_FILES.txt
 README.md
 actiondict/__init__.py
 actiondict/__main__.py
+actiondict/access.py
 actiondict/boundaries.py
 actiondict/choices.py
 actiondict/comparison.py
@@ -34,12 +35,14 @@ actiondict/participation.py
 actiondict/protection.py
 actiondict/relations.py
 actiondict/revision.py
+actiondict/schedules.py
 actiondict/services.py
 dictionary/annotations.csv
 dictionary/core_sources.csv
 dictionary/cores.csv
 dictionary/rule_sources.csv
 dictionary/rules.csv
+docs/access.md
 docs/boundaries.md
 docs/checkpoints.md
 docs/choices.md
@@ -73,6 +76,7 @@ history/versions/R10.2.json
 history/versions/R10.3.json
 history/versions/R10.4.json
 tests/__init__.py
+tests/test_access.py
 tests/test_boundaries.py
 tests/test_catalog.py
 tests/test_checkpoint.py
