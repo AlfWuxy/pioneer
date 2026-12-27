@@ -6,6 +6,7 @@ README.md
 actiondict/__init__.py
 actiondict/__main__.py
 actiondict/comparison.py
+actiondict/context.py
 actiondict/legacy/__init__.py
 actiondict/legacy/_matcher.py
 actiondict/legacy/archive/README.md
@@ -23,6 +24,7 @@ dictionary/core_sources.csv
 dictionary/cores.csv
 dictionary/rule_sources.csv
 dictionary/rules.csv
+docs/checkpoints.md
 docs/measurement.md
 history/README.md
 history/index.json
@@ -47,8 +49,11 @@ history/versions/R10.3.json
 history/versions/R10.4.json
 tests/__init__.py
 tests/test_catalog.py
+tests/test_checkpoint.py
 tests/test_comparison.py
+tests/test_context.py
 tests/test_history.py
 tests/test_legacy.py
 tests/test_modern.py
 tools/build_catalog.py
+tools/checkpoint.py

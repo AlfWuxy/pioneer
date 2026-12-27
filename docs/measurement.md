@@ -35,3 +35,17 @@ The comparison matches overlapping main spans one to one, maximizing the number 
 An independent evaluation should measure missed and extra articles separately from missed and extra actions or locations. Retain unresolved cases, document the denominator and account for near-duplicate families. A separate full-text reading is needed before reviewers see automated cues. Engineering checks, development counts and agreement between versions cannot establish precision, recall or effects on readers.
 
 The public projection retains self-developed rules and contextual code. It omits source articles, historical examples, per-document outputs, calibration counts, internal notes, correspondence and data access code. The assistant helped export these materials, write tooling and run engineering checks. Human adjudication is separate. These files do not provide a licensed corpus or a complete replication of the underlying research.
+
+## Independent second reading
+
+Save a full independent first read before displaying any machine output. The three optional queues are separate. The command line does not enforce blinding or seal a record.
+
+```sh
+python3 -B -m actiondict --review through_6 < /path/to/your/article.txt
+python3 -B -m actiondict --review only_7_to_9 < /path/to/your/article.txt
+python3 -B -m actiondict --review extras < /path/to/your/article.txt
+```
+
+For the first queue, the action and object occur within a clause, separated by at most six intervening tokens between phrase boundaries. A required domain cue may come from a different clause in that sentence or an adjacent sentence. The second queue contains only new main coordinates introduced by allowing up to nine intervening tokens. The third shows D01 to D16 independently. The historical November programs measured token distance from phrase starts.
+
+Save the six-token review before looking at additional coordinates. A new cue could represent a previously missed action, a missing condition, a duplicate, a false link or unresolved evidence. Record what changed and the extra time. A domain cue alone cannot identify the actor, recipient or validity period. A sentence containing an exclusion elsewhere is flagged for review. These cues have no path into the article nomination.

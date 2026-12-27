@@ -2,6 +2,11 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## review-2026-12-27 · 2026-12-27
+
+- Separate the six-token queue from the net seven-to-nine-token locations. Flag exclusions in other clauses of the same sentence. Article decisions remain unchanged.
+- Add a manual checkpoint tool with a separate publication step and a file allowlist.
+
 ## r11-e.1 · 2026-12-27
 
 - Export the R10.4, R11 and R11-E.1 decision paths alongside V2 and both November programs.
