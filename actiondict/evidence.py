@@ -80,7 +80,7 @@ def combine(items):
         yield role, out
 
 
-def candidates(s):
+def candidates(s, *, prepare=None):
     def proposals():
         yield from revision.candidates(s)
         for p in invitation.offers(s):
@@ -89,7 +89,9 @@ def candidates(s):
         for p in invitation.reference(s):
             yield "A", p
 
-    return combine(proposals())
+    # 只有请求复查的版本会在合并前校对单项证据，旧版按原顺序合并。
+    items = proposals()
+    return combine(prepare(s, items) if prepare else items)
 
 
 def tie_roles(k, p):

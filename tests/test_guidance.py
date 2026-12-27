@@ -237,7 +237,8 @@ class EvidenceTests(unittest.TestCase):
 
     def test_all_nonsemantic_inputs(self):
         self.assertEqual(DEFAULT, "R11-E.1")
-        self.assertEqual(VERSIONS[-4:], ("R11-E.3", "R11-E.3.1", "R11-E.3.2", "R11-E.3.3"))
+        self.assertEqual(VERSIONS[VERSIONS.index("R11-E.3"):],
+                         ("R11-E.3", "R11-E.3.1", "R11-E.3.2", "R11-E.3.3", "R11-E.3.4"))
         for bad in (None, [], "", "\n \t"):
             with self.assertRaises(ValueError):
                 analyze(bad, "R11-E.3")

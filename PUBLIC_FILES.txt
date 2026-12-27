@@ -6,6 +6,7 @@ README.md
 actiondict/__init__.py
 actiondict/__main__.py
 actiondict/boundaries.py
+actiondict/choices.py
 actiondict/comparison.py
 actiondict/context.py
 actiondict/evidence.py
@@ -38,6 +39,7 @@ dictionary/rule_sources.csv
 dictionary/rules.csv
 docs/boundaries.md
 docs/checkpoints.md
+docs/choices.md
 docs/evidence.md
 docs/grounding.md
 docs/guidance.md
@@ -69,6 +71,7 @@ tests/__init__.py
 tests/test_boundaries.py
 tests/test_catalog.py
 tests/test_checkpoint.py
+tests/test_choices.py
 tests/test_comparison.py
 tests/test_context.py
 tests/test_evidence.py

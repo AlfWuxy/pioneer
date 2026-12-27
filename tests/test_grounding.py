@@ -172,7 +172,7 @@ class LinkScreenTests(unittest.TestCase):
 
     def test_every_earlier_scoped_version_remains_comparable(self):
         latest = "R11-E.3.3"
-        self.assertEqual(VERSIONS[-1], latest)
+        self.assertIn(latest, VERSIONS)
         self.assertEqual(DEFAULT, "R11-E.1")
         self.assertEqual(analyze("◇")["version"], DEFAULT)
         for v in VERSIONS[VERSIONS.index("R11-E.2"):]:

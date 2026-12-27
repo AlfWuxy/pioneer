@@ -76,6 +76,9 @@ _REVIEW = re.compile(
     r"(?:if|when|unless|until|why) (?:you|they|people|residents?|anyone|the public) (?:can|may|should|must)|"
     r"how many|den(?:y|ies|ied) that|isn.t true|wasn.t|had been|not asking|no need to|"
     r"(?:can|could|will|would|may|might|plans? to|hope to) (?:seek|ask|encourage|urge|invite))\b", re.I)
+NONCIVIC = re.compile(
+    r"\b(?:site experience|improve your experience|our website|visitor survey|"
+    r"customer satisfaction|household needs survey|personal assistance|case intake)\b", re.I)
 _PAST = re.compile(
     r"\b(?:attempted to|tried to|decided to|wanted to|planned to|agreed to|promised to|"
     r"volunteered to|used to|went to|signed up to|hoped to|helped to|working to)\s+"
@@ -99,9 +102,7 @@ def offers(sentence):
                                               sentence[:m.start()], re.I))
                         or re.search(r"\b(?:were|was|had been|previously|stopped|not|isn.t|aren.t)\s*$",
                                      sentence[:m.start()], re.I))
-            if core == VOICE and re.search(
-                    r"\b(?:site experience|improve your experience|our website|visitor survey|"
-                    r"customer satisfaction|household needs survey|personal assistance|case intake)\b", sentence, re.I):
+            if core == VOICE and NONCIVIC.search(sentence):
                 continue
             if core == VOICE and not re.search(
                     r"\b(?:community|public|recovery|county|council|disaster|rebuilding|"

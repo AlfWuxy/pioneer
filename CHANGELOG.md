@@ -2,6 +2,12 @@
 
 Dates record public packaging. Historical work predates its Git import.
 
+## r11-e.3.4 · 2026-12-28
+
+- Check complaint roles, rental choices, reports, document requests and appeals. Keep the condition with the choice it governs.
+- Distinguish a specific public invitation from program activity. Retain one survey action when completing it is the way to give feedback.
+- Review inherited noun matches, keep the historical matchers and use a single list for comparison support. See [sources and limits](docs/choices.md).
+
 ## r11-e.3.3 · 2026-12-28
 
 - Add a conservative, opt-in check for a narrow class of inherited resident cues. Keep topic, method and main action distinct. [Decision rules and sources](docs/grounding.md)

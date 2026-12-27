@@ -51,7 +51,7 @@ def compare_outputs(before, after):
         },
     }
     versions = set(result["versions"])
-    scoped = {"R11-E.3", "R11-E.3.1", "R11-E.3.2", "R11-E.3.3"}
+    from . import SCOPED_VERSIONS as scoped
     if versions & scoped and versions <= scoped | {"R11-E.2"}:
         from .measures import compare_scopes
         result["by_scope"] = compare_scopes(before["trail"], after["trail"])
